@@ -1,0 +1,8 @@
+{
+  "dataset": "21.03",
+  "config": "sanity:mlp",
+  "cos": 0.9951661229133606,
+  "corr_of_corr": 0.823190750114382,
+  "loop_auc_true_batch": 0.5728451563691838,
+  "loop_auc_reconstruction": 0.5790490719552503
+}

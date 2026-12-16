@@ -1,0 +1,27 @@
+{
+  "dataset": "batadal",
+  "config": "gru_fedpg_full",
+  "seed": 1,
+  "private": [
+    "gru.weight_ih_l0",
+    "head.bias",
+    "head.weight"
+  ],
+  "inv_auc": 0.5864673738347799,
+  "inv_cos": 0.515525609254837,
+  "inv_clients": "even",
+  "jac_auc": 0.517375620557877,
+  "jac_global_auc": 0.5170541805064466,
+  "inv_auc_clients": [
+    0.5838779956427015,
+    null,
+    0.5890567520268581,
+    null
+  ],
+  "jac_auc_clients": [
+    0.5203400121432908,
+    0.5213400478588521,
+    0.5163755848423157,
+    0.5114468373870495
+  ]
+}

@@ -1,0 +1,191 @@
+[
+  {
+    "dataset": "batadal",
+    "z": -1.0,
+    "seed": 0,
+    "jac_auc": 0.701998285653059,
+    "jac_global_auc": 0.7029893924783028
+  },
+  {
+    "dataset": "batadal",
+    "z": -1.0,
+    "seed": 1,
+    "jac_auc": 0.6841762205793064,
+    "jac_global_auc": 0.675559841422908
+  },
+  {
+    "dataset": "batadal",
+    "z": -1.0,
+    "seed": 2,
+    "jac_auc": 0.7122397228472446,
+    "jac_global_auc": 0.694453373334762
+  },
+  {
+    "dataset": "batadal",
+    "z": 0.003,
+    "seed": 0,
+    "jac_auc": 0.6993374763384407,
+    "jac_global_auc": 0.6967391692560448
+  },
+  {
+    "dataset": "batadal",
+    "z": 0.003,
+    "seed": 1,
+    "jac_auc": 0.684274438372799,
+    "jac_global_auc": 0.6780599307118111
+  },
+  {
+    "dataset": "batadal",
+    "z": 0.003,
+    "seed": 2,
+    "jac_auc": 0.69883745848066,
+    "jac_global_auc": 0.6899174970534662
+  },
+  {
+    "dataset": "batadal",
+    "z": 0.01,
+    "seed": 0,
+    "jac_auc": 0.6929801064323726,
+    "jac_global_auc": 0.6966677381335048
+  },
+  {
+    "dataset": "batadal",
+    "z": 0.01,
+    "seed": 1,
+    "jac_auc": 0.7155880567163113,
+    "jac_global_auc": 0.710275366977392
+  },
+  {
+    "dataset": "batadal",
+    "z": 0.01,
+    "seed": 2,
+    "jac_auc": 0.6855244830172506,
+    "jac_global_auc": 0.6824529447480266
+  },
+  {
+    "dataset": "batadal",
+    "z": 0.03,
+    "seed": 0,
+    "jac_auc": 0.683417264902318,
+    "jac_global_auc": 0.6947033822636522
+  },
+  {
+    "dataset": "batadal",
+    "z": 0.03,
+    "seed": 1,
+    "jac_auc": 0.7246062359369978,
+    "jac_global_auc": 0.7469909639629987
+  },
+  {
+    "dataset": "batadal",
+    "z": 0.03,
+    "seed": 2,
+    "jac_auc": 0.6613896924890175,
+    "jac_global_auc": 0.6755241258616379
+  },
+  {
+    "dataset": "batadal",
+    "z": 0.0,
+    "seed": 0,
+    "jac_auc": 0.6987928140290725,
+    "jac_global_auc": 0.6954534090503233
+  },
+  {
+    "dataset": "batadal",
+    "z": 0.0,
+    "seed": 1,
+    "jac_auc": 0.6774349083895853,
+    "jac_global_auc": 0.6722025786635237
+  },
+  {
+    "dataset": "batadal",
+    "z": 0.0,
+    "seed": 2,
+    "jac_auc": 0.7066502375084824,
+    "jac_global_auc": 0.6953462623665132
+  },
+  {
+    "dataset": "batadal",
+    "z": 0.1,
+    "seed": 0,
+    "jac_auc": 0.517777420622165,
+    "jac_global_auc": 0.5622343655130541
+  },
+  {
+    "dataset": "batadal",
+    "z": 0.1,
+    "seed": 1,
+    "jac_auc": 0.44788206721668633,
+    "jac_global_auc": 0.4605878781385049
+  },
+  {
+    "dataset": "batadal",
+    "z": 0.1,
+    "seed": 2,
+    "jac_auc": 0.4943122968677453,
+    "jac_global_auc": 0.5014821957927069
+  },
+  {
+    "dataset": "batadal",
+    "z": 1.0,
+    "seed": 0,
+    "jac_auc": 0.5048573163327262,
+    "jac_global_auc": 0.45294474802671525
+  },
+  {
+    "dataset": "batadal",
+    "z": 1.0,
+    "seed": 1,
+    "jac_auc": 0.46859709275331257,
+    "jac_global_auc": 0.46069502482231506
+  },
+  {
+    "dataset": "batadal",
+    "z": 1.0,
+    "seed": 2,
+    "jac_auc": 0.5336797742776528,
+    "jac_global_auc": 0.49680345726633096
+  },
+  {
+    "dataset": "batadal",
+    "z": 10.0,
+    "seed": 0,
+    "jac_auc": 0.521268616736312,
+    "jac_global_auc": 0.5193042608664595
+  },
+  {
+    "dataset": "batadal",
+    "z": 10.0,
+    "seed": 1,
+    "jac_auc": 0.5021429336762027,
+    "jac_global_auc": 0.4416586306653809
+  },
+  {
+    "dataset": "batadal",
+    "z": 10.0,
+    "seed": 2,
+    "jac_auc": 0.4492124718739955,
+    "jac_global_auc": 0.5238044215864853
+  },
+  {
+    "dataset": "batadal",
+    "z": 3.0,
+    "seed": 0,
+    "jac_auc": 0.5199203542983678,
+    "jac_global_auc": 0.5593056894889104
+  },
+  {
+    "dataset": "batadal",
+    "z": 3.0,
+    "seed": 1,
+    "jac_auc": 0.49753562627236686,
+    "jac_global_auc": 0.5516982749383906
+  },
+  {
+    "dataset": "batadal",
+    "z": 3.0,
+    "seed": 2,
+    "jac_auc": 0.4411764705882353,
+    "jac_global_auc": 0.44494446230222506
+  }
+]

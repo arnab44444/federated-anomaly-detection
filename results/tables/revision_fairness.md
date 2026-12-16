@@ -1,0 +1,17 @@
+Baseline fairness: MLP and GRU-PG after the same validation-only search as the other families (HAI 21.03, seed 0; selected: {'mlp_fedavg': {'lr': 0.001, 'window': 30, 'model_kw.hidden': 256}, 'grufact_fedpg': {'lr': 0.001, 'window': 30, 'model_kw.hidden': 256}}), and USAD with the original protocol (last round). References: default configurations re-run on the same hardware. Paired t-test over 3 seeds (descriptive).
+
+| Dataset   | Variant                   | Reference                                | AUC-PR variant   | AUC-PR reference   |      Δ | p     | failing sites variant / reference   |   seeds |
+|:----------|:--------------------------|:-----------------------------------------|:-----------------|:-------------------|-------:|:------|:------------------------------------|--------:|
+| HAI 21.03 | MLP + FedAvg, tuned       | MLP + FedAvg, default                    | 0.462 ± 0.014    | 0.419 ± 0.010      |  0.043 | 0.007 | 0 / 0 of 18                         |       3 |
+| HAI 21.03 | GRU-PG + FedAvg, tuned    | GRU-PG + FedAvg, default                 | 0.269 ± 0.005    | 0.305 ± 0.005      | -0.036 | 0.012 | 0 / 0 of 18                         |       3 |
+| HAI 21.03 | GRU-PG + FedPG, tuned     | GRU-PG + FedPG, default                  | 0.239 ± 0.009    | 0.273 ± 0.007      | -0.034 | 0.067 | 0 / 0 of 18                         |       3 |
+| HAI 21.03 | GRU-PG local-only, tuned  | GRU-PG local-only, default               | 0.271 ± 0.011    | 0.277 ± 0.000      | -0.006 | 0.517 | 0 / 0 of 18                         |       3 |
+| HAI 21.03 | USAD + FedAvg, last round | USAD + FedAvg, validation-selected round | 0.155 ± 0.040    | 0.128 ± 0.005      |  0.028 | 0.458 | 5 / 11 of 18                        |       3 |
+| HAI 23.05 | MLP + FedAvg, tuned       | MLP + FedAvg, default                    | 0.307 ± 0.001    | 0.349 ± 0.002      | -0.041 | 0.001 | 0 / 0 of 24                         |       3 |
+| HAI 23.05 | GRU-PG + FedAvg, tuned    | GRU-PG + FedAvg, default                 | 0.216 ± 0.001    | 0.225 ± 0.001      | -0.009 | 0.026 | 0 / 0 of 24                         |       3 |
+| HAI 23.05 | GRU-PG + FedPG, tuned     | GRU-PG + FedPG, default                  | 0.219 ± 0.001    | 0.224 ± 0.001      | -0.005 | 0.064 | 0 / 0 of 24                         |       3 |
+| HAI 23.05 | GRU-PG local-only, tuned  | GRU-PG local-only, default               | 0.228 ± 0.002    | 0.228 ± 0.000      |  0     | 0.873 | 0 / 0 of 24                         |       3 |
+| HAI 23.05 | USAD + FedAvg, last round | USAD + FedAvg, validation-selected round | 0.171 ± 0.037    | 0.148 ± 0.011      |  0.023 | 0.559 | 19 / 21 of 24                       |       3 |
+| BATADAL   | MLP + FedAvg, tuned       | MLP + FedAvg, default                    | 0.640 ± 0.006    | 0.640 ± 0.006      |  0     | –     | 0 / 0 of 12                         |       3 |
+| BATADAL   | GRU-PG + FedAvg, tuned    | GRU-PG + FedAvg, default                 | 0.669 ± 0.008    | 0.625 ± 0.008      |  0.044 | 0.003 | 0 / 0 of 12                         |       3 |
+| BATADAL   | USAD + FedAvg, last round | USAD + FedAvg, validation-selected round | 0.292 ± 0.063    | 0.353 ± 0.002      | -0.061 | 0.298 | 0 / 0 of 12                         |       3 |

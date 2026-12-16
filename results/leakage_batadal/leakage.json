@@ -1,0 +1,1310 @@
+[
+  {
+    "config": "stgnn_fedavg",
+    "model": "stgnn",
+    "n_loop_pairs": 51,
+    "n_candidate_pairs": 600,
+    "uploaded_sensor_indexed_params": [
+      "node_emb"
+    ],
+    "private_params": [],
+    "per_client": [
+      {
+        "client": "quarter1",
+        "server_auc": 0.5671631129683203,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.5629129611771848
+      },
+      {
+        "client": "quarter2",
+        "server_auc": 0.5510196792742599,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6336654880531448
+      },
+      {
+        "client": "quarter3",
+        "server_auc": 0.5674131218972106,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.5666273795492697
+      },
+      {
+        "client": "quarter4",
+        "server_auc": 0.5624843744419444,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.5663773706203793
+      }
+    ],
+    "name_only_attacker_auc": 0.6856316297010608,
+    "server_auc": 0.5620200721454338,
+    "kept_private_auc": null,
+    "data_corr_auc": 0.5823957998499947,
+    "seed": 0,
+    "detection_auc_pr": 0.48925519478808005
+  },
+  {
+    "config": "stgnn_fedpg",
+    "model": "stgnn",
+    "n_loop_pairs": 51,
+    "n_candidate_pairs": 600,
+    "uploaded_sensor_indexed_params": [],
+    "private_params": [
+      "node_emb"
+    ],
+    "per_client": [
+      {
+        "client": "quarter1",
+        "server_auc": null,
+        "kept_private_auc": 0.5917711346833816,
+        "data_corr_auc": 0.5629129611771848
+      },
+      {
+        "client": "quarter2",
+        "server_auc": null,
+        "kept_private_auc": 0.5162684381585056,
+        "data_corr_auc": 0.6336654880531448
+      },
+      {
+        "client": "quarter3",
+        "server_auc": null,
+        "kept_private_auc": 0.6177006321654345,
+        "data_corr_auc": 0.5666273795492697
+      },
+      {
+        "client": "quarter4",
+        "server_auc": null,
+        "kept_private_auc": 0.5544483731561841,
+        "data_corr_auc": 0.5663773706203793
+      }
+    ],
+    "name_only_attacker_auc": 0.6856316297010608,
+    "server_auc": null,
+    "kept_private_auc": 0.5700471445408765,
+    "data_corr_auc": 0.5823957998499947,
+    "seed": 0,
+    "detection_auc_pr": 0.5007089280032933
+  },
+  {
+    "config": "grufact_fedavg",
+    "model": "grufact",
+    "n_loop_pairs": 51,
+    "n_candidate_pairs": 600,
+    "uploaded_sensor_indexed_params": [
+      "node_in.bias",
+      "node_in.weight",
+      "node_out.bias",
+      "node_out.weight"
+    ],
+    "private_params": [],
+    "per_client": [
+      {
+        "client": "quarter1",
+        "server_auc": 0.6596307010964677,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.5629129611771848
+      },
+      {
+        "client": "quarter2",
+        "server_auc": 0.6552734026215222,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6336654880531448
+      },
+      {
+        "client": "quarter3",
+        "server_auc": 0.6623807993142612,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.5666273795492697
+      },
+      {
+        "client": "quarter4",
+        "server_auc": 0.6582020786456659,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.5663773706203793
+      }
+    ],
+    "name_only_attacker_auc": 0.6856316297010608,
+    "server_auc": 0.6588717454194792,
+    "kept_private_auc": null,
+    "data_corr_auc": 0.5823957998499947,
+    "seed": 0,
+    "detection_auc_pr": 0.633237627354062
+  },
+  {
+    "config": "grufact_fedpg",
+    "model": "grufact",
+    "n_loop_pairs": 51,
+    "n_candidate_pairs": 600,
+    "uploaded_sensor_indexed_params": [],
+    "private_params": [
+      "node_in.weight",
+      "node_in.bias",
+      "node_out.weight",
+      "node_out.bias"
+    ],
+    "per_client": [
+      {
+        "client": "quarter1",
+        "server_auc": null,
+        "kept_private_auc": 0.6775956284153005,
+        "data_corr_auc": 0.5629129611771848
+      },
+      {
+        "client": "quarter2",
+        "server_auc": null,
+        "kept_private_auc": 0.6555948426729526,
+        "data_corr_auc": 0.6336654880531448
+      },
+      {
+        "client": "quarter3",
+        "server_auc": null,
+        "kept_private_auc": 0.7004178720668597,
+        "data_corr_auc": 0.5666273795492697
+      },
+      {
+        "client": "quarter4",
+        "server_auc": null,
+        "kept_private_auc": 0.6714168363155827,
+        "data_corr_auc": 0.5663773706203793
+      }
+    ],
+    "name_only_attacker_auc": 0.6856316297010608,
+    "server_auc": null,
+    "kept_private_auc": 0.6762562948676739,
+    "data_corr_auc": 0.5823957998499947,
+    "seed": 0,
+    "detection_auc_pr": 0.6008937539748616
+  },
+  {
+    "config": "gru_fedavg",
+    "model": "gru",
+    "n_loop_pairs": 51,
+    "n_candidate_pairs": 600,
+    "uploaded_sensor_indexed_params": [
+      "gru.weight_ih_l0",
+      "head.bias",
+      "head.weight"
+    ],
+    "private_params": [],
+    "per_client": [
+      {
+        "client": "quarter1",
+        "server_auc": 0.6722740097860638,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.5629129611771848
+      },
+      {
+        "client": "quarter2",
+        "server_auc": 0.6710596807028822,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6336654880531448
+      },
+      {
+        "client": "quarter3",
+        "server_auc": 0.6639879995714133,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.5666273795492697
+      },
+      {
+        "client": "quarter4",
+        "server_auc": 0.6617379192114003,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.5663773706203793
+      }
+    ],
+    "name_only_attacker_auc": 0.6856316297010608,
+    "server_auc": 0.6672649023179399,
+    "kept_private_auc": null,
+    "data_corr_auc": 0.5823957998499947,
+    "seed": 0,
+    "detection_auc_pr": 0.7117227478523311
+  },
+  {
+    "config": "gru_fedpg_head",
+    "model": "gru",
+    "n_loop_pairs": 51,
+    "n_candidate_pairs": 600,
+    "uploaded_sensor_indexed_params": [
+      "gru.weight_ih_l0"
+    ],
+    "private_params": [
+      "head.weight",
+      "head.bias"
+    ],
+    "per_client": [
+      {
+        "client": "quarter1",
+        "server_auc": 0.6855601985785207,
+        "kept_private_auc": 0.74006214507661,
+        "data_corr_auc": 0.5629129611771848
+      },
+      {
+        "client": "quarter2",
+        "server_auc": 0.6760241437194184,
+        "kept_private_auc": 0.7217043465838066,
+        "data_corr_auc": 0.6336654880531448
+      },
+      {
+        "client": "quarter3",
+        "server_auc": 0.6675238401371477,
+        "kept_private_auc": 0.7230258223507983,
+        "data_corr_auc": 0.5666273795492697
+      },
+      {
+        "client": "quarter4",
+        "server_auc": 0.6825600914318369,
+        "kept_private_auc": 0.7063823707989572,
+        "data_corr_auc": 0.5663773706203793
+      }
+    ],
+    "name_only_attacker_auc": 0.6856316297010608,
+    "server_auc": 0.6779170684667308,
+    "kept_private_auc": 0.7227936712025429,
+    "data_corr_auc": 0.5823957998499947,
+    "seed": 0,
+    "detection_auc_pr": 0.709305947404291
+  },
+  {
+    "config": "gru_fedpg_full",
+    "model": "gru",
+    "n_loop_pairs": 51,
+    "n_candidate_pairs": 600,
+    "uploaded_sensor_indexed_params": [],
+    "private_params": [
+      "gru.weight_ih_l0",
+      "head.weight",
+      "head.bias"
+    ],
+    "per_client": [
+      {
+        "client": "quarter1",
+        "server_auc": null,
+        "kept_private_auc": 0.7753134040501447,
+        "data_corr_auc": 0.5629129611771848
+      },
+      {
+        "client": "quarter2",
+        "server_auc": null,
+        "kept_private_auc": 0.6700239294260509,
+        "data_corr_auc": 0.6336654880531448
+      },
+      {
+        "client": "quarter3",
+        "server_auc": null,
+        "kept_private_auc": 0.659059252116147,
+        "data_corr_auc": 0.5666273795492697
+      },
+      {
+        "client": "quarter4",
+        "server_auc": null,
+        "kept_private_auc": 0.7225258044930176,
+        "data_corr_auc": 0.5663773706203793
+      }
+    ],
+    "name_only_attacker_auc": 0.6856316297010608,
+    "server_auc": null,
+    "kept_private_auc": 0.70673059752134,
+    "data_corr_auc": 0.5823957998499947,
+    "seed": 0,
+    "detection_auc_pr": 0.7030552584360852
+  },
+  {
+    "config": "mlp_fedavg",
+    "model": "mlp",
+    "n_loop_pairs": 51,
+    "n_candidate_pairs": 600,
+    "uploaded_sensor_indexed_params": [
+      "net.1.weight",
+      "net.6.bias",
+      "net.6.weight"
+    ],
+    "private_params": [],
+    "per_client": [
+      {
+        "client": "quarter1",
+        "server_auc": 0.6321297189185328,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.5629129611771848
+      },
+      {
+        "client": "quarter2",
+        "server_auc": 0.6576306296653451,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6336654880531448
+      },
+      {
+        "client": "quarter3",
+        "server_auc": 0.6375584842315797,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.5666273795492697
+      },
+      {
+        "client": "quarter4",
+        "server_auc": 0.6473088324583021,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.5663773706203793
+      }
+    ],
+    "name_only_attacker_auc": 0.6856316297010608,
+    "server_auc": 0.6436569163184399,
+    "kept_private_auc": null,
+    "data_corr_auc": 0.5823957998499947,
+    "seed": 0,
+    "detection_auc_pr": 0.6474076397546313
+  },
+  {
+    "config": "stgnn_fedavg",
+    "model": "stgnn",
+    "n_loop_pairs": 51,
+    "n_candidate_pairs": 600,
+    "uploaded_sensor_indexed_params": [
+      "node_emb"
+    ],
+    "private_params": [],
+    "per_client": [
+      {
+        "client": "quarter1",
+        "server_auc": 0.5383763705846637,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.5629129611771848
+      },
+      {
+        "client": "quarter2",
+        "server_auc": 0.5393049751776849,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6336654880531448
+      },
+      {
+        "client": "quarter3",
+        "server_auc": 0.5444480160005715,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.5666273795492697
+      },
+      {
+        "client": "quarter4",
+        "server_auc": 0.5411621843637273,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.5663773706203793
+      }
+    ],
+    "name_only_attacker_auc": 0.6856316297010608,
+    "server_auc": 0.5408228865316619,
+    "kept_private_auc": null,
+    "data_corr_auc": 0.5823957998499947,
+    "seed": 1,
+    "detection_auc_pr": 0.48051271912237425
+  },
+  {
+    "config": "stgnn_fedpg",
+    "model": "stgnn",
+    "n_loop_pairs": 51,
+    "n_candidate_pairs": 600,
+    "uploaded_sensor_indexed_params": [],
+    "private_params": [
+      "node_emb"
+    ],
+    "per_client": [
+      {
+        "client": "quarter1",
+        "server_auc": null,
+        "kept_private_auc": 0.5955212686167364,
+        "data_corr_auc": 0.5629129611771848
+      },
+      {
+        "client": "quarter2",
+        "server_auc": null,
+        "kept_private_auc": 0.5205900210721812,
+        "data_corr_auc": 0.6336654880531448
+      },
+      {
+        "client": "quarter3",
+        "server_auc": null,
+        "kept_private_auc": 0.5602342940819315,
+        "data_corr_auc": 0.5666273795492697
+      },
+      {
+        "client": "quarter4",
+        "server_auc": null,
+        "kept_private_auc": 0.5880210007500268,
+        "data_corr_auc": 0.5663773706203793
+      }
+    ],
+    "name_only_attacker_auc": 0.6856316297010608,
+    "server_auc": null,
+    "kept_private_auc": 0.566091646130219,
+    "data_corr_auc": 0.5823957998499947,
+    "seed": 1,
+    "detection_auc_pr": 0.49244032753476596
+  },
+  {
+    "config": "grufact_fedavg",
+    "model": "grufact",
+    "n_loop_pairs": 51,
+    "n_candidate_pairs": 600,
+    "uploaded_sensor_indexed_params": [
+      "node_in.bias",
+      "node_in.weight",
+      "node_out.bias",
+      "node_out.weight"
+    ],
+    "private_params": [],
+    "per_client": [
+      {
+        "client": "quarter1",
+        "server_auc": 0.6449873209757492,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.5629129611771848
+      },
+      {
+        "client": "quarter2",
+        "server_auc": 0.6465588056716313,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6336654880531448
+      },
+      {
+        "client": "quarter3",
+        "server_auc": 0.6424515161255758,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.5666273795492697
+      },
+      {
+        "client": "quarter4",
+        "server_auc": 0.6474874102646523,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.5663773706203793
+      }
+    ],
+    "name_only_attacker_auc": 0.6856316297010608,
+    "server_auc": 0.6453712632594022,
+    "kept_private_auc": null,
+    "data_corr_auc": 0.5823957998499947,
+    "seed": 1,
+    "detection_auc_pr": 0.6264423819873668
+  },
+  {
+    "config": "grufact_fedpg",
+    "model": "grufact",
+    "n_loop_pairs": 51,
+    "n_candidate_pairs": 600,
+    "uploaded_sensor_indexed_params": [],
+    "private_params": [
+      "node_in.weight",
+      "node_in.bias",
+      "node_out.weight",
+      "node_out.bias"
+    ],
+    "per_client": [
+      {
+        "client": "quarter1",
+        "server_auc": null,
+        "kept_private_auc": 0.6824529447480268,
+        "data_corr_auc": 0.5629129611771848
+      },
+      {
+        "client": "quarter2",
+        "server_auc": null,
+        "kept_private_auc": 0.6244508732454731,
+        "data_corr_auc": 0.6336654880531448
+      },
+      {
+        "client": "quarter3",
+        "server_auc": null,
+        "kept_private_auc": 0.6754884103003679,
+        "data_corr_auc": 0.5666273795492697
+      },
+      {
+        "client": "quarter4",
+        "server_auc": null,
+        "kept_private_auc": 0.6847030251080396,
+        "data_corr_auc": 0.5663773706203793
+      }
+    ],
+    "name_only_attacker_auc": 0.6856316297010608,
+    "server_auc": null,
+    "kept_private_auc": 0.6667738133504768,
+    "data_corr_auc": 0.5823957998499947,
+    "seed": 1,
+    "detection_auc_pr": 0.6086421788180778
+  },
+  {
+    "config": "gru_fedavg",
+    "model": "gru",
+    "n_loop_pairs": 51,
+    "n_candidate_pairs": 600,
+    "uploaded_sensor_indexed_params": [
+      "gru.weight_ih_l0",
+      "head.bias",
+      "head.weight"
+    ],
+    "private_params": [],
+    "per_client": [
+      {
+        "client": "quarter1",
+        "server_auc": 0.6505589485338762,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.5629129611771848
+      },
+      {
+        "client": "quarter2",
+        "server_auc": 0.627593842637237,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6336654880531448
+      },
+      {
+        "client": "quarter3",
+        "server_auc": 0.6363084395871281,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.5666273795492697
+      },
+      {
+        "client": "quarter4",
+        "server_auc": 0.6253794778384941,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.5663773706203793
+      }
+    ],
+    "name_only_attacker_auc": 0.6856316297010608,
+    "server_auc": 0.6349601771491838,
+    "kept_private_auc": null,
+    "data_corr_auc": 0.5823957998499947,
+    "seed": 1,
+    "detection_auc_pr": 0.7016380307435827
+  },
+  {
+    "config": "gru_fedpg_head",
+    "model": "gru",
+    "n_loop_pairs": 51,
+    "n_candidate_pairs": 600,
+    "uploaded_sensor_indexed_params": [
+      "gru.weight_ih_l0"
+    ],
+    "private_params": [
+      "head.weight",
+      "head.bias"
+    ],
+    "per_client": [
+      {
+        "client": "quarter1",
+        "server_auc": 0.6021643630129647,
+        "kept_private_auc": 0.7507768134576235,
+        "data_corr_auc": 0.5629129611771848
+      },
+      {
+        "client": "quarter2",
+        "server_auc": 0.5986642380085004,
+        "kept_private_auc": 0.763098682095789,
+        "data_corr_auc": 0.6336654880531448
+      },
+      {
+        "client": "quarter3",
+        "server_auc": 0.5956998464230865,
+        "kept_private_auc": 0.750383942283653,
+        "data_corr_auc": 0.5666273795492697
+      },
+      {
+        "client": "quarter4",
+        "server_auc": 0.5883424408014573,
+        "kept_private_auc": 0.7376692024715169,
+        "data_corr_auc": 0.5663773706203793
+      }
+    ],
+    "name_only_attacker_auc": 0.6856316297010608,
+    "server_auc": 0.5962177220615021,
+    "kept_private_auc": 0.7504821600771456,
+    "data_corr_auc": 0.5823957998499947,
+    "seed": 1,
+    "detection_auc_pr": 0.7031771554870082
+  },
+  {
+    "config": "gru_fedpg_full",
+    "model": "gru",
+    "n_loop_pairs": 51,
+    "n_candidate_pairs": 600,
+    "uploaded_sensor_indexed_params": [],
+    "private_params": [
+      "gru.weight_ih_l0",
+      "head.weight",
+      "head.bias"
+    ],
+    "per_client": [
+      {
+        "client": "quarter1",
+        "server_auc": null,
+        "kept_private_auc": 0.6973820493589057,
+        "data_corr_auc": 0.5629129611771848
+      },
+      {
+        "client": "quarter2",
+        "server_auc": null,
+        "kept_private_auc": 0.6383085110182506,
+        "data_corr_auc": 0.6336654880531448
+      },
+      {
+        "client": "quarter3",
+        "server_auc": null,
+        "kept_private_auc": 0.6302010786099504,
+        "data_corr_auc": 0.5666273795492697
+      },
+      {
+        "client": "quarter4",
+        "server_auc": null,
+        "kept_private_auc": 0.6244151576842031,
+        "data_corr_auc": 0.5663773706203793
+      }
+    ],
+    "name_only_attacker_auc": 0.6856316297010608,
+    "server_auc": null,
+    "kept_private_auc": 0.6475766991678275,
+    "data_corr_auc": 0.5823957998499947,
+    "seed": 1,
+    "detection_auc_pr": 0.6953521364220981
+  },
+  {
+    "config": "mlp_fedavg",
+    "model": "mlp",
+    "n_loop_pairs": 51,
+    "n_candidate_pairs": 600,
+    "uploaded_sensor_indexed_params": [
+      "net.1.weight",
+      "net.6.bias",
+      "net.6.weight"
+    ],
+    "private_params": [],
+    "per_client": [
+      {
+        "client": "quarter1",
+        "server_auc": 0.628379584985178,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.5629129611771848
+      },
+      {
+        "client": "quarter2",
+        "server_auc": 0.6220936462016501,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6336654880531448
+      },
+      {
+        "client": "quarter3",
+        "server_auc": 0.6333797635629844,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.5666273795492697
+      },
+      {
+        "client": "quarter4",
+        "server_auc": 0.6312011143255116,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.5663773706203793
+      }
+    ],
+    "name_only_attacker_auc": 0.6856316297010608,
+    "server_auc": 0.628763527268831,
+    "kept_private_auc": null,
+    "data_corr_auc": 0.5823957998499947,
+    "seed": 1,
+    "detection_auc_pr": 0.6410671276183051
+  },
+  {
+    "config": "stgnn_fedavg",
+    "model": "stgnn",
+    "n_loop_pairs": 51,
+    "n_candidate_pairs": 600,
+    "uploaded_sensor_indexed_params": [
+      "node_emb"
+    ],
+    "private_params": [],
+    "per_client": [
+      {
+        "client": "quarter1",
+        "server_auc": 0.5331976142005073,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.5629129611771848
+      },
+      {
+        "client": "quarter2",
+        "server_auc": 0.531447551698275,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6336654880531448
+      },
+      {
+        "client": "quarter3",
+        "server_auc": 0.5305903782277938,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.5666273795492697
+      },
+      {
+        "client": "quarter4",
+        "server_auc": 0.522840101432194,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.5663773706203793
+      }
+    ],
+    "name_only_attacker_auc": 0.6856316297010608,
+    "server_auc": 0.5295189113896925,
+    "kept_private_auc": null,
+    "data_corr_auc": 0.5823957998499947,
+    "seed": 2,
+    "detection_auc_pr": 0.492229329629295
+  },
+  {
+    "config": "stgnn_fedpg",
+    "model": "stgnn",
+    "n_loop_pairs": 51,
+    "n_candidate_pairs": 600,
+    "uploaded_sensor_indexed_params": [],
+    "private_params": [
+      "node_emb"
+    ],
+    "per_client": [
+      {
+        "client": "quarter1",
+        "server_auc": null,
+        "kept_private_auc": 0.5232686881674345,
+        "data_corr_auc": 0.5629129611771848
+      },
+      {
+        "client": "quarter2",
+        "server_auc": null,
+        "kept_private_auc": 0.5629486767384551,
+        "data_corr_auc": 0.6336654880531448
+      },
+      {
+        "client": "quarter3",
+        "server_auc": null,
+        "kept_private_auc": 0.6077717061323619,
+        "data_corr_auc": 0.5666273795492697
+      },
+      {
+        "client": "quarter4",
+        "server_auc": null,
+        "kept_private_auc": 0.5356977034894104,
+        "data_corr_auc": 0.5663773706203793
+      }
+    ],
+    "name_only_attacker_auc": 0.6856316297010608,
+    "server_auc": null,
+    "kept_private_auc": 0.5574216936319154,
+    "data_corr_auc": 0.5823957998499947,
+    "seed": 2,
+    "detection_auc_pr": 0.5056104559948982
+  },
+  {
+    "config": "grufact_fedavg",
+    "model": "grufact",
+    "n_loop_pairs": 51,
+    "n_candidate_pairs": 600,
+    "uploaded_sensor_indexed_params": [
+      "node_in.bias",
+      "node_in.weight",
+      "node_out.bias",
+      "node_out.weight"
+    ],
+    "private_params": [],
+    "per_client": [
+      {
+        "client": "quarter1",
+        "server_auc": 0.6698810671809708,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.5629129611771848
+      },
+      {
+        "client": "quarter2",
+        "server_auc": 0.6588806743097968,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6336654880531448
+      },
+      {
+        "client": "quarter3",
+        "server_auc": 0.6694167648844601,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.5666273795492697
+      },
+      {
+        "client": "quarter4",
+        "server_auc": 0.6704525161612915,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.5663773706203793
+      }
+    ],
+    "name_only_attacker_auc": 0.6856316297010608,
+    "server_auc": 0.6671577556341298,
+    "kept_private_auc": null,
+    "data_corr_auc": 0.5823957998499947,
+    "seed": 2,
+    "detection_auc_pr": 0.6137658882003161
+  },
+  {
+    "config": "grufact_fedpg",
+    "model": "grufact",
+    "n_loop_pairs": 51,
+    "n_candidate_pairs": 600,
+    "uploaded_sensor_indexed_params": [],
+    "private_params": [
+      "node_in.weight",
+      "node_in.bias",
+      "node_out.weight",
+      "node_out.bias"
+    ],
+    "per_client": [
+      {
+        "client": "quarter1",
+        "server_auc": null,
+        "kept_private_auc": 0.6941676488446017,
+        "data_corr_auc": 0.5629129611771848
+      },
+      {
+        "client": "quarter2",
+        "server_auc": null,
+        "kept_private_auc": 0.6276295581985071,
+        "data_corr_auc": 0.6336654880531448
+      },
+      {
+        "client": "quarter3",
+        "server_auc": null,
+        "kept_private_auc": 0.6884888746026644,
+        "data_corr_auc": 0.5666273795492697
+      },
+      {
+        "client": "quarter4",
+        "server_auc": null,
+        "kept_private_auc": 0.6777384906603808,
+        "data_corr_auc": 0.5663773706203793
+      }
+    ],
+    "name_only_attacker_auc": 0.6856316297010608,
+    "server_auc": null,
+    "kept_private_auc": 0.6720061430765385,
+    "data_corr_auc": 0.5823957998499947,
+    "seed": 2,
+    "detection_auc_pr": 0.5818386146070568
+  },
+  {
+    "config": "gru_fedavg",
+    "model": "gru",
+    "n_loop_pairs": 51,
+    "n_candidate_pairs": 600,
+    "uploaded_sensor_indexed_params": [
+      "gru.weight_ih_l0",
+      "head.bias",
+      "head.weight"
+    ],
+    "private_params": [],
+    "per_client": [
+      {
+        "client": "quarter1",
+        "server_auc": 0.6358798528518876,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.5629129611771848
+      },
+      {
+        "client": "quarter2",
+        "server_auc": 0.6417014893389049,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6336654880531448
+      },
+      {
+        "client": "quarter3",
+        "server_auc": 0.6434515518411372,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.5666273795492697
+      },
+      {
+        "client": "quarter4",
+        "server_auc": 0.6357012750455373,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.5663773706203793
+      }
+    ],
+    "name_only_attacker_auc": 0.6856316297010608,
+    "server_auc": 0.6391835422693668,
+    "kept_private_auc": null,
+    "data_corr_auc": 0.5823957998499947,
+    "seed": 2,
+    "detection_auc_pr": 0.6986553566516072
+  },
+  {
+    "config": "gru_fedpg_head",
+    "model": "gru",
+    "n_loop_pairs": 51,
+    "n_candidate_pairs": 600,
+    "uploaded_sensor_indexed_params": [
+      "gru.weight_ih_l0"
+    ],
+    "private_params": [
+      "head.weight",
+      "head.bias"
+    ],
+    "per_client": [
+      {
+        "client": "quarter1",
+        "server_auc": 0.6198078502803672,
+        "kept_private_auc": 0.7334904818029216,
+        "data_corr_auc": 0.5629129611771848
+      },
+      {
+        "client": "quarter2",
+        "server_auc": 0.599271402550091,
+        "kept_private_auc": 0.7596699882138648,
+        "data_corr_auc": 0.6336654880531448
+      },
+      {
+        "client": "quarter3",
+        "server_auc": 0.6122718668523875,
+        "kept_private_auc": 0.7456337726347368,
+        "data_corr_auc": 0.5666273795492697
+      },
+      {
+        "client": "quarter4",
+        "server_auc": 0.6012357584199437,
+        "kept_private_auc": 0.7499196399871424,
+        "data_corr_auc": 0.5663773706203793
+      }
+    ],
+    "name_only_attacker_auc": 0.6856316297010608,
+    "server_auc": 0.6081467195256973,
+    "kept_private_auc": 0.7471784706596665,
+    "data_corr_auc": 0.5823957998499947,
+    "seed": 2,
+    "detection_auc_pr": 0.700121218756229
+  },
+  {
+    "config": "gru_fedpg_full",
+    "model": "gru",
+    "n_loop_pairs": 51,
+    "n_candidate_pairs": 600,
+    "uploaded_sensor_indexed_params": [],
+    "private_params": [
+      "gru.weight_ih_l0",
+      "head.weight",
+      "head.bias"
+    ],
+    "per_client": [
+      {
+        "client": "quarter1",
+        "server_auc": null,
+        "kept_private_auc": 0.7067395264116575,
+        "data_corr_auc": 0.5629129611771848
+      },
+      {
+        "client": "quarter2",
+        "server_auc": null,
+        "kept_private_auc": 0.7034179792135433,
+        "data_corr_auc": 0.6336654880531448
+      },
+      {
+        "client": "quarter3",
+        "server_auc": null,
+        "kept_private_auc": 0.6564877317047038,
+        "data_corr_auc": 0.5666273795492697
+      },
+      {
+        "client": "quarter4",
+        "server_auc": null,
+        "kept_private_auc": 0.6522732954748384,
+        "data_corr_auc": 0.5663773706203793
+      }
+    ],
+    "name_only_attacker_auc": 0.6856316297010608,
+    "server_auc": null,
+    "kept_private_auc": 0.6797296332011857,
+    "data_corr_auc": 0.5823957998499947,
+    "seed": 2,
+    "detection_auc_pr": 0.6950703248710204
+  },
+  {
+    "config": "mlp_fedavg",
+    "model": "mlp",
+    "n_loop_pairs": 51,
+    "n_candidate_pairs": 600,
+    "uploaded_sensor_indexed_params": [
+      "net.1.weight",
+      "net.6.bias",
+      "net.6.weight"
+    ],
+    "private_params": [],
+    "per_client": [
+      {
+        "client": "quarter1",
+        "server_auc": 0.6759169970356084,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.5629129611771848
+      },
+      {
+        "client": "quarter2",
+        "server_auc": 0.696060573591914,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6336654880531448
+      },
+      {
+        "client": "quarter3",
+        "server_auc": 0.6702382227936713,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.5666273795492697
+      },
+      {
+        "client": "quarter4",
+        "server_auc": 0.678774241937212,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.5663773706203793
+      }
+    ],
+    "name_only_attacker_auc": 0.6856316297010608,
+    "server_auc": 0.6802475088396014,
+    "kept_private_auc": null,
+    "data_corr_auc": 0.5823957998499947,
+    "seed": 2,
+    "detection_auc_pr": 0.6314819159747703
+  },
+  {
+    "config": "gdn_fedavg",
+    "model": "gdn",
+    "n_loop_pairs": 51,
+    "n_candidate_pairs": 600,
+    "uploaded_sensor_indexed_params": [
+      "node_emb"
+    ],
+    "private_params": [],
+    "per_client": [
+      {
+        "client": "quarter1",
+        "server_auc": 0.4612307582413657,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.5629129611771848
+      },
+      {
+        "client": "quarter2",
+        "server_auc": 0.4736240580020715,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6336654880531448
+      },
+      {
+        "client": "quarter3",
+        "server_auc": 0.47058823529411764,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.5666273795492697
+      },
+      {
+        "client": "quarter4",
+        "server_auc": 0.4642665809493196,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.5663773706203793
+      }
+    ],
+    "name_only_attacker_auc": 0.6856316297010608,
+    "server_auc": 0.4674274081217186,
+    "kept_private_auc": null,
+    "data_corr_auc": 0.5823957998499947,
+    "seed": 0,
+    "detection_auc_pr": 0.5579569170320302
+  },
+  {
+    "config": "hybrid_fedavg",
+    "model": "hybrid",
+    "n_loop_pairs": 51,
+    "n_candidate_pairs": 600,
+    "uploaded_sensor_indexed_params": [
+      "node_emb",
+      "node_in.weight"
+    ],
+    "private_params": [],
+    "per_client": [
+      {
+        "client": "quarter1",
+        "server_auc": 0.6064859459266401,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.5629129611771848
+      },
+      {
+        "client": "quarter2",
+        "server_auc": 0.6097717775634844,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6336654880531448
+      },
+      {
+        "client": "quarter3",
+        "server_auc": 0.6068073859780706,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.5666273795492697
+      },
+      {
+        "client": "quarter4",
+        "server_auc": 0.5957712775456266,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.5663773706203793
+      }
+    ],
+    "name_only_attacker_auc": 0.6856316297010608,
+    "server_auc": 0.6047090967534554,
+    "kept_private_auc": null,
+    "data_corr_auc": 0.5823957998499947,
+    "seed": 0,
+    "detection_auc_pr": 0.6400815336918051
+  },
+  {
+    "config": "gdn_fedavg",
+    "model": "gdn",
+    "n_loop_pairs": 51,
+    "n_candidate_pairs": 600,
+    "uploaded_sensor_indexed_params": [
+      "node_emb"
+    ],
+    "private_params": [],
+    "per_client": [
+      {
+        "client": "quarter1",
+        "server_auc": 0.597628486731669,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.5629129611771848
+      },
+      {
+        "client": "quarter2",
+        "server_auc": 0.5718775670559664,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6336654880531448
+      },
+      {
+        "client": "quarter3",
+        "server_auc": 0.5855566270223936,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.5666273795492697
+      },
+      {
+        "client": "quarter4",
+        "server_auc": 0.5848780313582629,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.5663773706203793
+      }
+    ],
+    "name_only_attacker_auc": 0.6856316297010608,
+    "server_auc": 0.584985178042073,
+    "kept_private_auc": null,
+    "data_corr_auc": 0.5823957998499947,
+    "seed": 1,
+    "detection_auc_pr": 0.5183790283566568
+  },
+  {
+    "config": "hybrid_fedavg",
+    "model": "hybrid",
+    "n_loop_pairs": 51,
+    "n_candidate_pairs": 600,
+    "uploaded_sensor_indexed_params": [
+      "node_emb",
+      "node_in.weight"
+    ],
+    "private_params": [],
+    "per_client": [
+      {
+        "client": "quarter1",
+        "server_auc": 0.6660595021250759,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.5629129611771848
+      },
+      {
+        "client": "quarter2",
+        "server_auc": 0.6544162291510413,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6336654880531448
+      },
+      {
+        "client": "quarter3",
+        "server_auc": 0.6739169256044858,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.5666273795492697
+      },
+      {
+        "client": "quarter4",
+        "server_auc": 0.6532019000678595,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.5663773706203793
+      }
+    ],
+    "name_only_attacker_auc": 0.6856316297010608,
+    "server_auc": 0.6618986392371156,
+    "kept_private_auc": null,
+    "data_corr_auc": 0.5823957998499947,
+    "seed": 1,
+    "detection_auc_pr": 0.6722279692064418
+  },
+  {
+    "config": "gdn_fedavg",
+    "model": "gdn",
+    "n_loop_pairs": 51,
+    "n_candidate_pairs": 600,
+    "uploaded_sensor_indexed_params": [
+      "node_emb"
+    ],
+    "private_params": [],
+    "per_client": [
+      {
+        "client": "quarter1",
+        "server_auc": 0.5774491946140933,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.5629129611771848
+      },
+      {
+        "client": "quarter2",
+        "server_auc": 0.5784135147683845,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6336654880531448
+      },
+      {
+        "client": "quarter3",
+        "server_auc": 0.5707346690953249,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.5666273795492697
+      },
+      {
+        "client": "quarter4",
+        "server_auc": 0.5719847137397764,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.5663773706203793
+      }
+    ],
+    "name_only_attacker_auc": 0.6856316297010608,
+    "server_auc": 0.5746455230543948,
+    "kept_private_auc": null,
+    "data_corr_auc": 0.5823957998499947,
+    "seed": 2,
+    "detection_auc_pr": 0.49699435152910876
+  },
+  {
+    "config": "hybrid_fedavg",
+    "model": "hybrid",
+    "n_loop_pairs": 51,
+    "n_candidate_pairs": 600,
+    "uploaded_sensor_indexed_params": [
+      "node_emb",
+      "node_in.weight"
+    ],
+    "private_params": [],
+    "per_client": [
+      {
+        "client": "quarter1",
+        "server_auc": 0.6518089931783277,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.5629129611771848
+      },
+      {
+        "client": "quarter2",
+        "server_auc": 0.6457730633236901,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6336654880531448
+      },
+      {
+        "client": "quarter3",
+        "server_auc": 0.6465588056716312,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.5666273795492697
+      },
+      {
+        "client": "quarter4",
+        "server_auc": 0.6424515161255758,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.5663773706203793
+      }
+    ],
+    "name_only_attacker_auc": 0.6856316297010608,
+    "server_auc": 0.6466480945748062,
+    "kept_private_auc": null,
+    "data_corr_auc": 0.5823957998499947,
+    "seed": 2,
+    "detection_auc_pr": 0.6795123250441608
+  }
+]

@@ -1,0 +1,699 @@
+{
+  "audit": [
+    {
+      "column": "dns.qry.name.len",
+      "normal_dominant_format": "int",
+      "normal_share": 0.9988066334718736,
+      "attack_dominant_format": "float",
+      "attack_share": 1.0,
+      "flagged": true,
+      "format_only_accuracy": 1.0
+    },
+    {
+      "column": "mqtt.conack.flags",
+      "normal_dominant_format": "int",
+      "normal_share": 0.9469569153532776,
+      "attack_dominant_format": "float",
+      "attack_share": 1.0,
+      "flagged": true,
+      "format_only_accuracy": 1.0
+    },
+    {
+      "column": "mqtt.msg",
+      "normal_dominant_format": "int",
+      "normal_share": 0.9487263898604996,
+      "attack_dominant_format": "float",
+      "attack_share": 1.0,
+      "flagged": true,
+      "format_only_accuracy": 1.0
+    },
+    {
+      "column": "mqtt.protoname",
+      "normal_dominant_format": "int",
+      "normal_share": 0.948561787580758,
+      "attack_dominant_format": "float",
+      "attack_share": 1.0,
+      "flagged": true,
+      "format_only_accuracy": 1.0
+    },
+    {
+      "column": "mqtt.topic",
+      "normal_dominant_format": "int",
+      "normal_share": 0.9487263898604996,
+      "attack_dominant_format": "float",
+      "attack_share": 1.0,
+      "flagged": true,
+      "format_only_accuracy": 1.0
+    },
+    {
+      "column": "tcp.options",
+      "normal_dominant_format": "int",
+      "normal_share": 0.895148347804617,
+      "attack_dominant_format": "text",
+      "attack_share": 0.5747758410175358,
+      "flagged": true,
+      "format_only_accuracy": 0.9480735107731305
+    },
+    {
+      "column": "frame.time",
+      "normal_dominant_format": "text",
+      "normal_share": 1.0,
+      "attack_dominant_format": "text",
+      "attack_share": 0.9909062989235874,
+      "flagged": false,
+      "format_only_accuracy": NaN
+    },
+    {
+      "column": "ip.src_host",
+      "normal_dominant_format": "text",
+      "normal_share": 0.8275791119707008,
+      "attack_dominant_format": "text",
+      "attack_share": 0.971527876613308,
+      "flagged": false,
+      "format_only_accuracy": NaN
+    },
+    {
+      "column": "ip.dst_host",
+      "normal_dominant_format": "text",
+      "normal_share": 0.8275791119707008,
+      "attack_dominant_format": "text",
+      "attack_share": 0.870875437269193,
+      "flagged": false,
+      "format_only_accuracy": NaN
+    },
+    {
+      "column": "arp.dst.proto_ipv4",
+      "normal_dominant_format": "int",
+      "normal_share": 0.9982716760627135,
+      "attack_dominant_format": "int",
+      "attack_share": 0.9689286062067881,
+      "flagged": false,
+      "format_only_accuracy": NaN
+    },
+    {
+      "column": "arp.opcode",
+      "normal_dominant_format": "float",
+      "normal_share": 1.0,
+      "attack_dominant_format": "float",
+      "attack_share": 1.0,
+      "flagged": false,
+      "format_only_accuracy": NaN
+    },
+    {
+      "column": "arp.hw.size",
+      "normal_dominant_format": "float",
+      "normal_share": 1.0,
+      "attack_dominant_format": "float",
+      "attack_share": 1.0,
+      "flagged": false,
+      "format_only_accuracy": NaN
+    },
+    {
+      "column": "arp.src.proto_ipv4",
+      "normal_dominant_format": "int",
+      "normal_share": 0.9982716760627135,
+      "attack_dominant_format": "int",
+      "attack_share": 0.870830493112308,
+      "flagged": false,
+      "format_only_accuracy": NaN
+    },
+    {
+      "column": "icmp.checksum",
+      "normal_dominant_format": "float",
+      "normal_share": 1.0,
+      "attack_dominant_format": "float",
+      "attack_share": 1.0,
+      "flagged": false,
+      "format_only_accuracy": NaN
+    },
+    {
+      "column": "icmp.seq_le",
+      "normal_dominant_format": "float",
+      "normal_share": 1.0,
+      "attack_dominant_format": "float",
+      "attack_share": 1.0,
+      "flagged": false,
+      "format_only_accuracy": NaN
+    },
+    {
+      "column": "icmp.transmit_timestamp",
+      "normal_dominant_format": "float",
+      "normal_share": 1.0,
+      "attack_dominant_format": "float",
+      "attack_share": 1.0,
+      "flagged": false,
+      "format_only_accuracy": NaN
+    },
+    {
+      "column": "icmp.unused",
+      "normal_dominant_format": "float",
+      "normal_share": 1.0,
+      "attack_dominant_format": "float",
+      "attack_share": 1.0,
+      "flagged": false,
+      "format_only_accuracy": NaN
+    },
+    {
+      "column": "http.file_data",
+      "normal_dominant_format": "float",
+      "normal_share": 1.0,
+      "attack_dominant_format": "float",
+      "attack_share": 0.6952935977048518,
+      "flagged": false,
+      "format_only_accuracy": NaN
+    },
+    {
+      "column": "http.content_length",
+      "normal_dominant_format": "float",
+      "normal_share": 1.0,
+      "attack_dominant_format": "float",
+      "attack_share": 1.0,
+      "flagged": false,
+      "format_only_accuracy": NaN
+    },
+    {
+      "column": "http.request.uri.query",
+      "normal_dominant_format": "float",
+      "normal_share": 1.0,
+      "attack_dominant_format": "float",
+      "attack_share": 0.8472872455973453,
+      "flagged": false,
+      "format_only_accuracy": NaN
+    },
+    {
+      "column": "http.request.method",
+      "normal_dominant_format": "float",
+      "normal_share": 1.0,
+      "attack_dominant_format": "float",
+      "attack_share": 0.5411351395890606,
+      "flagged": false,
+      "format_only_accuracy": NaN
+    },
+    {
+      "column": "http.referer",
+      "normal_dominant_format": "float",
+      "normal_share": 1.0,
+      "attack_dominant_format": "float",
+      "attack_share": 0.7701181282256796,
+      "flagged": false,
+      "format_only_accuracy": NaN
+    },
+    {
+      "column": "http.request.full_uri",
+      "normal_dominant_format": "float",
+      "normal_share": 1.0,
+      "attack_dominant_format": "float",
+      "attack_share": 0.5411351395890606,
+      "flagged": false,
+      "format_only_accuracy": NaN
+    },
+    {
+      "column": "http.request.version",
+      "normal_dominant_format": "float",
+      "normal_share": 1.0,
+      "attack_dominant_format": "float",
+      "attack_share": 0.5320414385126481,
+      "flagged": false,
+      "format_only_accuracy": NaN
+    },
+    {
+      "column": "http.response",
+      "normal_dominant_format": "float",
+      "normal_share": 1.0,
+      "attack_dominant_format": "float",
+      "attack_share": 1.0,
+      "flagged": false,
+      "format_only_accuracy": NaN
+    },
+    {
+      "column": "http.tls_port",
+      "normal_dominant_format": "float",
+      "normal_share": 1.0,
+      "attack_dominant_format": "float",
+      "attack_share": 1.0,
+      "flagged": false,
+      "format_only_accuracy": NaN
+    },
+    {
+      "column": "tcp.ack",
+      "normal_dominant_format": "float",
+      "normal_share": 1.0,
+      "attack_dominant_format": "float",
+      "attack_share": 1.0,
+      "flagged": false,
+      "format_only_accuracy": NaN
+    },
+    {
+      "column": "tcp.ack_raw",
+      "normal_dominant_format": "float",
+      "normal_share": 1.0,
+      "attack_dominant_format": "float",
+      "attack_share": 1.0,
+      "flagged": false,
+      "format_only_accuracy": NaN
+    },
+    {
+      "column": "tcp.checksum",
+      "normal_dominant_format": "float",
+      "normal_share": 1.0,
+      "attack_dominant_format": "float",
+      "attack_share": 1.0,
+      "flagged": false,
+      "format_only_accuracy": NaN
+    },
+    {
+      "column": "tcp.connection.fin",
+      "normal_dominant_format": "float",
+      "normal_share": 1.0,
+      "attack_dominant_format": "float",
+      "attack_share": 1.0,
+      "flagged": false,
+      "format_only_accuracy": NaN
+    },
+    {
+      "column": "tcp.connection.rst",
+      "normal_dominant_format": "float",
+      "normal_share": 1.0,
+      "attack_dominant_format": "float",
+      "attack_share": 1.0,
+      "flagged": false,
+      "format_only_accuracy": NaN
+    },
+    {
+      "column": "tcp.connection.syn",
+      "normal_dominant_format": "float",
+      "normal_share": 1.0,
+      "attack_dominant_format": "float",
+      "attack_share": 1.0,
+      "flagged": false,
+      "format_only_accuracy": NaN
+    },
+    {
+      "column": "tcp.connection.synack",
+      "normal_dominant_format": "float",
+      "normal_share": 1.0,
+      "attack_dominant_format": "float",
+      "attack_share": 1.0,
+      "flagged": false,
+      "format_only_accuracy": NaN
+    },
+    {
+      "column": "tcp.dstport",
+      "normal_dominant_format": "float",
+      "normal_share": 1.0,
+      "attack_dominant_format": "float",
+      "attack_share": 1.0,
+      "flagged": false,
+      "format_only_accuracy": NaN
+    },
+    {
+      "column": "tcp.flags",
+      "normal_dominant_format": "float",
+      "normal_share": 1.0,
+      "attack_dominant_format": "float",
+      "attack_share": 1.0,
+      "flagged": false,
+      "format_only_accuracy": NaN
+    },
+    {
+      "column": "tcp.flags.ack",
+      "normal_dominant_format": "float",
+      "normal_share": 1.0,
+      "attack_dominant_format": "float",
+      "attack_share": 1.0,
+      "flagged": false,
+      "format_only_accuracy": NaN
+    },
+    {
+      "column": "tcp.len",
+      "normal_dominant_format": "float",
+      "normal_share": 1.0,
+      "attack_dominant_format": "float",
+      "attack_share": 1.0,
+      "flagged": false,
+      "format_only_accuracy": NaN
+    },
+    {
+      "column": "tcp.payload",
+      "normal_dominant_format": "int",
+      "normal_share": 0.7249084399818938,
+      "attack_dominant_format": "int",
+      "attack_share": 0.4846628064629698,
+      "flagged": false,
+      "format_only_accuracy": NaN
+    },
+    {
+      "column": "tcp.seq",
+      "normal_dominant_format": "float",
+      "normal_share": 1.0,
+      "attack_dominant_format": "float",
+      "attack_share": 1.0,
+      "flagged": false,
+      "format_only_accuracy": NaN
+    },
+    {
+      "column": "tcp.srcport",
+      "normal_dominant_format": "float",
+      "normal_share": 1.0,
+      "attack_dominant_format": "float",
+      "attack_share": 0.9909062989235874,
+      "flagged": false,
+      "format_only_accuracy": NaN
+    },
+    {
+      "column": "udp.port",
+      "normal_dominant_format": "float",
+      "normal_share": 1.0,
+      "attack_dominant_format": "float",
+      "attack_share": 1.0,
+      "flagged": false,
+      "format_only_accuracy": NaN
+    },
+    {
+      "column": "udp.stream",
+      "normal_dominant_format": "float",
+      "normal_share": 1.0,
+      "attack_dominant_format": "float",
+      "attack_share": 1.0,
+      "flagged": false,
+      "format_only_accuracy": NaN
+    },
+    {
+      "column": "udp.time_delta",
+      "normal_dominant_format": "float",
+      "normal_share": 1.0,
+      "attack_dominant_format": "float",
+      "attack_share": 1.0,
+      "flagged": false,
+      "format_only_accuracy": NaN
+    },
+    {
+      "column": "dns.qry.name",
+      "normal_dominant_format": "float",
+      "normal_share": 1.0,
+      "attack_dominant_format": "float",
+      "attack_share": 1.0,
+      "flagged": false,
+      "format_only_accuracy": NaN
+    },
+    {
+      "column": "dns.qry.qu",
+      "normal_dominant_format": "float",
+      "normal_share": 1.0,
+      "attack_dominant_format": "float",
+      "attack_share": 1.0,
+      "flagged": false,
+      "format_only_accuracy": NaN
+    },
+    {
+      "column": "dns.qry.type",
+      "normal_dominant_format": "float",
+      "normal_share": 1.0,
+      "attack_dominant_format": "float",
+      "attack_share": 1.0,
+      "flagged": false,
+      "format_only_accuracy": NaN
+    },
+    {
+      "column": "dns.retransmission",
+      "normal_dominant_format": "float",
+      "normal_share": 1.0,
+      "attack_dominant_format": "float",
+      "attack_share": 1.0,
+      "flagged": false,
+      "format_only_accuracy": NaN
+    },
+    {
+      "column": "dns.retransmit_request",
+      "normal_dominant_format": "float",
+      "normal_share": 1.0,
+      "attack_dominant_format": "float",
+      "attack_share": 1.0,
+      "flagged": false,
+      "format_only_accuracy": NaN
+    },
+    {
+      "column": "dns.retransmit_request_in",
+      "normal_dominant_format": "float",
+      "normal_share": 1.0,
+      "attack_dominant_format": "float",
+      "attack_share": 1.0,
+      "flagged": false,
+      "format_only_accuracy": NaN
+    },
+    {
+      "column": "mqtt.conflag.cleansess",
+      "normal_dominant_format": "float",
+      "normal_share": 1.0,
+      "attack_dominant_format": "float",
+      "attack_share": 1.0,
+      "flagged": false,
+      "format_only_accuracy": NaN
+    },
+    {
+      "column": "mqtt.conflags",
+      "normal_dominant_format": "float",
+      "normal_share": 1.0,
+      "attack_dominant_format": "float",
+      "attack_share": 1.0,
+      "flagged": false,
+      "format_only_accuracy": NaN
+    },
+    {
+      "column": "mqtt.hdrflags",
+      "normal_dominant_format": "float",
+      "normal_share": 1.0,
+      "attack_dominant_format": "float",
+      "attack_share": 1.0,
+      "flagged": false,
+      "format_only_accuracy": NaN
+    },
+    {
+      "column": "mqtt.len",
+      "normal_dominant_format": "float",
+      "normal_share": 1.0,
+      "attack_dominant_format": "float",
+      "attack_share": 1.0,
+      "flagged": false,
+      "format_only_accuracy": NaN
+    },
+    {
+      "column": "mqtt.msg_decoded_as",
+      "normal_dominant_format": "float",
+      "normal_share": 1.0,
+      "attack_dominant_format": "float",
+      "attack_share": 1.0,
+      "flagged": false,
+      "format_only_accuracy": NaN
+    },
+    {
+      "column": "mqtt.msgtype",
+      "normal_dominant_format": "float",
+      "normal_share": 1.0,
+      "attack_dominant_format": "float",
+      "attack_share": 1.0,
+      "flagged": false,
+      "format_only_accuracy": NaN
+    },
+    {
+      "column": "mqtt.proto_len",
+      "normal_dominant_format": "float",
+      "normal_share": 1.0,
+      "attack_dominant_format": "float",
+      "attack_share": 1.0,
+      "flagged": false,
+      "format_only_accuracy": NaN
+    },
+    {
+      "column": "mqtt.topic_len",
+      "normal_dominant_format": "float",
+      "normal_share": 1.0,
+      "attack_dominant_format": "float",
+      "attack_share": 1.0,
+      "flagged": false,
+      "format_only_accuracy": NaN
+    },
+    {
+      "column": "mqtt.ver",
+      "normal_dominant_format": "float",
+      "normal_share": 1.0,
+      "attack_dominant_format": "float",
+      "attack_share": 1.0,
+      "flagged": false,
+      "format_only_accuracy": NaN
+    },
+    {
+      "column": "mbtcp.len",
+      "normal_dominant_format": "float",
+      "normal_share": 1.0,
+      "attack_dominant_format": "float",
+      "attack_share": 1.0,
+      "flagged": false,
+      "format_only_accuracy": NaN
+    },
+    {
+      "column": "mbtcp.trans_id",
+      "normal_dominant_format": "float",
+      "normal_share": 1.0,
+      "attack_dominant_format": "float",
+      "attack_share": 1.0,
+      "flagged": false,
+      "format_only_accuracy": NaN
+    },
+    {
+      "column": "mbtcp.unit_id",
+      "normal_dominant_format": "float",
+      "normal_share": 1.0,
+      "attack_dominant_format": "float",
+      "attack_share": 1.0,
+      "flagged": false,
+      "format_only_accuracy": NaN
+    }
+  ],
+  "runs": [
+    {
+      "fix_artifact": false,
+      "seed": 0,
+      "n_features": 51,
+      "duplicates_removed": 5935,
+      "test_attack_share": 0.8413116481201027,
+      "best_single_feature": {
+        "auc": 1.0,
+        "feature": "mqtt.topic_0.0"
+      },
+      "supervised_mlp": {
+        "f1": 1.0,
+        "auc_roc": 1.0,
+        "accuracy": 1.0
+      },
+      "central_ae": {
+        "auc_roc": 0.9992101341330067,
+        "auc_pr": 0.9992209191252176,
+        "precision": 0.9983591186122832,
+        "recall": 1.0,
+        "f1": 0.9991788856304985,
+        "fpr": 0.008713692946058092
+      }
+    },
+    {
+      "fix_artifact": false,
+      "seed": 1,
+      "n_features": 51,
+      "duplicates_removed": 5935,
+      "test_attack_share": 0.8413116481201027,
+      "best_single_feature": {
+        "auc": 1.0,
+        "feature": "mqtt.topic_0.0"
+      },
+      "supervised_mlp": {
+        "f1": 0.9999608687145373,
+        "auc_roc": 0.9995859390755627,
+        "accuracy": 0.9999341542108382
+      },
+      "central_ae": {
+        "auc_roc": 0.9977206757993893,
+        "auc_pr": 0.9976587037763647,
+        "precision": 0.9971125331668488,
+        "recall": 1.0,
+        "f1": 0.9985541792036262,
+        "fpr": 0.015352697095435684
+      }
+    },
+    {
+      "fix_artifact": false,
+      "seed": 2,
+      "n_features": 51,
+      "duplicates_removed": 5935,
+      "test_attack_share": 0.8413116481201027,
+      "best_single_feature": {
+        "auc": 1.0,
+        "feature": "mqtt.topic_0.0"
+      },
+      "supervised_mlp": {
+        "f1": 0.9999804339744468,
+        "auc_roc": 0.9997925676551194,
+        "accuracy": 0.9999670771054191
+      },
+      "central_ae": {
+        "auc_roc": 0.9975623989813127,
+        "auc_pr": 0.9978806749523212,
+        "precision": 0.9976964822551049,
+        "recall": 1.0,
+        "f1": 0.9988469130494264,
+        "fpr": 0.012240663900414938
+      }
+    },
+    {
+      "fix_artifact": true,
+      "seed": 0,
+      "n_features": 47,
+      "duplicates_removed": 6043,
+      "test_attack_share": 0.8411966262519768,
+      "best_single_feature": {
+        "auc": 0.6536916329227727,
+        "feature": "tcp.seq"
+      },
+      "supervised_mlp": {
+        "f1": 0.9471085509089548,
+        "auc_roc": 0.9067330769685815,
+        "accuracy": 0.9068265682656826
+      },
+      "central_ae": {
+        "auc_roc": 0.7379960661196137,
+        "auc_pr": 0.9462968400119878,
+        "precision": 0.9967494775946134,
+        "recall": 0.5044258185806048,
+        "f1": 0.669856708189218,
+        "fpr": 0.008713692946058092
+      }
+    },
+    {
+      "fix_artifact": true,
+      "seed": 1,
+      "n_features": 47,
+      "duplicates_removed": 6043,
+      "test_attack_share": 0.8411966262519768,
+      "best_single_feature": {
+        "auc": 0.660269985822039,
+        "feature": "tcp.seq"
+      },
+      "supervised_mlp": {
+        "f1": 0.9482645710543549,
+        "auc_roc": 0.9069582154816054,
+        "accuracy": 0.9089022140221402
+      },
+      "central_ae": {
+        "auc_roc": 0.7207611569372223,
+        "auc_pr": 0.9423982637716046,
+        "precision": 0.9950268086098376,
+        "recall": 0.5015274949083504,
+        "f1": 0.6669097158928153,
+        "fpr": 0.013278008298755186
+      }
+    },
+    {
+      "fix_artifact": true,
+      "seed": 2,
+      "n_features": 47,
+      "duplicates_removed": 6043,
+      "test_attack_share": 0.8411966262519768,
+      "best_single_feature": {
+        "auc": 0.6548266742637829,
+        "feature": "tcp.seq"
+      },
+      "supervised_mlp": {
+        "f1": 0.9478685396831334,
+        "auc_roc": 0.9073569990762549,
+        "accuracy": 0.908177385345282
+      },
+      "central_ae": {
+        "auc_roc": 0.7251095200360397,
+        "auc_pr": 0.9431670991193555,
+        "precision": 0.9971945137157108,
+        "recall": 0.5011749960833464,
+        "f1": 0.6670837243248879,
+        "fpr": 0.007468879668049793
+      }
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "method": {
+    "model": "iforest",
+    "dataset": "batadal"
+  },
+  "seed": 2,
+  "train_time_s": 0.2755013999994844,
+  "eval": {
+    "per_client": [
+      {
+        "client": "quarter1",
+        "main": {
+          "auc_roc": 0.5989749425998389,
+          "auc_pr": 0.20646249367891334,
+          "precision": 0.3275862068965517,
+          "recall": 0.021134593993325918,
+          "f1": 0.03970741901776385,
+          "fpr": 0.007332205301748449,
+          "confusion": {
+            "tn": 5280,
+            "fp": 39,
+            "fn": 880,
+            "tp": 19
+          },
+          "event_recall": 0.5714285714285714,
+          "n_events": 14,
+          "mean_delay_s": 32.25,
+          "false_alarm_episodes_per_hour": 24.365482233502537,
+          "ref_best_f1_oracle": 0.27795100222717145,
+          "ref_point_adjusted_f1": 0.7592592592592592
+        }
+      },
+      {
+        "client": "quarter2",
+        "main": {
+          "auc_roc": 0.5989749425998389,
+          "auc_pr": 0.20646249367891334,
+          "precision": 0.3333333333333333,
+          "recall": 0.010011123470522803,
+          "f1": 0.019438444924406047,
+          "fpr": 0.00338409475465313,
+          "confusion": {
+            "tn": 5301,
+            "fp": 18,
+            "fn": 890,
+            "tp": 9
+          },
+          "event_recall": 0.42857142857142855,
+          "n_events": 14,
+          "mean_delay_s": 32.0,
+          "false_alarm_episodes_per_hour": 12.182741116751268,
+          "ref_best_f1_oracle": 0.27795100222717145,
+          "ref_point_adjusted_f1": 0.6384558277654045
+        }
+      },
+      {
+        "client": "quarter3",
+        "main": {
+          "auc_roc": 0.5989749425998389,
+          "auc_pr": 0.20646249367891334,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "fpr": 0.00018800526414739614,
+          "confusion": {
+            "tn": 5318,
+            "fp": 1,
+            "fn": 899,
+            "tp": 0
+          },
+          "event_recall": 0.0,
+          "n_events": 14,
+          "mean_delay_s": NaN,
+          "false_alarm_episodes_per_hour": 0.676818950930626,
+          "ref_best_f1_oracle": 0.27795100222717145,
+          "ref_point_adjusted_f1": 0.0
+        }
+      },
+      {
+        "client": "quarter4",
+        "main": {
+          "auc_roc": 0.5989749425998389,
+          "auc_pr": 0.20646249367891334,
+          "precision": 0.29245283018867924,
+          "recall": 0.034482758620689655,
+          "f1": 0.061691542288557215,
+          "fpr": 0.01410039481105471,
+          "confusion": {
+            "tn": 5244,
+            "fp": 75,
+            "fn": 868,
+            "tp": 31
+          },
+          "event_recall": 0.8571428571428571,
+          "n_events": 14,
+          "mean_delay_s": 22.083333333333332,
+          "false_alarm_episodes_per_hour": 46.02368866328257,
+          "ref_best_f1_oracle": 0.27795100222717145,
+          "ref_point_adjusted_f1": 0.8493797991730655
+        }
+      }
+    ],
+    "summary": {
+      "main.auc_roc": {
+        "mean": 0.5989749425998389,
+        "std": 0.0
+      },
+      "main.auc_pr": {
+        "mean": 0.20646249367891334,
+        "std": 0.0
+      },
+      "main.precision": {
+        "mean": 0.2383430926046411,
+        "std": 0.13849437964767009
+      },
+      "main.recall": {
+        "mean": 0.016407119021134592,
+        "std": 0.012837251265387976
+      },
+      "main.f1": {
+        "mean": 0.030209351557681778,
+        "std": 0.02296714484829276
+      },
+      "main.fpr": {
+        "mean": 0.006251175032900921,
+        "std": 0.0051904011052752285
+      },
+      "main.event_recall": {
+        "mean": 0.4642857142857143,
+        "std": 0.30929478706587094
+      },
+      "main.n_events": {
+        "mean": 14.0,
+        "std": 0.0
+      },
+      "main.mean_delay_s": {
+        "mean": 28.777777777777775,
+        "std": 4.7347872049906545
+      },
+      "main.false_alarm_episodes_per_hour": {
+        "mean": 20.81218274111675,
+        "std": 16.79394314818189
+      },
+      "main.ref_best_f1_oracle": {
+        "mean": 0.27795100222717145,
+        "std": 0.0
+      },
+      "main.ref_point_adjusted_f1": {
+        "mean": 0.5617737215494323,
+        "std": 0.33286170293674805
+      }
+    }
+  },
+  "wall_time_s": 0.4208744000643492
+}

@@ -1,0 +1,79 @@
+[
+  {
+    "config": "stgnn_fedavg",
+    "component": "node_emb",
+    "n": 12,
+    "mean": 0.5441206233555961,
+    "std": 0.014257204663084014
+  },
+  {
+    "config": "gdn_fedavg",
+    "component": "node_emb",
+    "n": 12,
+    "mean": 0.5423527030727288,
+    "std": 0.053517776052457826
+  },
+  {
+    "config": "hybrid_fedavg",
+    "component": "node_emb (graph)",
+    "n": 12,
+    "mean": 0.6475439599033298,
+    "std": 0.048164906187886235
+  },
+  {
+    "config": "hybrid_fedavg",
+    "component": "node_in (input map)",
+    "n": 12,
+    "mean": 0.617277998023739,
+    "std": 0.022321786884899292
+  },
+  {
+    "config": "grufact_fedavg",
+    "component": "node_in (input map)",
+    "n": 12,
+    "mean": 0.5938962105789493,
+    "std": 0.023987391410785864
+  },
+  {
+    "config": "grufact_fedavg",
+    "component": "node_out (output map)",
+    "n": 12,
+    "mean": 0.6705626391418741,
+    "std": 0.019183038521716426
+  },
+  {
+    "config": "gru_fedavg",
+    "component": "gru.weight_ih_l0 (input weights)",
+    "n": 12,
+    "mean": 0.6214448135052442,
+    "std": 0.03483278051360802
+  },
+  {
+    "config": "gru_fedavg",
+    "component": "head (output layer)",
+    "n": 12,
+    "mean": 0.7458063978475423,
+    "std": 0.028033541332646284
+  },
+  {
+    "config": "gru_fedpg_head",
+    "component": "gru.weight_ih_l0 (input weights; head private)",
+    "n": 12,
+    "mean": 0.6274271700179769,
+    "std": 0.03669096865183354
+  },
+  {
+    "config": "mlp_fedavg",
+    "component": "net.1 (input layer, all time steps)",
+    "n": 12,
+    "mean": 0.6450438706144267,
+    "std": 0.018986986380161736
+  },
+  {
+    "config": "mlp_fedavg",
+    "component": "net.6 (output layer)",
+    "n": 12,
+    "mean": 0.6691548507684798,
+    "std": 0.023764259425902063
+  }
+]

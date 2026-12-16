@@ -1,0 +1,102 @@
+[
+ {
+  "dataset": "HAI 21.03",
+  "attacker": "name: same number",
+  "loop pairs": 45,
+  "candidates": 482,
+  "loop-AUC": 0.557,
+  "95% loop-bootstrap CI": "[0.494, 0.662]",
+  "ci_lo": 0.4937566147025171,
+  "ci_hi": 0.6620806023518367
+ },
+ {
+  "dataset": "HAI 21.03",
+  "attacker": "name: same number + letter",
+  "loop pairs": 45,
+  "candidates": 482,
+  "loop-AUC": 0.58,
+  "95% loop-bootstrap CI": "[0.509, 0.692]",
+  "ci_lo": 0.5089557566924559,
+  "ci_hi": 0.6920674047651093
+ },
+ {
+  "dataset": "HAI 21.03",
+  "attacker": "raw data: |corr|, client mean of AUCs",
+  "loop pairs": 45,
+  "candidates": 482,
+  "loop-AUC": 0.671,
+  "95% loop-bootstrap CI": "[0.523, 0.839]",
+  "ci_lo": 0.5226343662345126,
+  "ci_hi": 0.8388240749546982
+ },
+ {
+  "dataset": "HAI 23.05",
+  "attacker": "name: same number",
+  "loop pairs": 38,
+  "candidates": 496,
+  "loop-AUC": 0.579,
+  "95% loop-bootstrap CI": "[0.490, 0.732]",
+  "ci_lo": 0.48956300686213344,
+  "ci_hi": 0.7318306730914017
+ },
+ {
+  "dataset": "HAI 23.05",
+  "attacker": "name: same number + letter",
+  "loop pairs": 38,
+  "candidates": 496,
+  "loop-AUC": 0.657,
+  "95% loop-bootstrap CI": "[0.554, 0.788]",
+  "ci_lo": 0.5537910215694059,
+  "ci_hi": 0.788386538171962
+ },
+ {
+  "dataset": "HAI 23.05",
+  "attacker": "raw data: |corr|, client mean of AUCs",
+  "loop pairs": 38,
+  "candidates": 496,
+  "loop-AUC": 0.701,
+  "95% loop-bootstrap CI": "[0.591, 0.840]",
+  "ci_lo": 0.5907871549818184,
+  "ci_hi": 0.8403579144587809
+ },
+ {
+  "dataset": "BATADAL",
+  "attacker": "name: same number",
+  "loop pairs": 51,
+  "candidates": 600,
+  "loop-AUC": 0.522,
+  "95% loop-bootstrap CI": "[0.470, 0.647]",
+  "ci_lo": 0.46994535519125685,
+  "ci_hi": 0.6474677546398856
+ },
+ {
+  "dataset": "BATADAL",
+  "attacker": "name: same number + letter",
+  "loop pairs": 51,
+  "candidates": 600,
+  "loop-AUC": 0.52,
+  "95% loop-bootstrap CI": "[0.449, 0.634]",
+  "ci_lo": 0.4489702985019144,
+  "ci_hi": 0.6342101918922352
+ },
+ {
+  "dataset": "BATADAL",
+  "attacker": "name: number distance (BATADAL)",
+  "loop pairs": 51,
+  "candidates": 600,
+  "loop-AUC": 0.686,
+  "95% loop-bootstrap CI": "[0.629, 0.745]",
+  "ci_lo": 0.6285625569490815,
+  "ci_hi": 0.7449918614114638
+ },
+ {
+  "dataset": "BATADAL",
+  "attacker": "raw data: |corr|, client mean of AUCs",
+  "loop pairs": 51,
+  "candidates": 600,
+  "loop-AUC": 0.582,
+  "95% loop-bootstrap CI": "[0.409, 0.774]",
+  "ci_lo": 0.40890762567645433,
+  "ci_hi": 0.7736888872568884
+ }
+]

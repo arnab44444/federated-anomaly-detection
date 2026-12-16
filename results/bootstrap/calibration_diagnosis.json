@@ -1,0 +1,256 @@
+{
+ "summary": [
+  {
+   "config": "gru_fedavg",
+   "output layer": "shared",
+   "residual": false,
+   "HAI sites failing (seeds 0-2)": "0/42",
+   "HAI sites failing (seeds 3-7)": "0/70",
+   "median score/threshold at failing sites": "\u2013",
+   "Spearman rho (client extrapolation vs FPR)": 0.3186813186813187,
+   "p": 0.26678496081136144
+  },
+  {
+   "config": "mlp_fedavg",
+   "output layer": "shared",
+   "residual": false,
+   "HAI sites failing (seeds 0-2)": "0/42",
+   "HAI sites failing (seeds 3-7)": "\u2013",
+   "median score/threshold at failing sites": "\u2013",
+   "Spearman rho (client extrapolation vs FPR)": -0.39780219780219783,
+   "p": 0.1589507745108346
+  },
+  {
+   "config": "gdn_fedavg",
+   "output layer": "shared",
+   "residual": false,
+   "HAI sites failing (seeds 0-2)": "1/42",
+   "HAI sites failing (seeds 3-7)": "\u2013",
+   "median score/threshold at failing sites": "0.92",
+   "Spearman rho (client extrapolation vs FPR)": 0.5780219780219781,
+   "p": 0.030383014145237
+  },
+  {
+   "config": "gru_fedpg_full",
+   "output layer": "private",
+   "residual": false,
+   "HAI sites failing (seeds 0-2)": "14/42",
+   "HAI sites failing (seeds 3-7)": "27/70",
+   "median score/threshold at failing sites": "1.34",
+   "Spearman rho (client extrapolation vs FPR)": 0.35824175824175825,
+   "p": 0.208498124790767
+  },
+  {
+   "config": "gru_local",
+   "output layer": "local",
+   "residual": false,
+   "HAI sites failing (seeds 0-2)": "20/42",
+   "HAI sites failing (seeds 3-7)": "31/70",
+   "median score/threshold at failing sites": "1.29",
+   "Spearman rho (client extrapolation vs FPR)": 0.0989010989010989,
+   "p": 0.7365853699253173
+  },
+  {
+   "config": "gdn_fedpg",
+   "output layer": "private",
+   "residual": false,
+   "HAI sites failing (seeds 0-2)": "28/42",
+   "HAI sites failing (seeds 3-7)": "\u2013",
+   "median score/threshold at failing sites": "0.95",
+   "Spearman rho (client extrapolation vs FPR)": 0.4901098901098901,
+   "p": 0.07522006672685848
+  },
+  {
+   "config": "stgnn_fedavg",
+   "output layer": "shared",
+   "residual": true,
+   "HAI sites failing (seeds 0-2)": "0/42",
+   "HAI sites failing (seeds 3-7)": "\u2013",
+   "median score/threshold at failing sites": "\u2013",
+   "Spearman rho (client extrapolation vs FPR)": 0.0022002213534027884,
+   "p": 0.9940439800944258
+  },
+  {
+   "config": "stgnn_fedpg",
+   "output layer": "private",
+   "residual": true,
+   "HAI sites failing (seeds 0-2)": "0/42",
+   "HAI sites failing (seeds 3-7)": "0/70",
+   "median score/threshold at failing sites": "\u2013",
+   "Spearman rho (client extrapolation vs FPR)": -0.06813186813186813,
+   "p": 0.8169838797817922
+  },
+  {
+   "config": "hybrid_fedavg",
+   "output layer": "shared",
+   "residual": true,
+   "HAI sites failing (seeds 0-2)": "0/42",
+   "HAI sites failing (seeds 3-7)": "\u2013",
+   "median score/threshold at failing sites": "\u2013",
+   "Spearman rho (client extrapolation vs FPR)": -0.18681318681318684,
+   "p": 0.5225040123791592
+  },
+  {
+   "config": "hybrid_fedpg",
+   "output layer": "private",
+   "residual": true,
+   "HAI sites failing (seeds 0-2)": "0/42",
+   "HAI sites failing (seeds 3-7)": "0/70",
+   "median score/threshold at failing sites": "\u2013",
+   "Spearman rho (client extrapolation vs FPR)": -0.22637362637362637,
+   "p": 0.4364347945560527
+  },
+  {
+   "config": "hybrid_local",
+   "output layer": "local",
+   "residual": true,
+   "HAI sites failing (seeds 0-2)": "0/42",
+   "HAI sites failing (seeds 3-7)": "\u2013",
+   "median score/threshold at failing sites": "\u2013",
+   "Spearman rho (client extrapolation vs FPR)": 0.032967032967032975,
+   "p": 0.9109186530718452
+  }
+ ],
+ "clients": [
+  {
+   "dataset": "HAI 21.03",
+   "client": 0,
+   "extrapolation": 0.02469587765851796,
+   "mean_shift": 0.3556320071220398,
+   "fails": 0,
+   "sites": 8,
+   "mean_fpr": 0.10240310708868233,
+   "rank of extrapolation within dataset": 5
+  },
+  {
+   "dataset": "HAI 21.03",
+   "client": 1,
+   "extrapolation": 0.010508203199867025,
+   "mean_shift": 0.3836055099964142,
+   "fails": 0,
+   "sites": 8,
+   "mean_fpr": 0.005549963350199028,
+   "rank of extrapolation within dataset": 6
+  },
+  {
+   "dataset": "HAI 21.03",
+   "client": 2,
+   "extrapolation": 0.059501419057568665,
+   "mean_shift": 0.2971994876861572,
+   "fails": 0,
+   "sites": 8,
+   "mean_fpr": 0.0012429754548138497,
+   "rank of extrapolation within dataset": 1
+  },
+  {
+   "dataset": "HAI 21.03",
+   "client": 3,
+   "extrapolation": 0.04579708918455229,
+   "mean_shift": 0.6349025964736938,
+   "fails": 8,
+   "sites": 8,
+   "mean_fpr": 0.7828155700571127,
+   "rank of extrapolation within dataset": 2
+  },
+  {
+   "dataset": "HAI 21.03",
+   "client": 4,
+   "extrapolation": 0.0264371054385706,
+   "mean_shift": 0.2251523733139038,
+   "fails": 8,
+   "sites": 8,
+   "mean_fpr": 0.8451813147098048,
+   "rank of extrapolation within dataset": 3
+  },
+  {
+   "dataset": "HAI 21.03",
+   "client": 5,
+   "extrapolation": 0.024966941622739845,
+   "mean_shift": 0.26346516609191895,
+   "fails": 0,
+   "sites": 8,
+   "mean_fpr": 0.007735589501868122,
+   "rank of extrapolation within dataset": 4
+  },
+  {
+   "dataset": "HAI 23.05",
+   "client": 0,
+   "extrapolation": 0.05895297733688158,
+   "mean_shift": 0.3728103041648865,
+   "fails": 1,
+   "sites": 8,
+   "mean_fpr": 0.14054875144711967,
+   "rank of extrapolation within dataset": 6
+  },
+  {
+   "dataset": "HAI 23.05",
+   "client": 1,
+   "extrapolation": 0.03197531546602663,
+   "mean_shift": 0.4348453879356384,
+   "fails": 0,
+   "sites": 8,
+   "mean_fpr": 0.11684941895397061,
+   "rank of extrapolation within dataset": 8
+  },
+  {
+   "dataset": "HAI 23.05",
+   "client": 2,
+   "extrapolation": 0.06194425501535707,
+   "mean_shift": 0.2316892147064209,
+   "fails": 7,
+   "sites": 8,
+   "mean_fpr": 0.7341989185070121,
+   "rank of extrapolation within dataset": 4
+  },
+  {
+   "dataset": "HAI 23.05",
+   "client": 3,
+   "extrapolation": 0.062021284577838044,
+   "mean_shift": 0.36307597160339355,
+   "fails": 8,
+   "sites": 8,
+   "mean_fpr": 0.26483206084497135,
+   "rank of extrapolation within dataset": 3
+  },
+  {
+   "dataset": "HAI 23.05",
+   "client": 4,
+   "extrapolation": 0.10922947350849013,
+   "mean_shift": 0.3504611551761627,
+   "fails": 0,
+   "sites": 8,
+   "mean_fpr": 0.11724188147540263,
+   "rank of extrapolation within dataset": 2
+  },
+  {
+   "dataset": "HAI 23.05",
+   "client": 5,
+   "extrapolation": 0.12337904937972335,
+   "mean_shift": 0.33914944529533386,
+   "fails": 8,
+   "sites": 8,
+   "mean_fpr": 0.7479758642418558,
+   "rank of extrapolation within dataset": 1
+  },
+  {
+   "dataset": "HAI 23.05",
+   "client": 6,
+   "extrapolation": 0.05321799321784671,
+   "mean_shift": 0.4192259907722473,
+   "fails": 1,
+   "sites": 8,
+   "mean_fpr": 0.16084826858541304,
+   "rank of extrapolation within dataset": 7
+  },
+  {
+   "dataset": "HAI 23.05",
+   "client": 7,
+   "extrapolation": 0.06044090212051065,
+   "mean_shift": 0.42477720975875854,
+   "fails": 0,
+   "sites": 8,
+   "mean_fpr": 0.11677156757865736,
+   "rank of extrapolation within dataset": 5
+  }
+ ]
+}

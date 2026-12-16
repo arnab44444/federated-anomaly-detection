@@ -1,0 +1,2524 @@
+{
+ "paper": [
+  {
+   "family": "paper",
+   "setting": "tuned",
+   "dataset": "HAI 21.03",
+   "key": "cost_gru",
+   "comparison": "GRU: cost of privacy",
+   "metric": "AUC-PR",
+   "delta": 0.14024859407038812,
+   "p": 0.006475683674921886,
+   "p_holm": 0.2331246122971879
+  },
+  {
+   "family": "paper",
+   "setting": "tuned",
+   "dataset": "HAI 21.03",
+   "key": "gain_gru",
+   "comparison": "GRU: gain from federation",
+   "metric": "AUC-PR",
+   "delta": 0.19885770244924542,
+   "p": 0.004708192478760963,
+   "p_holm": 0.18361950667167756
+  },
+  {
+   "family": "paper",
+   "setting": "tuned",
+   "dataset": "HAI 21.03",
+   "key": "gru_private_vs_local",
+   "comparison": "GRU FedPG vs GRU local",
+   "metric": "AUC-PR",
+   "delta": 0.05860910837885732,
+   "p": 0.03177702608292531,
+   "p_holm": 0.7308715999072822
+  },
+  {
+   "family": "paper",
+   "setting": "tuned",
+   "dataset": "HAI 21.03",
+   "key": "cost_stgnn",
+   "comparison": "ST-GNN: cost of privacy",
+   "metric": "AUC-PR",
+   "delta": 0.017803668250473526,
+   "p": 0.08361890488613276,
+   "p_holm": 1.0
+  },
+  {
+   "family": "paper",
+   "setting": "tuned",
+   "dataset": "HAI 21.03",
+   "key": "cost_hybrid",
+   "comparison": "Hybrid: cost of privacy",
+   "metric": "AUC-PR",
+   "delta": 0.03100345177688979,
+   "p": 0.0364918157335865,
+   "p_holm": 0.7663281304053166
+  },
+  {
+   "family": "paper",
+   "setting": "tuned",
+   "dataset": "HAI 21.03",
+   "key": "stgnn_vs_grupriv",
+   "comparison": "ST-GNN FedPG vs GRU FedPG",
+   "metric": "AUC-PR",
+   "delta": -0.0027726488638354363,
+   "p": 0.7656680503297827,
+   "p_holm": 1.0
+  },
+  {
+   "family": "paper",
+   "setting": "tuned",
+   "dataset": "HAI 21.03",
+   "key": "hybrid_vs_grupriv",
+   "comparison": "Hybrid FedPG vs GRU FedPG",
+   "metric": "AUC-PR",
+   "delta": 0.03248804937722116,
+   "p": 0.1616310180375143,
+   "p_holm": 1.0
+  },
+  {
+   "family": "paper",
+   "setting": "tuned",
+   "dataset": "HAI 21.03",
+   "key": "hybridlocal_vs_grupriv",
+   "comparison": "Hybrid local vs GRU FedPG",
+   "metric": "AUC-PR",
+   "delta": 0.04137500038375295,
+   "p": 0.022285083602134565,
+   "p_holm": 0.5571270900533641
+  },
+  {
+   "family": "paper",
+   "setting": "tuned",
+   "dataset": "HAI 21.03",
+   "key": "best_vs_stgnnpriv",
+   "comparison": "Shared GRU vs private ST-GNN",
+   "metric": "AUC-PR",
+   "delta": 0.14302124293422355,
+   "p": 0.008897236632751732,
+   "p_holm": 0.28471157224805543
+  },
+  {
+   "family": "paper",
+   "setting": "tuned",
+   "dataset": "HAI 21.03",
+   "key": "recall_stgnn_vs_grupriv",
+   "comparison": "ST-GNN FedPG vs GRU FedPG (event recall)",
+   "metric": "event recall",
+   "delta": -0.2322222222222223,
+   "p": 0.0023496969883981316,
+   "p_holm": 0.10338666748951779
+  },
+  {
+   "family": "paper",
+   "setting": "tuned",
+   "dataset": "HAI 21.03",
+   "key": "rocauc_stgnn_vs_grupriv",
+   "comparison": "ST-GNN FedPG vs GRU FedPG (AUC-ROC)",
+   "metric": "AUC-ROC",
+   "delta": 0.054064695043822386,
+   "p": 0.0043051649753419055,
+   "p_holm": 0.17220659901367621
+  },
+  {
+   "family": "paper",
+   "setting": "tuned",
+   "dataset": "HAI 23.05",
+   "key": "cost_gru",
+   "comparison": "GRU: cost of privacy",
+   "metric": "AUC-PR",
+   "delta": 0.09619013860840002,
+   "p": 0.0020237629305832052,
+   "p_holm": 0.09511685773741065
+  },
+  {
+   "family": "paper",
+   "setting": "tuned",
+   "dataset": "HAI 23.05",
+   "key": "gain_gru",
+   "comparison": "GRU: gain from federation",
+   "metric": "AUC-PR",
+   "delta": 0.10337569266887588,
+   "p": 0.0005347677843212136,
+   "p_holm": 0.02769927722986293
+  },
+  {
+   "family": "paper",
+   "setting": "tuned",
+   "dataset": "HAI 23.05",
+   "key": "gru_private_vs_local",
+   "comparison": "GRU FedPG vs GRU local",
+   "metric": "AUC-PR",
+   "delta": 0.007185554060475857,
+   "p": 0.0844133827799994,
+   "p_holm": 1.0
+  },
+  {
+   "family": "paper",
+   "setting": "tuned",
+   "dataset": "HAI 23.05",
+   "key": "cost_stgnn",
+   "comparison": "ST-GNN: cost of privacy",
+   "metric": "AUC-PR",
+   "delta": 0.0017688699440060092,
+   "p": 0.7104084707453199,
+   "p_holm": 1.0
+  },
+  {
+   "family": "paper",
+   "setting": "tuned",
+   "dataset": "HAI 23.05",
+   "key": "cost_hybrid",
+   "comparison": "Hybrid: cost of privacy",
+   "metric": "AUC-PR",
+   "delta": -0.0011119224827295566,
+   "p": 0.8428024152251756,
+   "p_holm": 1.0
+  },
+  {
+   "family": "paper",
+   "setting": "tuned",
+   "dataset": "HAI 23.05",
+   "key": "stgnn_vs_grupriv",
+   "comparison": "ST-GNN FedPG vs GRU FedPG",
+   "metric": "AUC-PR",
+   "delta": -0.01689493052505599,
+   "p": 0.14434859497016192,
+   "p_holm": 1.0
+  },
+  {
+   "family": "paper",
+   "setting": "tuned",
+   "dataset": "HAI 23.05",
+   "key": "hybrid_vs_grupriv",
+   "comparison": "Hybrid FedPG vs GRU FedPG",
+   "metric": "AUC-PR",
+   "delta": 0.005730041146860089,
+   "p": 0.6708508029470026,
+   "p_holm": 1.0
+  },
+  {
+   "family": "paper",
+   "setting": "tuned",
+   "dataset": "HAI 23.05",
+   "key": "hybridlocal_vs_grupriv",
+   "comparison": "Hybrid local vs GRU FedPG",
+   "metric": "AUC-PR",
+   "delta": 0.032650366423228404,
+   "p": 0.058820196738627394,
+   "p_holm": 1.0
+  },
+  {
+   "family": "paper",
+   "setting": "tuned",
+   "dataset": "HAI 23.05",
+   "key": "best_vs_stgnnpriv",
+   "comparison": "Shared GRU vs private ST-GNN",
+   "metric": "AUC-PR",
+   "delta": 0.11308506913345602,
+   "p": 0.003113457201378137,
+   "p_holm": 0.13076520245788176
+  },
+  {
+   "family": "paper",
+   "setting": "tuned",
+   "dataset": "HAI 23.05",
+   "key": "recall_stgnn_vs_grupriv",
+   "comparison": "ST-GNN FedPG vs GRU FedPG (event recall)",
+   "metric": "event recall",
+   "delta": -0.24839743589743582,
+   "p": 0.0003847933958002789,
+   "p_holm": 0.02077884337321506
+  },
+  {
+   "family": "paper",
+   "setting": "tuned",
+   "dataset": "HAI 23.05",
+   "key": "rocauc_stgnn_vs_grupriv",
+   "comparison": "ST-GNN FedPG vs GRU FedPG (AUC-ROC)",
+   "metric": "AUC-ROC",
+   "delta": 0.02469797625161607,
+   "p": 0.07357272103638018,
+   "p_holm": 1.0
+  },
+  {
+   "family": "paper",
+   "setting": "tuned",
+   "dataset": "BATADAL",
+   "key": "cost_gru",
+   "comparison": "GRU: cost of privacy",
+   "metric": "AUC-PR",
+   "delta": 0.003907429938680318,
+   "p": 0.5984787611748725,
+   "p_holm": 1.0
+  },
+  {
+   "family": "paper",
+   "setting": "tuned",
+   "dataset": "BATADAL",
+   "key": "gain_gru",
+   "comparison": "GRU: gain from federation",
+   "metric": "AUC-PR",
+   "delta": 0.055400202776092956,
+   "p": 0.01993896547137166,
+   "p_holm": 0.5383520677270348
+  },
+  {
+   "family": "paper",
+   "setting": "tuned",
+   "dataset": "BATADAL",
+   "key": "gru_private_vs_local",
+   "comparison": "GRU FedPG vs GRU local",
+   "metric": "AUC-PR",
+   "delta": 0.05149277283741264,
+   "p": 0.03318130598627013,
+   "p_holm": 0.7308715999072822
+  },
+  {
+   "family": "paper",
+   "setting": "tuned",
+   "dataset": "BATADAL",
+   "key": "cost_stgnn",
+   "comparison": "ST-GNN: cost of privacy",
+   "metric": "AUC-PR",
+   "delta": 0.016430867893432326,
+   "p": 0.18769286451996253,
+   "p_holm": 1.0
+  },
+  {
+   "family": "paper",
+   "setting": "tuned",
+   "dataset": "BATADAL",
+   "key": "cost_hybrid",
+   "comparison": "Hybrid: cost of privacy",
+   "metric": "AUC-PR",
+   "delta": 0.011732600634971871,
+   "p": 0.04760515559012165,
+   "p_holm": 0.952103111802433
+  },
+  {
+   "family": "paper",
+   "setting": "tuned",
+   "dataset": "BATADAL",
+   "key": "stgnn_vs_grupriv",
+   "comparison": "ST-GNN FedPG vs GRU FedPG",
+   "metric": "AUC-PR",
+   "delta": -0.20266188709173158,
+   "p": 0.006592840403444056,
+   "p_holm": 0.2331246122971879
+  },
+  {
+   "family": "paper",
+   "setting": "tuned",
+   "dataset": "BATADAL",
+   "key": "hybrid_vs_grupriv",
+   "comparison": "Hybrid FedPG vs GRU FedPG",
+   "metric": "AUC-PR",
+   "delta": -0.051245543678754744,
+   "p": 0.020508164585476035,
+   "p_holm": 0.5383520677270348
+  },
+  {
+   "family": "paper",
+   "setting": "tuned",
+   "dataset": "BATADAL",
+   "key": "hybridlocal_vs_grupriv",
+   "comparison": "Hybrid local vs GRU FedPG",
+   "metric": "AUC-PR",
+   "delta": -0.1395997642727352,
+   "p": 7.115573003114886e-05,
+   "p_holm": 0.003913565151713187
+  },
+  {
+   "family": "paper",
+   "setting": "tuned",
+   "dataset": "BATADAL",
+   "key": "best_vs_stgnnpriv",
+   "comparison": "Shared GRU vs private ST-GNN",
+   "metric": "AUC-PR",
+   "delta": 0.2065693170304119,
+   "p": 0.008188455897864204,
+   "p_holm": 0.27021904462951873
+  },
+  {
+   "family": "paper",
+   "setting": "tuned",
+   "dataset": "BATADAL",
+   "key": "recall_stgnn_vs_grupriv",
+   "comparison": "ST-GNN FedPG vs GRU FedPG (event recall)",
+   "metric": "event recall",
+   "delta": -0.13095238095238101,
+   "p": 0.11503021461995735,
+   "p_holm": 1.0
+  },
+  {
+   "family": "paper",
+   "setting": "tuned",
+   "dataset": "BATADAL",
+   "key": "rocauc_stgnn_vs_grupriv",
+   "comparison": "ST-GNN FedPG vs GRU FedPG (AUC-ROC)",
+   "metric": "AUC-ROC",
+   "delta": -0.12609031899760081,
+   "p": 0.011717941283010931,
+   "p_holm": 0.35153823849032795
+  },
+  {
+   "family": "paper",
+   "setting": "default",
+   "dataset": "HAI 21.03",
+   "key": "cost_gru",
+   "comparison": "GRU: cost of privacy",
+   "metric": "AUC-PR",
+   "delta": 0.17188485292335298,
+   "p": 0.0049426219968125105,
+   "p_holm": 0.1878196358788754
+  },
+  {
+   "family": "paper",
+   "setting": "default",
+   "dataset": "HAI 21.03",
+   "key": "gain_gru",
+   "comparison": "GRU: gain from federation",
+   "metric": "AUC-PR",
+   "delta": 0.2024113130319917,
+   "p": 0.0019272821639134735,
+   "p_holm": 0.09250954386784672
+  },
+  {
+   "family": "paper",
+   "setting": "default",
+   "dataset": "HAI 21.03",
+   "key": "grupriv_vs_local",
+   "comparison": "GRU FedPG vs GRU local",
+   "metric": "AUC-PR",
+   "delta": 0.030526460108638725,
+   "p": 0.029627728634124283,
+   "p_holm": 0.7110654872189828
+  },
+  {
+   "family": "paper",
+   "setting": "default",
+   "dataset": "HAI 21.03",
+   "key": "cost_stgnn",
+   "comparison": "ST-GNN: cost of privacy",
+   "metric": "AUC-PR",
+   "delta": 0.013841535215458703,
+   "p": 0.01892887036954932,
+   "p_holm": 0.5300083703473809
+  },
+  {
+   "family": "paper",
+   "setting": "default",
+   "dataset": "HAI 21.03",
+   "key": "cost_gdn",
+   "comparison": "GDN: cost of privacy",
+   "metric": "AUC-PR",
+   "delta": 0.1726644944416688,
+   "p": 0.00754183584440062,
+   "p_holm": 0.25642241870962107
+  },
+  {
+   "family": "paper",
+   "setting": "default",
+   "dataset": "HAI 21.03",
+   "key": "stgnnpg_vs_grulocal",
+   "comparison": "ST-GNN FedPG vs GRU local",
+   "metric": "AUC-PR",
+   "delta": 0.062020683250830044,
+   "p": 0.009689504777031429,
+   "p_holm": 0.30037464808797426
+  },
+  {
+   "family": "paper",
+   "setting": "default",
+   "dataset": "HAI 21.03",
+   "key": "best_vs_stgnnpriv",
+   "comparison": "Shared GRU vs private ST-GNN",
+   "metric": "AUC-PR",
+   "delta": 0.14039062978116168,
+   "p": 0.00045868988639374223,
+   "p_holm": 0.024310563978868337
+  },
+  {
+   "family": "paper",
+   "setting": "default",
+   "dataset": "HAI 23.05",
+   "key": "cost_gru",
+   "comparison": "GRU: cost of privacy",
+   "metric": "AUC-PR",
+   "delta": 0.10716892885931277,
+   "p": 0.002602611940150654,
+   "p_holm": 0.11191231342647812
+  },
+  {
+   "family": "paper",
+   "setting": "default",
+   "dataset": "HAI 23.05",
+   "key": "gain_gru",
+   "comparison": "GRU: gain from federation",
+   "metric": "AUC-PR",
+   "delta": 0.1110991965634023,
+   "p": 0.003525332012414928,
+   "p_holm": 0.14453861250901204
+  },
+  {
+   "family": "paper",
+   "setting": "default",
+   "dataset": "HAI 23.05",
+   "key": "grupriv_vs_local",
+   "comparison": "GRU FedPG vs GRU local",
+   "metric": "AUC-PR",
+   "delta": 0.0039302677040895335,
+   "p": 0.2349824230249031,
+   "p_holm": 1.0
+  },
+  {
+   "family": "paper",
+   "setting": "default",
+   "dataset": "HAI 23.05",
+   "key": "cost_stgnn",
+   "comparison": "ST-GNN: cost of privacy",
+   "metric": "AUC-PR",
+   "delta": -0.008175707425272247,
+   "p": 0.07434319073318502,
+   "p_holm": 1.0
+  },
+  {
+   "family": "paper",
+   "setting": "default",
+   "dataset": "HAI 23.05",
+   "key": "cost_gdn",
+   "comparison": "GDN: cost of privacy",
+   "metric": "AUC-PR",
+   "delta": 0.06631518682413882,
+   "p": 0.08307303319709596,
+   "p_holm": 1.0
+  },
+  {
+   "family": "paper",
+   "setting": "default",
+   "dataset": "HAI 23.05",
+   "key": "stgnnpg_vs_grulocal",
+   "comparison": "ST-GNN FedPG vs GRU local",
+   "metric": "AUC-PR",
+   "delta": 0.014843704677817732,
+   "p": 0.17283427616422128,
+   "p_holm": 1.0
+  },
+  {
+   "family": "paper",
+   "setting": "default",
+   "dataset": "HAI 23.05",
+   "key": "best_vs_stgnnpriv",
+   "comparison": "Shared GRU vs private ST-GNN",
+   "metric": "AUC-PR",
+   "delta": 0.09625549188558458,
+   "p": 0.013931006916191384,
+   "p_holm": 0.40399920056955013
+  },
+  {
+   "family": "paper",
+   "setting": "default",
+   "dataset": "BATADAL",
+   "key": "cost_gru",
+   "comparison": "GRU: cost of privacy",
+   "metric": "AUC-PR",
+   "delta": 0.006179471839439084,
+   "p": 0.05207620518852317,
+   "p_holm": 0.9894478985819403
+  },
+  {
+   "family": "paper",
+   "setting": "default",
+   "dataset": "BATADAL",
+   "key": "gain_gru",
+   "comparison": "GRU: gain from federation",
+   "metric": "AUC-PR",
+   "delta": 0.05033940148350502,
+   "p": 0.0022825296163955767,
+   "p_holm": 0.10271383273780095
+  },
+  {
+   "family": "paper",
+   "setting": "default",
+   "dataset": "BATADAL",
+   "key": "grupriv_vs_local",
+   "comparison": "GRU FedPG vs GRU local",
+   "metric": "AUC-PR",
+   "delta": 0.04415992964406593,
+   "p": 0.0014349710790115835,
+   "p_holm": 0.0703135828715676
+  },
+  {
+   "family": "paper",
+   "setting": "default",
+   "dataset": "BATADAL",
+   "key": "cost_stgnn",
+   "comparison": "ST-GNN: cost of privacy",
+   "metric": "AUC-PR",
+   "delta": -0.01225415599773603,
+   "p": 0.0022315793064335595,
+   "p_holm": 0.10265264809594374
+  },
+  {
+   "family": "paper",
+   "setting": "default",
+   "dataset": "BATADAL",
+   "key": "cost_gdn",
+   "comparison": "GDN: cost of privacy",
+   "metric": "AUC-PR",
+   "delta": -0.003230629805611044,
+   "p": 0.4874203233686965,
+   "p_holm": 1.0
+  },
+  {
+   "family": "paper",
+   "setting": "default",
+   "dataset": "BATADAL",
+   "key": "stgnnpg_vs_grulocal",
+   "comparison": "ST-GNN FedPG vs GRU local",
+   "metric": "AUC-PR",
+   "delta": -0.1540794064213495,
+   "p": 0.0005326784082665948,
+   "p_holm": 0.02769927722986293
+  },
+  {
+   "family": "paper",
+   "setting": "default",
+   "dataset": "BATADAL",
+   "key": "best_vs_stgnnpriv",
+   "comparison": "Shared GRU vs private ST-GNN",
+   "metric": "AUC-PR",
+   "delta": 0.20441880790485453,
+   "p": 0.000779623381764128,
+   "p_holm": 0.038981169088206404
+  },
+  {
+   "family": "paper",
+   "setting": "default",
+   "dataset": "HAI 21.03",
+   "key": "loc_stgnn_vs_grupriv",
+   "comparison": "ST-GNN FedPG vs GRU FedPG (AC@1, Wilcoxon)",
+   "metric": "AC@1",
+   "delta": 0.08699999999999997,
+   "p": 0.00573,
+   "p_holm": 0.21201
+  }
+ ],
+ "all": [
+  {
+   "family": "all",
+   "table": "replication_three_datasets",
+   "dataset": "HAI 21.03",
+   "comparison": "GRU: gain from federation (FedAvg \u2212 local) | 0.547 vs 0.345 (\u0394 +0.202, p=0.00193) *",
+   "p": 0.00193,
+   "p_holm": 0.26055
+  },
+  {
+   "family": "all",
+   "table": "replication_three_datasets",
+   "dataset": "HAI 23.05",
+   "comparison": "GRU: gain from federation (FedAvg \u2212 local) | 0.547 vs 0.345 (\u0394 +0.202, p=0.00193) *",
+   "p": 0.00353,
+   "p_holm": 0.4212
+  },
+  {
+   "family": "all",
+   "table": "replication_three_datasets",
+   "dataset": "BATADAL",
+   "comparison": "GRU: gain from federation (FedAvg \u2212 local) | 0.547 vs 0.345 (\u0394 +0.202, p=0.00193) *",
+   "p": 0.00228,
+   "p_holm": 0.29868
+  },
+  {
+   "family": "all",
+   "table": "replication_three_datasets",
+   "dataset": "HAI 21.03",
+   "comparison": "GRU: cost of a private output layer | 0.547 vs 0.331 (\u0394 +0.216, p=0.00308) *",
+   "p": 0.00308,
+   "p_holm": 0.38499999999999995
+  },
+  {
+   "family": "all",
+   "table": "replication_three_datasets",
+   "dataset": "HAI 23.05",
+   "comparison": "GRU: cost of a private output layer | 0.547 vs 0.331 (\u0394 +0.216, p=0.00308) *",
+   "p": 0.000432,
+   "p_holm": 0.064368
+  },
+  {
+   "family": "all",
+   "table": "replication_three_datasets",
+   "dataset": "BATADAL",
+   "comparison": "GRU: cost of a private output layer | 0.547 vs 0.331 (\u0394 +0.216, p=0.00308) *",
+   "p": 0.894,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "replication_three_datasets",
+   "dataset": "HAI 21.03",
+   "comparison": "GRU: cost of private input + output weights | 0.547 vs 0.375 (\u0394 +0.172, p=0.00494) *",
+   "p": 0.00494,
+   "p_holm": 0.54834
+  },
+  {
+   "family": "all",
+   "table": "replication_three_datasets",
+   "dataset": "HAI 23.05",
+   "comparison": "GRU: cost of private input + output weights | 0.547 vs 0.375 (\u0394 +0.172, p=0.00494) *",
+   "p": 0.0026,
+   "p_holm": 0.3302
+  },
+  {
+   "family": "all",
+   "table": "replication_three_datasets",
+   "dataset": "BATADAL",
+   "comparison": "GRU: cost of private input + output weights | 0.547 vs 0.375 (\u0394 +0.172, p=0.00494) *",
+   "p": 0.0521,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "replication_three_datasets",
+   "dataset": "HAI 21.03",
+   "comparison": "GRU FedPG (private head) vs GRU local | 0.331 vs 0.345 (\u0394 -0.013, p=0.0518)",
+   "p": 0.0518,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "replication_three_datasets",
+   "dataset": "HAI 23.05",
+   "comparison": "GRU FedPG (private head) vs GRU local | 0.331 vs 0.345 (\u0394 -0.013, p=0.0518)",
+   "p": 0.545,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "replication_three_datasets",
+   "dataset": "BATADAL",
+   "comparison": "GRU FedPG (private head) vs GRU local | 0.331 vs 0.345 (\u0394 -0.013, p=0.0518)",
+   "p": 0.00235,
+   "p_holm": 0.3055
+  },
+  {
+   "family": "all",
+   "table": "replication_three_datasets",
+   "dataset": "HAI 21.03",
+   "comparison": "GRU FedPG (private in+out) vs GRU local | 0.375 vs 0.345 (\u0394 +0.031, p=0.0296) *",
+   "p": 0.0296,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "replication_three_datasets",
+   "dataset": "HAI 23.05",
+   "comparison": "GRU FedPG (private in+out) vs GRU local | 0.375 vs 0.345 (\u0394 +0.031, p=0.0296) *",
+   "p": 0.235,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "replication_three_datasets",
+   "dataset": "BATADAL",
+   "comparison": "GRU FedPG (private in+out) vs GRU local | 0.375 vs 0.345 (\u0394 +0.031, p=0.0296) *",
+   "p": 0.00143,
+   "p_holm": 0.19877
+  },
+  {
+   "family": "all",
+   "table": "replication_three_datasets",
+   "dataset": "HAI 21.03",
+   "comparison": "ST-GNN: cost of a private graph | 0.421 vs 0.407 (\u0394 +0.014, p=0.0189) *",
+   "p": 0.0189,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "replication_three_datasets",
+   "dataset": "HAI 23.05",
+   "comparison": "ST-GNN: cost of a private graph | 0.421 vs 0.407 (\u0394 +0.014, p=0.0189) *",
+   "p": 0.0743,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "replication_three_datasets",
+   "dataset": "BATADAL",
+   "comparison": "ST-GNN: cost of a private graph | 0.421 vs 0.407 (\u0394 +0.014, p=0.0189) *",
+   "p": 0.00223,
+   "p_holm": 0.29436
+  },
+  {
+   "family": "all",
+   "table": "replication_three_datasets",
+   "dataset": "HAI 21.03",
+   "comparison": "ST-GNN FedPG vs ST-GNN local | 0.407 vs 0.414 (\u0394 -0.007, p=0.54)",
+   "p": 0.54,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "replication_three_datasets",
+   "dataset": "HAI 23.05",
+   "comparison": "ST-GNN FedPG vs ST-GNN local | 0.407 vs 0.414 (\u0394 -0.007, p=0.54)",
+   "p": 0.0701,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "replication_three_datasets",
+   "dataset": "BATADAL",
+   "comparison": "ST-GNN FedPG vs ST-GNN local | 0.407 vs 0.414 (\u0394 -0.007, p=0.54)",
+   "p": 0.0419,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "replication_three_datasets",
+   "dataset": "HAI 21.03",
+   "comparison": "GDN: cost of a private graph | 0.427 vs 0.255 (\u0394 +0.173, p=0.00754) *",
+   "p": 0.00754,
+   "p_holm": 0.77662
+  },
+  {
+   "family": "all",
+   "table": "replication_three_datasets",
+   "dataset": "HAI 23.05",
+   "comparison": "GDN: cost of a private graph | 0.427 vs 0.255 (\u0394 +0.173, p=0.00754) *",
+   "p": 0.0831,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "replication_three_datasets",
+   "dataset": "BATADAL",
+   "comparison": "GDN: cost of a private graph | 0.427 vs 0.255 (\u0394 +0.173, p=0.00754) *",
+   "p": 0.487,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "replication_three_datasets",
+   "dataset": "HAI 21.03",
+   "comparison": "Hybrid: cost of a private graph | 0.470 vs 0.439 (\u0394 +0.031, p=0.0365) *",
+   "p": 0.0365,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "replication_three_datasets",
+   "dataset": "HAI 23.05",
+   "comparison": "Hybrid: cost of a private graph | 0.470 vs 0.439 (\u0394 +0.031, p=0.0365) *",
+   "p": 0.843,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "replication_three_datasets",
+   "dataset": "BATADAL",
+   "comparison": "Hybrid: cost of a private graph | 0.470 vs 0.439 (\u0394 +0.031, p=0.0365) *",
+   "p": 0.0476,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "replication_three_datasets",
+   "dataset": "HAI 21.03",
+   "comparison": "Hybrid FedPG vs Hybrid local | 0.439 vs 0.448 (\u0394 -0.009, p=0.426)",
+   "p": 0.426,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "replication_three_datasets",
+   "dataset": "HAI 23.05",
+   "comparison": "Hybrid FedPG vs Hybrid local | 0.439 vs 0.448 (\u0394 -0.009, p=0.426)",
+   "p": 0.0268,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "replication_three_datasets",
+   "dataset": "BATADAL",
+   "comparison": "Hybrid FedPG vs Hybrid local | 0.439 vs 0.448 (\u0394 -0.009, p=0.426)",
+   "p": 0.00503,
+   "p_holm": 0.5533
+  },
+  {
+   "family": "all",
+   "table": "replication_three_datasets",
+   "dataset": "HAI 21.03",
+   "comparison": "GRU-PG: cost of private sensor maps | 0.304 vs 0.273 (\u0394 +0.031, p=0.00369) *",
+   "p": 0.00369,
+   "p_holm": 0.43542000000000003
+  },
+  {
+   "family": "all",
+   "table": "replication_three_datasets",
+   "dataset": "HAI 23.05",
+   "comparison": "GRU-PG: cost of private sensor maps | 0.304 vs 0.273 (\u0394 +0.031, p=0.00369) *",
+   "p": 0.0898,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "replication_three_datasets",
+   "dataset": "BATADAL",
+   "comparison": "GRU-PG: cost of private sensor maps | 0.304 vs 0.273 (\u0394 +0.031, p=0.00369) *",
+   "p": 0.0292,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "replication_three_datasets",
+   "dataset": "HAI 21.03",
+   "comparison": "Topology private: ST-GNN FedPG vs GRU local | 0.407 vs 0.345 (\u0394 +0.062, p=0.00969) *",
+   "p": 0.00969,
+   "p_holm": 0.94962
+  },
+  {
+   "family": "all",
+   "table": "replication_three_datasets",
+   "dataset": "HAI 23.05",
+   "comparison": "Topology private: ST-GNN FedPG vs GRU local | 0.407 vs 0.345 (\u0394 +0.062, p=0.00969) *",
+   "p": 0.173,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "replication_three_datasets",
+   "dataset": "BATADAL",
+   "comparison": "Topology private: ST-GNN FedPG vs GRU local | 0.407 vs 0.345 (\u0394 +0.062, p=0.00969) *",
+   "p": 0.000533,
+   "p_holm": 0.07781800000000001
+  },
+  {
+   "family": "all",
+   "table": "replication_three_datasets",
+   "dataset": "HAI 21.03",
+   "comparison": "Topology private: ST-GNN FedPG vs GRU FedPG (in+out) | 0.407 vs 0.375 (\u0394 +0.031, p=0.0902)",
+   "p": 0.0902,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "replication_three_datasets",
+   "dataset": "HAI 23.05",
+   "comparison": "Topology private: ST-GNN FedPG vs GRU FedPG (in+out) | 0.407 vs 0.375 (\u0394 +0.031, p=0.0902)",
+   "p": 0.228,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "replication_three_datasets",
+   "dataset": "BATADAL",
+   "comparison": "Topology private: ST-GNN FedPG vs GRU FedPG (in+out) | 0.407 vs 0.375 (\u0394 +0.031, p=0.0902)",
+   "p": 0.000491,
+   "p_holm": 0.072177
+  },
+  {
+   "family": "all",
+   "table": "replication_three_datasets",
+   "dataset": "HAI 21.03",
+   "comparison": "Topology private: Hybrid FedPG vs GRU FedPG (in+out) | 0.439 vs 0.375 (\u0394 +0.064, p=0.0142) *",
+   "p": 0.0142,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "replication_three_datasets",
+   "dataset": "HAI 23.05",
+   "comparison": "Topology private: Hybrid FedPG vs GRU FedPG (in+out) | 0.439 vs 0.375 (\u0394 +0.064, p=0.0142) *",
+   "p": 0.163,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "replication_three_datasets",
+   "dataset": "BATADAL",
+   "comparison": "Topology private: Hybrid FedPG vs GRU FedPG (in+out) | 0.439 vs 0.375 (\u0394 +0.064, p=0.0142) *",
+   "p": 0.0544,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "replication_three_datasets",
+   "dataset": "HAI 21.03",
+   "comparison": "Topology private: Hybrid FedPG vs GRU local | 0.439 vs 0.345 (\u0394 +0.095, p=0.00573) *",
+   "p": 0.00573,
+   "p_holm": 0.62457
+  },
+  {
+   "family": "all",
+   "table": "replication_three_datasets",
+   "dataset": "HAI 23.05",
+   "comparison": "Topology private: Hybrid FedPG vs GRU local | 0.439 vs 0.345 (\u0394 +0.095, p=0.00573) *",
+   "p": 0.17,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "replication_three_datasets",
+   "dataset": "BATADAL",
+   "comparison": "Topology private: Hybrid FedPG vs GRU local | 0.439 vs 0.345 (\u0394 +0.095, p=0.00573) *",
+   "p": 0.737,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "replication_three_datasets",
+   "dataset": "HAI 21.03",
+   "comparison": "Local only: ST-GNN vs GRU | 0.414 vs 0.345 (\u0394 +0.069, p=0.035) *",
+   "p": 0.035,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "replication_three_datasets",
+   "dataset": "HAI 23.05",
+   "comparison": "Local only: ST-GNN vs GRU | 0.414 vs 0.345 (\u0394 +0.069, p=0.035) *",
+   "p": 0.0145,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "replication_three_datasets",
+   "dataset": "BATADAL",
+   "comparison": "Local only: ST-GNN vs GRU | 0.414 vs 0.345 (\u0394 +0.069, p=0.035) *",
+   "p": 0.00153,
+   "p_holm": 0.21114
+  },
+  {
+   "family": "all",
+   "table": "replication_three_datasets",
+   "dataset": "HAI 21.03",
+   "comparison": "Local only: Hybrid vs GRU | 0.448 vs 0.345 (\u0394 +0.104, p=0.00175) *",
+   "p": 0.00175,
+   "p_holm": 0.23975000000000002
+  },
+  {
+   "family": "all",
+   "table": "replication_three_datasets",
+   "dataset": "HAI 23.05",
+   "comparison": "Local only: Hybrid vs GRU | 0.448 vs 0.345 (\u0394 +0.104, p=0.00175) *",
+   "p": 0.014,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "replication_three_datasets",
+   "dataset": "BATADAL",
+   "comparison": "Local only: Hybrid vs GRU | 0.448 vs 0.345 (\u0394 +0.104, p=0.00175) *",
+   "p": 0.00622,
+   "p_holm": 0.66554
+  },
+  {
+   "family": "all",
+   "table": "replication_three_datasets",
+   "dataset": "HAI 21.03",
+   "comparison": "Best detector vs private ST-GNN | 0.547 vs 0.407 (\u0394 +0.140, p=0.000459) *",
+   "p": 0.000459,
+   "p_holm": 0.06793199999999999
+  },
+  {
+   "family": "all",
+   "table": "replication_three_datasets",
+   "dataset": "HAI 23.05",
+   "comparison": "Best detector vs private ST-GNN | 0.547 vs 0.407 (\u0394 +0.140, p=0.000459) *",
+   "p": 0.0139,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "replication_three_datasets",
+   "dataset": "BATADAL",
+   "comparison": "Best detector vs private ST-GNN | 0.547 vs 0.407 (\u0394 +0.140, p=0.000459) *",
+   "p": 0.00078,
+   "p_holm": 0.11232
+  },
+  {
+   "family": "all",
+   "table": "replication_three_datasets",
+   "dataset": "HAI 21.03",
+   "comparison": "Best detector vs private Hybrid | 0.547 vs 0.439 (\u0394 +0.108, p=0.0215) *",
+   "p": 0.0215,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "replication_three_datasets",
+   "dataset": "HAI 23.05",
+   "comparison": "Best detector vs private Hybrid | 0.547 vs 0.439 (\u0394 +0.108, p=0.0215) *",
+   "p": 0.0132,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "replication_three_datasets",
+   "dataset": "BATADAL",
+   "comparison": "Best detector vs private Hybrid | 0.547 vs 0.439 (\u0394 +0.108, p=0.0215) *",
+   "p": 0.0531,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "tuned_three_datasets",
+   "dataset": "HAI 21.03",
+   "comparison": "AUC-PR | GRU: cost of private input + output weights",
+   "p": 0.00648,
+   "p_holm": 0.68158
+  },
+  {
+   "family": "all",
+   "table": "tuned_three_datasets",
+   "dataset": "HAI 23.05",
+   "comparison": "AUC-PR | GRU: cost of private input + output weights",
+   "p": 0.00202,
+   "p_holm": 0.27068000000000003
+  },
+  {
+   "family": "all",
+   "table": "tuned_three_datasets",
+   "dataset": "BATADAL",
+   "comparison": "AUC-PR | GRU: cost of private input + output weights",
+   "p": 0.598,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "tuned_three_datasets",
+   "dataset": "HAI 21.03",
+   "comparison": "AUC-PR | GRU: gain from federation",
+   "p": 0.00471,
+   "p_holm": 0.52752
+  },
+  {
+   "family": "all",
+   "table": "tuned_three_datasets",
+   "dataset": "HAI 23.05",
+   "comparison": "AUC-PR | GRU: gain from federation",
+   "p": 0.000535,
+   "p_holm": 0.07781800000000001
+  },
+  {
+   "family": "all",
+   "table": "tuned_three_datasets",
+   "dataset": "BATADAL",
+   "comparison": "AUC-PR | GRU: gain from federation",
+   "p": 0.0199,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "tuned_three_datasets",
+   "dataset": "HAI 21.03",
+   "comparison": "AUC-PR | ST-GNN: cost of a private graph",
+   "p": 0.0836,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "tuned_three_datasets",
+   "dataset": "HAI 23.05",
+   "comparison": "AUC-PR | ST-GNN: cost of a private graph",
+   "p": 0.71,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "tuned_three_datasets",
+   "dataset": "BATADAL",
+   "comparison": "AUC-PR | ST-GNN: cost of a private graph",
+   "p": 0.188,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "tuned_three_datasets",
+   "dataset": "HAI 21.03",
+   "comparison": "AUC-PR | Topology private: ST-GNN FedPG vs GRU FedPG (in+out)",
+   "p": 0.766,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "tuned_three_datasets",
+   "dataset": "HAI 23.05",
+   "comparison": "AUC-PR | Topology private: ST-GNN FedPG vs GRU FedPG (in+out)",
+   "p": 0.144,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "tuned_three_datasets",
+   "dataset": "BATADAL",
+   "comparison": "AUC-PR | Topology private: ST-GNN FedPG vs GRU FedPG (in+out)",
+   "p": 0.00659,
+   "p_holm": 0.6853600000000001
+  },
+  {
+   "family": "all",
+   "table": "tuned_three_datasets",
+   "dataset": "HAI 21.03",
+   "comparison": "AUC-PR | Topology private: Hybrid FedPG vs GRU FedPG (in+out)",
+   "p": 0.162,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "tuned_three_datasets",
+   "dataset": "HAI 23.05",
+   "comparison": "AUC-PR | Topology private: Hybrid FedPG vs GRU FedPG (in+out)",
+   "p": 0.671,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "tuned_three_datasets",
+   "dataset": "BATADAL",
+   "comparison": "AUC-PR | Topology private: Hybrid FedPG vs GRU FedPG (in+out)",
+   "p": 0.0205,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "tuned_three_datasets",
+   "dataset": "HAI 21.03",
+   "comparison": "AUC-PR | Topology private: Hybrid local vs GRU FedPG (in+out)",
+   "p": 0.0223,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "tuned_three_datasets",
+   "dataset": "HAI 23.05",
+   "comparison": "AUC-PR | Topology private: Hybrid local vs GRU FedPG (in+out)",
+   "p": 0.0588,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "tuned_three_datasets",
+   "dataset": "BATADAL",
+   "comparison": "AUC-PR | Topology private: Hybrid local vs GRU FedPG (in+out)",
+   "p": 7.12e-05,
+   "p_holm": 0.0108936
+  },
+  {
+   "family": "all",
+   "table": "tuned_three_datasets",
+   "dataset": "HAI 21.03",
+   "comparison": "AUC-PR | Best shared detector vs private ST-GNN",
+   "p": 0.0089,
+   "p_holm": 0.8989
+  },
+  {
+   "family": "all",
+   "table": "tuned_three_datasets",
+   "dataset": "HAI 23.05",
+   "comparison": "AUC-PR | Best shared detector vs private ST-GNN",
+   "p": 0.00311,
+   "p_holm": 0.38564
+  },
+  {
+   "family": "all",
+   "table": "tuned_three_datasets",
+   "dataset": "BATADAL",
+   "comparison": "AUC-PR | Best shared detector vs private ST-GNN",
+   "p": 0.00819,
+   "p_holm": 0.8353799999999999
+  },
+  {
+   "family": "all",
+   "table": "tuned_three_datasets",
+   "dataset": "HAI 21.03",
+   "comparison": "event recall | GRU: cost of private input + output weights",
+   "p": 0.00388,
+   "p_holm": 0.45396000000000003
+  },
+  {
+   "family": "all",
+   "table": "tuned_three_datasets",
+   "dataset": "HAI 23.05",
+   "comparison": "event recall | GRU: cost of private input + output weights",
+   "p": 0.00351,
+   "p_holm": 0.4212
+  },
+  {
+   "family": "all",
+   "table": "tuned_three_datasets",
+   "dataset": "BATADAL",
+   "comparison": "event recall | GRU: cost of private input + output weights",
+   "p": 0.0742,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "tuned_three_datasets",
+   "dataset": "HAI 21.03",
+   "comparison": "event recall | GRU: gain from federation",
+   "p": 0.00131,
+   "p_holm": 0.18602
+  },
+  {
+   "family": "all",
+   "table": "tuned_three_datasets",
+   "dataset": "HAI 23.05",
+   "comparison": "event recall | GRU: gain from federation",
+   "p": 0.0189,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "tuned_three_datasets",
+   "dataset": "HAI 21.03",
+   "comparison": "event recall | ST-GNN: cost of a private graph",
+   "p": 0.0129,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "tuned_three_datasets",
+   "dataset": "HAI 23.05",
+   "comparison": "event recall | ST-GNN: cost of a private graph",
+   "p": 0.383,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "tuned_three_datasets",
+   "dataset": "BATADAL",
+   "comparison": "event recall | ST-GNN: cost of a private graph",
+   "p": 0.37,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "tuned_three_datasets",
+   "dataset": "HAI 21.03",
+   "comparison": "event recall | Topology private: ST-GNN FedPG vs GRU FedPG (in+out)",
+   "p": 0.00235,
+   "p_holm": 0.3055
+  },
+  {
+   "family": "all",
+   "table": "tuned_three_datasets",
+   "dataset": "HAI 23.05",
+   "comparison": "event recall | Topology private: ST-GNN FedPG vs GRU FedPG (in+out)",
+   "p": 0.000385,
+   "p_holm": 0.057749999999999996
+  },
+  {
+   "family": "all",
+   "table": "tuned_three_datasets",
+   "dataset": "BATADAL",
+   "comparison": "event recall | Topology private: ST-GNN FedPG vs GRU FedPG (in+out)",
+   "p": 0.115,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "tuned_three_datasets",
+   "dataset": "HAI 21.03",
+   "comparison": "event recall | Topology private: Hybrid FedPG vs GRU FedPG (in+out)",
+   "p": 0.00407,
+   "p_holm": 0.47212
+  },
+  {
+   "family": "all",
+   "table": "tuned_three_datasets",
+   "dataset": "HAI 23.05",
+   "comparison": "event recall | Topology private: Hybrid FedPG vs GRU FedPG (in+out)",
+   "p": 0.000315,
+   "p_holm": 0.047565
+  },
+  {
+   "family": "all",
+   "table": "tuned_three_datasets",
+   "dataset": "BATADAL",
+   "comparison": "event recall | Topology private: Hybrid FedPG vs GRU FedPG (in+out)",
+   "p": 0.184,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "tuned_three_datasets",
+   "dataset": "HAI 21.03",
+   "comparison": "event recall | Topology private: Hybrid local vs GRU FedPG (in+out)",
+   "p": 0.0032,
+   "p_holm": 0.3936
+  },
+  {
+   "family": "all",
+   "table": "tuned_three_datasets",
+   "dataset": "HAI 23.05",
+   "comparison": "event recall | Topology private: Hybrid local vs GRU FedPG (in+out)",
+   "p": 0.00242,
+   "p_holm": 0.30976
+  },
+  {
+   "family": "all",
+   "table": "tuned_three_datasets",
+   "dataset": "BATADAL",
+   "comparison": "event recall | Topology private: Hybrid local vs GRU FedPG (in+out)",
+   "p": 0.808,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "tuned_three_datasets",
+   "dataset": "HAI 21.03",
+   "comparison": "event recall | Best shared detector vs private ST-GNN",
+   "p": 0.00331,
+   "p_holm": 0.40382
+  },
+  {
+   "family": "all",
+   "table": "tuned_three_datasets",
+   "dataset": "HAI 23.05",
+   "comparison": "event recall | Best shared detector vs private ST-GNN",
+   "p": 0.0326,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "tuned_three_datasets",
+   "dataset": "BATADAL",
+   "comparison": "event recall | Best shared detector vs private ST-GNN",
+   "p": 0.135,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "tuned_three_datasets",
+   "dataset": "HAI 21.03",
+   "comparison": "false alarms/h | GRU: cost of private input + output weights",
+   "p": 0.659,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "tuned_three_datasets",
+   "dataset": "HAI 23.05",
+   "comparison": "false alarms/h | GRU: cost of private input + output weights",
+   "p": 0.58,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "tuned_three_datasets",
+   "dataset": "BATADAL",
+   "comparison": "false alarms/h | GRU: cost of private input + output weights",
+   "p": 0.235,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "tuned_three_datasets",
+   "dataset": "HAI 21.03",
+   "comparison": "false alarms/h | GRU: gain from federation",
+   "p": 0.187,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "tuned_three_datasets",
+   "dataset": "HAI 23.05",
+   "comparison": "false alarms/h | GRU: gain from federation",
+   "p": 0.871,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "tuned_three_datasets",
+   "dataset": "BATADAL",
+   "comparison": "false alarms/h | GRU: gain from federation",
+   "p": 0.0104,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "tuned_three_datasets",
+   "dataset": "HAI 21.03",
+   "comparison": "false alarms/h | ST-GNN: cost of a private graph",
+   "p": 0.846,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "tuned_three_datasets",
+   "dataset": "HAI 23.05",
+   "comparison": "false alarms/h | ST-GNN: cost of a private graph",
+   "p": 0.852,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "tuned_three_datasets",
+   "dataset": "BATADAL",
+   "comparison": "false alarms/h | ST-GNN: cost of a private graph",
+   "p": 0.438,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "tuned_three_datasets",
+   "dataset": "HAI 21.03",
+   "comparison": "false alarms/h | Topology private: ST-GNN FedPG vs GRU FedPG (in+out)",
+   "p": 0.132,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "tuned_three_datasets",
+   "dataset": "HAI 23.05",
+   "comparison": "false alarms/h | Topology private: ST-GNN FedPG vs GRU FedPG (in+out)",
+   "p": 0.0255,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "tuned_three_datasets",
+   "dataset": "BATADAL",
+   "comparison": "false alarms/h | Topology private: ST-GNN FedPG vs GRU FedPG (in+out)",
+   "p": 0.713,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "tuned_three_datasets",
+   "dataset": "HAI 21.03",
+   "comparison": "false alarms/h | Topology private: Hybrid FedPG vs GRU FedPG (in+out)",
+   "p": 0.426,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "tuned_three_datasets",
+   "dataset": "HAI 23.05",
+   "comparison": "false alarms/h | Topology private: Hybrid FedPG vs GRU FedPG (in+out)",
+   "p": 0.0226,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "tuned_three_datasets",
+   "dataset": "BATADAL",
+   "comparison": "false alarms/h | Topology private: Hybrid FedPG vs GRU FedPG (in+out)",
+   "p": 0.765,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "tuned_three_datasets",
+   "dataset": "HAI 21.03",
+   "comparison": "false alarms/h | Topology private: Hybrid local vs GRU FedPG (in+out)",
+   "p": 0.362,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "tuned_three_datasets",
+   "dataset": "HAI 23.05",
+   "comparison": "false alarms/h | Topology private: Hybrid local vs GRU FedPG (in+out)",
+   "p": 0.0189,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "tuned_three_datasets",
+   "dataset": "BATADAL",
+   "comparison": "false alarms/h | Topology private: Hybrid local vs GRU FedPG (in+out)",
+   "p": 0.508,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "tuned_three_datasets",
+   "dataset": "HAI 21.03",
+   "comparison": "false alarms/h | Best shared detector vs private ST-GNN",
+   "p": 0.187,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "tuned_three_datasets",
+   "dataset": "HAI 23.05",
+   "comparison": "false alarms/h | Best shared detector vs private ST-GNN",
+   "p": 0.088,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "tuned_three_datasets",
+   "dataset": "BATADAL",
+   "comparison": "false alarms/h | Best shared detector vs private ST-GNN",
+   "p": 0.219,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "tuned_replication_operational",
+   "dataset": "HAI 21.03",
+   "comparison": "false-alarm episodes/h | ST-GNN FedPG vs GRU local",
+   "p": 0.184,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "tuned_replication_operational",
+   "dataset": "HAI 23.05",
+   "comparison": "false-alarm episodes/h | ST-GNN FedPG vs GRU local",
+   "p": 0.119,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "tuned_replication_operational",
+   "dataset": "HAI 21.03",
+   "comparison": "false-alarm episodes/h | Hybrid FedPG vs GRU local",
+   "p": 0.262,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "tuned_replication_operational",
+   "dataset": "HAI 23.05",
+   "comparison": "false-alarm episodes/h | Hybrid FedPG vs GRU local",
+   "p": 0.112,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "tuned_replication_operational",
+   "dataset": "HAI 21.03",
+   "comparison": "event recall | ST-GNN FedPG vs GRU local",
+   "p": 0.00187,
+   "p_holm": 0.25432
+  },
+  {
+   "family": "all",
+   "table": "tuned_replication_operational",
+   "dataset": "HAI 23.05",
+   "comparison": "event recall | ST-GNN FedPG vs GRU local",
+   "p": 0.00207,
+   "p_holm": 0.27531
+  },
+  {
+   "family": "all",
+   "table": "tuned_replication_operational",
+   "dataset": "HAI 21.03",
+   "comparison": "event recall | Hybrid FedPG vs GRU local",
+   "p": 0.00331,
+   "p_holm": 0.40382
+  },
+  {
+   "family": "all",
+   "table": "tuned_replication_operational",
+   "dataset": "HAI 23.05",
+   "comparison": "event recall | Hybrid FedPG vs GRU local",
+   "p": 0.00442,
+   "p_holm": 0.5016
+  },
+  {
+   "family": "all",
+   "table": "tuned_replication_operational",
+   "dataset": "HAI 21.03",
+   "comparison": "AUC-ROC | ST-GNN FedPG vs GRU FedPG (in+out)",
+   "p": 0.00431,
+   "p_holm": 0.49565
+  },
+  {
+   "family": "all",
+   "table": "tuned_replication_operational",
+   "dataset": "HAI 23.05",
+   "comparison": "AUC-ROC | ST-GNN FedPG vs GRU FedPG (in+out)",
+   "p": 0.0736,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "tuned_replication_operational",
+   "dataset": "HAI 21.03",
+   "comparison": "AUC-ROC | Hybrid FedPG vs GRU FedPG (in+out)",
+   "p": 0.0317,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "tuned_replication_operational",
+   "dataset": "HAI 23.05",
+   "comparison": "AUC-ROC | Hybrid FedPG vs GRU FedPG (in+out)",
+   "p": 0.0718,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "tuned_replication_operational",
+   "dataset": "HAI 21.03",
+   "comparison": "AUC-ROC | Hybrid local vs GRU FedPG (in+out)",
+   "p": 0.00643,
+   "p_holm": 0.68158
+  },
+  {
+   "family": "all",
+   "table": "tuned_replication_operational",
+   "dataset": "HAI 23.05",
+   "comparison": "AUC-ROC | Hybrid local vs GRU FedPG (in+out)",
+   "p": 0.042,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "tuned_replication_operational",
+   "dataset": "HAI 21.03",
+   "comparison": "AUC-ROC | ST-GNN FedPG vs GRU local",
+   "p": 0.00899,
+   "p_holm": 0.899
+  },
+  {
+   "family": "all",
+   "table": "tuned_replication_operational",
+   "dataset": "HAI 23.05",
+   "comparison": "AUC-ROC | ST-GNN FedPG vs GRU local",
+   "p": 0.0472,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "tuned_replication_operational",
+   "dataset": "HAI 21.03",
+   "comparison": "AUC-ROC | Hybrid FedPG vs GRU local",
+   "p": 0.000106,
+   "p_holm": 0.016112
+  },
+  {
+   "family": "all",
+   "table": "tuned_replication_operational",
+   "dataset": "HAI 23.05",
+   "comparison": "AUC-ROC | Hybrid FedPG vs GRU local",
+   "p": 0.0441,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "hai_significance_localisation",
+   "dataset": "HAI 21.03",
+   "comparison": "AC@1 ST-GNN FedPG vs GDN centralised (ref.)",
+   "p": 0.00131,
+   "p_holm": 0.18602
+  },
+  {
+   "family": "all",
+   "table": "hai_significance_localisation",
+   "dataset": "HAI 21.03",
+   "comparison": "AC@1 ST-GNN FedPG vs GDN + FedAvg",
+   "p": 4.57e-06,
+   "p_holm": 0.00071292
+  },
+  {
+   "family": "all",
+   "table": "hai_significance_localisation",
+   "dataset": "HAI 21.03",
+   "comparison": "AC@1 ST-GNN FedPG vs GDN + FedPG (private graph)",
+   "p": 8.83e-06,
+   "p_holm": 0.0013686500000000001
+  },
+  {
+   "family": "all",
+   "table": "hai_significance_localisation",
+   "dataset": "HAI 21.03",
+   "comparison": "AC@1 ST-GNN FedPG vs GRU centralised (ref.)",
+   "p": 0.284,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "hai_significance_localisation",
+   "dataset": "HAI 21.03",
+   "comparison": "AC@1 ST-GNN FedPG vs GRU-forecaster + FedAvg",
+   "p": 0.573,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "hai_significance_localisation",
+   "dataset": "HAI 21.03",
+   "comparison": "AC@1 ST-GNN FedPG vs GRU + FedPG (private input & output weights)",
+   "p": 0.00573,
+   "p_holm": 0.62457
+  },
+  {
+   "family": "all",
+   "table": "hai_significance_localisation",
+   "dataset": "HAI 21.03",
+   "comparison": "AC@1 ST-GNN FedPG vs GRU + FedPG (private output layer)",
+   "p": 2.73e-05,
+   "p_holm": 0.0042042
+  },
+  {
+   "family": "all",
+   "table": "hai_significance_localisation",
+   "dataset": "HAI 21.03",
+   "comparison": "AC@1 ST-GNN FedPG vs GRU local-only",
+   "p": 0.00266,
+   "p_holm": 0.33516
+  },
+  {
+   "family": "all",
+   "table": "hai_significance_localisation",
+   "dataset": "HAI 21.03",
+   "comparison": "AC@1 ST-GNN FedPG vs GRU-PG model centralised (ref.)",
+   "p": 0.0044,
+   "p_holm": 0.5016
+  },
+  {
+   "family": "all",
+   "table": "hai_significance_localisation",
+   "dataset": "HAI 21.03",
+   "comparison": "AC@1 ST-GNN FedPG vs GRU-PG model + FedAvg",
+   "p": 0.0348,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "hai_significance_localisation",
+   "dataset": "HAI 21.03",
+   "comparison": "AC@1 ST-GNN FedPG vs GRU-PG + FedPG (private sensor maps)",
+   "p": 0.0143,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "hai_significance_localisation",
+   "dataset": "HAI 21.03",
+   "comparison": "AC@1 ST-GNN FedPG vs GRU-PG model local-only",
+   "p": 0.000927,
+   "p_holm": 0.13256099999999998
+  },
+  {
+   "family": "all",
+   "table": "hai_significance_localisation",
+   "dataset": "HAI 21.03",
+   "comparison": "AC@1 ST-GNN FedPG vs MLP-forecaster + FedAvg",
+   "p": 0.038,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "hai_significance_localisation",
+   "dataset": "HAI 21.03",
+   "comparison": "AC@1 ST-GNN FedPG vs Persistence (no model)",
+   "p": 0.00951,
+   "p_holm": 0.9414899999999999
+  },
+  {
+   "family": "all",
+   "table": "hai_significance_localisation",
+   "dataset": "HAI 21.03",
+   "comparison": "AC@1 ST-GNN FedPG vs ST-GNN centralised (ref.)",
+   "p": 0.172,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "hai_significance_localisation",
+   "dataset": "HAI 21.03",
+   "comparison": "AC@1 ST-GNN FedPG vs ST-GNN + FedAvg",
+   "p": 0.357,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "hai_significance_localisation",
+   "dataset": "HAI 21.03",
+   "comparison": "AC@1 ST-GNN FedPG vs ST-GNN + FedProx",
+   "p": 0.786,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "hai_significance_localisation",
+   "dataset": "HAI 21.03",
+   "comparison": "AC@1 ST-GNN FedPG vs ST-GNN local-only",
+   "p": 0.269,
+   "p_holm": 1.0
+  },
+  {
+   "family": "all",
+   "table": "hai_significance_localisation",
+   "dataset": "HAI 21.03",
+   "comparison": "AC@1 ST-GNN FedPG vs USAD centralised (ref.)",
+   "p": 0.00131,
+   "p_holm": 0.18602
+  },
+  {
+   "family": "all",
+   "table": "hai_significance_localisation",
+   "dataset": "HAI 21.03",
+   "comparison": "AC@1 ST-GNN FedPG vs USAD + FedAvg",
+   "p": 2.64e-07,
+   "p_holm": 4.1448e-05
+  },
+  {
+   "family": "all",
+   "table": "hai_significance_localisation",
+   "dataset": "HAI 21.03",
+   "comparison": "AC@1 ST-GNN FedPG vs Z-score (no model)",
+   "p": 1.77e-07,
+   "p_holm": 2.7966000000000003e-05
+  }
+ ],
+ "bootstrap": [
+  {
+   "dataset": "21.03",
+   "kind": "comparison",
+   "a": "gru_fedavg",
+   "b": "gru_fedpg_full",
+   "label": "GRU: cost of privacy (FedAvg \u2212 FedPG)",
+   "stored": 0.1402485940703882,
+   "full_grid": 0.1402485940703882,
+   "common_grid": 0.13999051576367438,
+   "ci_lo": 0.09870518382942203,
+   "ci_hi": 0.18967166422706472,
+   "p_boot": 0.0005,
+   "p_ttest_seeds": 0.0064968641900528335,
+   "p_boot_holm": 0.021
+  },
+  {
+   "dataset": "21.03",
+   "kind": "comparison",
+   "a": "gru_fedavg",
+   "b": "gru_local",
+   "label": "GRU: gain from federation (FedAvg \u2212 local)",
+   "stored": 0.19885770244924555,
+   "full_grid": 0.19885770244924555,
+   "common_grid": 0.19885770244924555,
+   "ci_lo": 0.14822465299884374,
+   "ci_hi": 0.2551805055606878,
+   "p_boot": 0.0005,
+   "p_ttest_seeds": 0.004708192478760937,
+   "p_boot_holm": 0.021
+  },
+  {
+   "dataset": "21.03",
+   "kind": "comparison",
+   "a": "gru_fedpg_full",
+   "b": "gru_local",
+   "label": "GRU: FedPG \u2212 local",
+   "stored": 0.058609108378857355,
+   "full_grid": 0.058609108378857355,
+   "common_grid": 0.05886718668557117,
+   "ci_lo": 0.03957434925489423,
+   "ci_hi": 0.07910713001994507,
+   "p_boot": 0.0005,
+   "p_ttest_seeds": 0.031566382951133544,
+   "p_boot_holm": 0.021
+  },
+  {
+   "dataset": "21.03",
+   "kind": "comparison",
+   "a": "stgnn_fedavg",
+   "b": "stgnn_fedpg",
+   "label": "ST-GNN: cost of privacy",
+   "stored": 0.017803668250473526,
+   "full_grid": 0.017803668250473526,
+   "common_grid": 0.017802046587913123,
+   "ci_lo": 0.005747813513777791,
+   "ci_hi": 0.030135957757528607,
+   "p_boot": 0.009,
+   "p_ttest_seeds": 0.08364063509008036,
+   "p_boot_holm": 0.21599999999999997
+  },
+  {
+   "dataset": "21.03",
+   "kind": "comparison",
+   "a": "hybrid_fedavg",
+   "b": "hybrid_fedpg",
+   "label": "Hybrid: cost of privacy",
+   "stored": 0.03100345177688979,
+   "full_grid": 0.03100345177688979,
+   "common_grid": 0.030995460190994417,
+   "ci_lo": 0.01218666781748129,
+   "ci_hi": 0.05322024508238759,
+   "p_boot": 0.003,
+   "p_ttest_seeds": 0.03637478097290214,
+   "p_boot_holm": 0.078
+  },
+  {
+   "dataset": "21.03",
+   "kind": "comparison",
+   "a": "hybrid_fedavg",
+   "b": "hybrid_local",
+   "label": "Hybrid: gain from federation",
+   "stored": 0.022116500770357983,
+   "full_grid": 0.022116500770357983,
+   "common_grid": 0.022084960730474945,
+   "ci_lo": 0.0071050518940028885,
+   "ci_hi": 0.03686831461385558,
+   "p_boot": 0.007,
+   "p_ttest_seeds": 0.030927620852483448,
+   "p_boot_holm": 0.17500000000000002
+  },
+  {
+   "dataset": "21.03",
+   "kind": "comparison",
+   "a": "hybrid_fedpg",
+   "b": "hybrid_local",
+   "label": "Hybrid: FedPG \u2212 local",
+   "stored": -0.008886951006531807,
+   "full_grid": -0.008886951006531807,
+   "common_grid": -0.008910499460519472,
+   "ci_lo": -0.027214564476321087,
+   "ci_hi": 0.006740726273680536,
+   "p_boot": 0.274,
+   "p_ttest_seeds": 0.42381831468758197,
+   "p_boot_holm": 1.0
+  },
+  {
+   "dataset": "21.03",
+   "kind": "comparison",
+   "a": "gdn_fedavg",
+   "b": "gdn_fedpg",
+   "label": "GDN (default): cost of privacy",
+   "stored": 0.17266449444166876,
+   "full_grid": 0.17266449444166876,
+   "common_grid": 0.17266449444166881,
+   "ci_lo": 0.12244165917112369,
+   "ci_hi": 0.2243742411477911,
+   "p_boot": 0.0005,
+   "p_ttest_seeds": 0.007541835844400599,
+   "p_boot_holm": 0.021
+  },
+  {
+   "dataset": "21.03",
+   "kind": "comparison",
+   "a": "stgnn_fedpg",
+   "b": "gru_fedpg_full",
+   "label": "Private: ST-GNN FedPG \u2212 GRU FedPG",
+   "stored": -0.0027726488638354363,
+   "full_grid": -0.0027726488638354363,
+   "common_grid": -0.003021015883189815,
+   "ci_lo": -0.061414265710217186,
+   "ci_hi": 0.04137186870872625,
+   "p_boot": 0.792,
+   "p_ttest_seeds": 0.7462959671759248,
+   "p_boot_holm": 1.0
+  },
+  {
+   "dataset": "21.03",
+   "kind": "comparison",
+   "a": "hybrid_fedpg",
+   "b": "gru_fedpg_full",
+   "label": "Private: Hybrid FedPG \u2212 GRU FedPG",
+   "stored": 0.03248804937722116,
+   "full_grid": 0.03248804937722116,
+   "common_grid": 0.032281173469442426,
+   "ci_lo": -0.02143211907703048,
+   "ci_hi": 0.06893023071665941,
+   "p_boot": 0.267,
+   "p_ttest_seeds": 0.16330346067317095,
+   "p_boot_holm": 1.0
+  },
+  {
+   "dataset": "21.03",
+   "kind": "comparison",
+   "a": "hybrid_local",
+   "b": "gru_fedpg_full",
+   "label": "Private: Hybrid local \u2212 GRU FedPG",
+   "stored": 0.04137500038375297,
+   "full_grid": 0.04137500038375297,
+   "common_grid": 0.0411916729299619,
+   "ci_lo": -0.0074660558820865705,
+   "ci_hi": 0.07592702275928259,
+   "p_boot": 0.103,
+   "p_ttest_seeds": 0.022682824588758546,
+   "p_boot_holm": 1.0
+  },
+  {
+   "dataset": "21.03",
+   "kind": "comparison",
+   "a": "gru_fedavg",
+   "b": "stgnn_fedpg",
+   "label": "Shared GRU \u2212 private ST-GNN",
+   "stored": 0.14302124293422364,
+   "full_grid": 0.14302124293422364,
+   "common_grid": 0.1430115316468642,
+   "ci_lo": 0.07959619780197329,
+   "ci_hi": 0.22547409907399285,
+   "p_boot": 0.0005,
+   "p_ttest_seeds": 0.00889909844744567,
+   "p_boot_holm": 0.021
+  },
+  {
+   "dataset": "21.03",
+   "kind": "comparison",
+   "a": "gru_fedavg",
+   "b": "hybrid_fedpg",
+   "label": "Shared GRU \u2212 private Hybrid",
+   "stored": 0.10776054469316704,
+   "full_grid": 0.10776054469316704,
+   "common_grid": 0.10770934229423196,
+   "ci_lo": 0.05336935646225014,
+   "ci_hi": 0.18644537629749877,
+   "p_boot": 0.0005,
+   "p_ttest_seeds": 0.021493786962035855,
+   "p_boot_holm": 0.021
+  },
+  {
+   "dataset": "21.03",
+   "kind": "comparison",
+   "a": "mlp_fedavg",
+   "b": "stgnn_fedpg",
+   "label": "Shared MLP \u2212 private ST-GNN",
+   "stored": 0.010395046165357968,
+   "full_grid": 0.010395046165357968,
+   "common_grid": 0.010385334877998531,
+   "ci_lo": -0.06672858290092896,
+   "ci_hi": 0.10290589388560684,
+   "p_boot": 0.699,
+   "p_ttest_seeds": 0.041205927044095314,
+   "p_boot_holm": 1.0
+  },
+  {
+   "dataset": "23.05",
+   "kind": "comparison",
+   "a": "gru_fedavg",
+   "b": "gru_fedpg_full",
+   "label": "GRU: cost of privacy (FedAvg \u2212 FedPG)",
+   "stored": 0.09619013860840006,
+   "full_grid": 0.09619013860840006,
+   "common_grid": 0.09617526047816596,
+   "ci_lo": 0.030445134443109968,
+   "ci_hi": 0.14287520227966063,
+   "p_boot": 0.0005,
+   "p_ttest_seeds": 0.0020236736558203235,
+   "p_boot_holm": 0.021
+  },
+  {
+   "dataset": "23.05",
+   "kind": "comparison",
+   "a": "gru_fedavg",
+   "b": "gru_local",
+   "label": "GRU: gain from federation (FedAvg \u2212 local)",
+   "stored": 0.10337569266887589,
+   "full_grid": 0.10337569266887589,
+   "common_grid": 0.10337569266887589,
+   "ci_lo": 0.030149889450640205,
+   "ci_hi": 0.15552820856758998,
+   "p_boot": 0.0005,
+   "p_ttest_seeds": 0.0005347677843212136,
+   "p_boot_holm": 0.021
+  },
+  {
+   "dataset": "23.05",
+   "kind": "comparison",
+   "a": "gru_fedpg_full",
+   "b": "gru_local",
+   "label": "GRU: FedPG \u2212 local",
+   "stored": 0.0071855540604758295,
+   "full_grid": 0.0071855540604758295,
+   "common_grid": 0.007200432190709927,
+   "ci_lo": -0.0026263988986778056,
+   "ci_hi": 0.021023602604820082,
+   "p_boot": 0.317,
+   "p_ttest_seeds": 0.08404025410513999,
+   "p_boot_holm": 1.0
+  },
+  {
+   "dataset": "23.05",
+   "kind": "comparison",
+   "a": "stgnn_fedavg",
+   "b": "stgnn_fedpg",
+   "label": "ST-GNN: cost of privacy",
+   "stored": 0.0017688699440060185,
+   "full_grid": 0.0017688699440060185,
+   "common_grid": 0.0017664783938232675,
+   "ci_lo": -0.01587242313709867,
+   "ci_hi": 0.018517257908209742,
+   "p_boot": 0.746,
+   "p_ttest_seeds": 0.7107252969137114,
+   "p_boot_holm": 1.0
+  },
+  {
+   "dataset": "23.05",
+   "kind": "comparison",
+   "a": "hybrid_fedavg",
+   "b": "hybrid_fedpg",
+   "label": "Hybrid: cost of privacy",
+   "stored": -0.0011119224827295937,
+   "full_grid": -0.0011119224827295937,
+   "common_grid": -0.0011137313246519231,
+   "ci_lo": -0.027545412529239782,
+   "ci_hi": 0.02473702197688457,
+   "p_boot": 0.96,
+   "p_ttest_seeds": 0.8425349907819698,
+   "p_boot_holm": 1.0
+  },
+  {
+   "dataset": "23.05",
+   "kind": "comparison",
+   "a": "hybrid_fedavg",
+   "b": "hybrid_local",
+   "label": "Hybrid: gain from federation",
+   "stored": -0.028032247759097878,
+   "full_grid": -0.028032247759097878,
+   "common_grid": -0.028032246774421038,
+   "ci_lo": -0.06553558371098846,
+   "ci_hi": -0.0019751499459077413,
+   "p_boot": 0.013,
+   "p_ttest_seeds": 0.02319035862966928,
+   "p_boot_holm": 0.286
+  },
+  {
+   "dataset": "23.05",
+   "kind": "comparison",
+   "a": "hybrid_fedpg",
+   "b": "hybrid_local",
+   "label": "Hybrid: FedPG \u2212 local",
+   "stored": -0.026920325276368284,
+   "full_grid": -0.026920325276368284,
+   "common_grid": -0.026918515449769115,
+   "ci_lo": -0.06122259621936017,
+   "ci_hi": -0.0025028049810792733,
+   "p_boot": 0.011,
+   "p_ttest_seeds": 0.026865460348893446,
+   "p_boot_holm": 0.253
+  },
+  {
+   "dataset": "23.05",
+   "kind": "comparison",
+   "a": "gdn_fedavg",
+   "b": "gdn_fedpg",
+   "label": "GDN (default): cost of privacy",
+   "stored": 0.06631518682413884,
+   "full_grid": 0.06631518682413884,
+   "common_grid": 0.06631518682413884,
+   "ci_lo": 0.0019889275890780647,
+   "ci_hi": 0.13788696093144628,
+   "p_boot": 0.028,
+   "p_ttest_seeds": 0.08307303319709596,
+   "p_boot_holm": 0.56
+  },
+  {
+   "dataset": "23.05",
+   "kind": "comparison",
+   "a": "stgnn_fedpg",
+   "b": "gru_fedpg_full",
+   "label": "Private: ST-GNN FedPG \u2212 GRU FedPG",
+   "stored": -0.016894930525055973,
+   "full_grid": -0.016894930525055973,
+   "common_grid": -0.01688969321897288,
+   "ci_lo": -0.09025492903933698,
+   "ci_hi": 0.054199909783320246,
+   "p_boot": 0.793,
+   "p_ttest_seeds": 0.1443604446011456,
+   "p_boot_holm": 1.0
+  },
+  {
+   "dataset": "23.05",
+   "kind": "comparison",
+   "a": "hybrid_fedpg",
+   "b": "gru_fedpg_full",
+   "label": "Private: Hybrid FedPG \u2212 GRU FedPG",
+   "stored": 0.0057300411468601264,
+   "full_grid": 0.0057300411468601264,
+   "common_grid": 0.005730482285900784,
+   "ci_lo": -0.053849999391443304,
+   "ci_hi": 0.060553937625335584,
+   "p_boot": 0.798,
+   "p_ttest_seeds": 0.670862402220606,
+   "p_boot_holm": 1.0
+  },
+  {
+   "dataset": "23.05",
+   "kind": "comparison",
+   "a": "hybrid_local",
+   "b": "gru_fedpg_full",
+   "label": "Private: Hybrid local \u2212 GRU FedPG",
+   "stored": 0.03265036642322841,
+   "full_grid": 0.03265036642322841,
+   "common_grid": 0.0326489977356699,
+   "ci_lo": -0.01084024596988613,
+   "ci_hi": 0.07083351643441063,
+   "p_boot": 0.123,
+   "p_ttest_seeds": 0.05880780967034883,
+   "p_boot_holm": 1.0
+  },
+  {
+   "dataset": "23.05",
+   "kind": "comparison",
+   "a": "gru_fedavg",
+   "b": "stgnn_fedpg",
+   "label": "Shared GRU \u2212 private ST-GNN",
+   "stored": 0.11308506913345603,
+   "full_grid": 0.11308506913345603,
+   "common_grid": 0.11306495369713884,
+   "ci_lo": -0.009219161175488537,
+   "ci_hi": 0.2127342763614691,
+   "p_boot": 0.093,
+   "p_ttest_seeds": 0.003114037826392576,
+   "p_boot_holm": 1.0
+  },
+  {
+   "dataset": "23.05",
+   "kind": "comparison",
+   "a": "gru_fedavg",
+   "b": "hybrid_fedpg",
+   "label": "Shared GRU \u2212 private Hybrid",
+   "stored": 0.09046009746153993,
+   "full_grid": 0.09046009746153993,
+   "common_grid": 0.09044477819226518,
+   "ci_lo": -0.014563980065874001,
+   "ci_hi": 0.17691653689366682,
+   "p_boot": 0.13,
+   "p_ttest_seeds": 0.013164161170814823,
+   "p_boot_holm": 1.0
+  },
+  {
+   "dataset": "23.05",
+   "kind": "comparison",
+   "a": "mlp_fedavg",
+   "b": "stgnn_fedpg",
+   "label": "Shared MLP \u2212 private ST-GNN",
+   "stored": 0.14841860813074972,
+   "full_grid": 0.14841860813074972,
+   "common_grid": 0.14839849269443242,
+   "ci_lo": 0.015377056417363463,
+   "ci_hi": 0.2474273816779565,
+   "p_boot": 0.016,
+   "p_ttest_seeds": 0.0008586731172320433,
+   "p_boot_holm": 0.336
+  },
+  {
+   "dataset": "batadal",
+   "kind": "comparison",
+   "a": "gru_fedavg",
+   "b": "gru_fedpg_full",
+   "label": "GRU: cost of privacy (FedAvg \u2212 FedPG)",
+   "stored": 0.003907429938680429,
+   "full_grid": 0.003907429938680429,
+   "common_grid": 0.003907429938680318,
+   "ci_lo": -0.03199114993826853,
+   "ci_hi": 0.04051900290835115,
+   "p_boot": 0.792,
+   "p_ttest_seeds": 0.5984787611748783,
+   "p_boot_holm": 1.0
+  },
+  {
+   "dataset": "batadal",
+   "kind": "comparison",
+   "a": "gru_fedavg",
+   "b": "gru_local",
+   "label": "GRU: gain from federation (FedAvg \u2212 local)",
+   "stored": 0.05540020277609303,
+   "full_grid": 0.05540020277609303,
+   "common_grid": 0.05540020277609292,
+   "ci_lo": 0.022555063966007687,
+   "ci_hi": 0.09497493811146743,
+   "p_boot": 0.0005,
+   "p_ttest_seeds": 0.019938965471371542,
+   "p_boot_holm": 0.021
+  },
+  {
+   "dataset": "batadal",
+   "kind": "comparison",
+   "a": "gru_fedpg_full",
+   "b": "gru_local",
+   "label": "GRU: FedPG \u2212 local",
+   "stored": 0.051492772837412604,
+   "full_grid": 0.051492772837412604,
+   "common_grid": 0.051492772837412604,
+   "ci_lo": 0.01873093724009288,
+   "ci_hi": 0.0891892701119968,
+   "p_boot": 0.001,
+   "p_ttest_seeds": 0.03318130598627013,
+   "p_boot_holm": 0.027
+  },
+  {
+   "dataset": "batadal",
+   "kind": "comparison",
+   "a": "stgnn_fedavg",
+   "b": "stgnn_fedpg",
+   "label": "ST-GNN: cost of privacy",
+   "stored": 0.016430867893432233,
+   "full_grid": 0.0192900649256868,
+   "common_grid": 0.0192900649256868,
+   "ci_lo": -0.014347468857660594,
+   "ci_hi": 0.06252090323027666,
+   "p_boot": 0.292,
+   "p_ttest_seeds": 0.17156293612652607,
+   "p_boot_holm": 1.0
+  },
+  {
+   "dataset": "batadal",
+   "kind": "comparison",
+   "a": "hybrid_fedavg",
+   "b": "hybrid_fedpg",
+   "label": "Hybrid: cost of privacy",
+   "stored": 0.011732600634971835,
+   "full_grid": 0.010036270832653127,
+   "common_grid": 0.010036270832653238,
+   "ci_lo": -0.0332722256125755,
+   "ci_hi": 0.049290608659095174,
+   "p_boot": 0.644,
+   "p_ttest_seeds": 0.19169720050678224,
+   "p_boot_holm": 1.0
+  },
+  {
+   "dataset": "batadal",
+   "kind": "comparison",
+   "a": "hybrid_fedavg",
+   "b": "hybrid_local",
+   "label": "Hybrid: gain from federation",
+   "stored": 0.1000868212289523,
+   "full_grid": 0.10224431299827863,
+   "common_grid": 0.10224431299827874,
+   "ci_lo": 0.044156415851764594,
+   "ci_hi": 0.16867801688586068,
+   "p_boot": 0.0005,
+   "p_ttest_seeds": 0.010296726464743595,
+   "p_boot_holm": 0.021
+  },
+  {
+   "dataset": "batadal",
+   "kind": "comparison",
+   "a": "hybrid_fedpg",
+   "b": "hybrid_local",
+   "label": "Hybrid: FedPG \u2212 local",
+   "stored": 0.08835422059398046,
+   "full_grid": 0.0922080421656255,
+   "common_grid": 0.0922080421656255,
+   "ci_lo": 0.04956345164092722,
+   "ci_hi": 0.14333041745074604,
+   "p_boot": 0.0005,
+   "p_ttest_seeds": 0.005507008443639332,
+   "p_boot_holm": 0.021
+  },
+  {
+   "dataset": "batadal",
+   "kind": "comparison",
+   "a": "gdn_fedavg",
+   "b": "gdn_fedpg",
+   "label": "GDN (default): cost of privacy",
+   "stored": -0.0032306298056110627,
+   "full_grid": -0.001487256793391567,
+   "common_grid": -0.001487256793391456,
+   "ci_lo": -0.04007297194374338,
+   "ci_hi": 0.04025971183107119,
+   "p_boot": 0.871,
+   "p_ttest_seeds": 0.8503999415437518,
+   "p_boot_holm": 1.0
+  },
+  {
+   "dataset": "batadal",
+   "kind": "comparison",
+   "a": "stgnn_fedpg",
+   "b": "gru_fedpg_full",
+   "label": "Private: ST-GNN FedPG \u2212 GRU FedPG",
+   "stored": -0.20266188709173155,
+   "full_grid": -0.20771641797043466,
+   "common_grid": -0.20771641797043466,
+   "ci_lo": -0.3246226440298104,
+   "ci_hi": -0.09675648231915698,
+   "p_boot": 0.0005,
+   "p_ttest_seeds": 0.004539758926778156,
+   "p_boot_holm": 0.021
+  },
+  {
+   "dataset": "batadal",
+   "kind": "comparison",
+   "a": "hybrid_fedpg",
+   "b": "gru_fedpg_full",
+   "label": "Private: Hybrid FedPG \u2212 GRU FedPG",
+   "stored": -0.05124554367875478,
+   "full_grid": -0.05199180761485023,
+   "common_grid": -0.05199180761485023,
+   "ci_lo": -0.14362288797503803,
+   "ci_hi": 0.029978859016042102,
+   "p_boot": 0.238,
+   "p_ttest_seeds": 0.02125671904287504,
+   "p_boot_holm": 1.0
+  },
+  {
+   "dataset": "batadal",
+   "kind": "comparison",
+   "a": "hybrid_local",
+   "b": "gru_fedpg_full",
+   "label": "Private: Hybrid local \u2212 GRU FedPG",
+   "stored": -0.13959976427273524,
+   "full_grid": -0.14419984978047573,
+   "common_grid": -0.14419984978047573,
+   "ci_lo": -0.2429856029710669,
+   "ci_hi": -0.05090818040846102,
+   "p_boot": 0.0005,
+   "p_ttest_seeds": 3.773562526971509e-05,
+   "p_boot_holm": 0.021
+  },
+  {
+   "dataset": "batadal",
+   "kind": "comparison",
+   "a": "gru_fedavg",
+   "b": "stgnn_fedpg",
+   "label": "Shared GRU \u2212 private ST-GNN",
+   "stored": 0.20656931703041198,
+   "full_grid": 0.2116238479091151,
+   "common_grid": 0.21162384790911498,
+   "ci_lo": 0.10705832597254046,
+   "ci_hi": 0.32036648717405763,
+   "p_boot": 0.0005,
+   "p_ttest_seeds": 0.006809204579348096,
+   "p_boot_holm": 0.021
+  },
+  {
+   "dataset": "batadal",
+   "kind": "comparison",
+   "a": "gru_fedavg",
+   "b": "hybrid_fedpg",
+   "label": "Shared GRU \u2212 private Hybrid",
+   "stored": 0.05515297361743521,
+   "full_grid": 0.055899237553530656,
+   "common_grid": 0.055899237553530545,
+   "ci_lo": -0.011933713148913769,
+   "ci_hi": 0.1332284911670723,
+   "p_boot": 0.117,
+   "p_ttest_seeds": 0.05247966234973709,
+   "p_boot_holm": 1.0
+  },
+  {
+   "dataset": "batadal",
+   "kind": "comparison",
+   "a": "mlp_fedavg",
+   "b": "stgnn_fedpg",
+   "label": "Shared MLP \u2212 private ST-GNN",
+   "stored": 0.14254949973047387,
+   "full_grid": 0.14760403060917698,
+   "common_grid": 0.14760403060917687,
+   "ci_lo": 0.0752314853532977,
+   "ci_hi": 0.2329837058271796,
+   "p_boot": 0.0005,
+   "p_ttest_seeds": 0.015654832343788967,
+   "p_boot_holm": 0.021
+  }
+ ],
+ "summary": {
+  "paper": {
+   "m": 55,
+   "raw_sig": 36,
+   "holm_sig": 6
+  },
+  "all": {
+   "m": 158,
+   "raw_sig": 92,
+   "holm_sig": 8
+  },
+  "bootstrap": {
+   "m": 42,
+   "raw_sig": 23,
+   "holm_sig": 16
+  }
+ }
+}

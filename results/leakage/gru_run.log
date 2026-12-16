@@ -1,0 +1,61 @@
+﻿[skip] stgnn_fedavg seed 0
+[skip] stgnn_fedpg seed 0
+[skip] grufact_fedavg seed 0
+[skip] grufact_fedpg seed 0
+=== leakage gru_fedavg seed=0 ===
+python : 
+C:\Users\USWE\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\lib\_function_base_impl.py:3036: 
+RuntimeWarning: invalid value encountered in divide
+At line:1 char:333
++ ... NG="utf-8"; python experiments/run_leakage.py --seeds 0 1 2 *> result ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\USWE\A...tered in divide:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  c /= stddev[:, None]
+C:\Users\USWE\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\lib\_function_base_impl.py:3037: 
+RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+C:\Users\USWE\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\lib\_function_base_impl.py:3036: 
+RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+C:\Users\USWE\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\lib\_function_base_impl.py:3037: 
+RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+{'uploaded_sensor_indexed_params': ['gru.weight_ih_l0', 'head.bias', 'head.weight'], 'server_auc': 0.7089244851258582, 'kept_private_auc': None, 'data_corr_auc': 0.6707263327400628, 'n_loop_pairs': 45, 'n_candidate_pairs': 482}
+[skip] stgnn_fedavg seed 1
+[skip] stgnn_fedpg seed 1
+[skip] grufact_fedavg seed 1
+[skip] grufact_fedpg seed 1
+=== leakage gru_fedavg seed=1 ===
+C:\Users\USWE\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\lib\_function_base_impl.py:3036: 
+RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+C:\Users\USWE\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\lib\_function_base_impl.py:3037: 
+RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+C:\Users\USWE\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\lib\_function_base_impl.py:3036: 
+RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+C:\Users\USWE\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\lib\_function_base_impl.py:3037: 
+RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+{'uploaded_sensor_indexed_params': ['gru.weight_ih_l0', 'head.bias', 'head.weight'], 'server_auc': 0.6699805068226121, 'kept_private_auc': None, 'data_corr_auc': 0.6707263327400628, 'n_loop_pairs': 45, 'n_candidate_pairs': 482}
+[skip] stgnn_fedavg seed 2
+[skip] stgnn_fedpg seed 2
+[skip] grufact_fedavg seed 2
+[skip] grufact_fedpg seed 2
+=== leakage gru_fedavg seed=2 ===
+C:\Users\USWE\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\lib\_function_base_impl.py:3036: 
+RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+C:\Users\USWE\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\lib\_function_base_impl.py:3037: 
+RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+C:\Users\USWE\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\lib\_function_base_impl.py:3036: 
+RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+C:\Users\USWE\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\lib\_function_base_impl.py:3037: 
+RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+{'uploaded_sensor_indexed_params': ['gru.weight_ih_l0', 'head.bias', 'head.weight'], 'server_auc': 0.6431985761505213, 'kept_private_auc': None, 'data_corr_auc': 0.6707263327400628, 'n_loop_pairs': 45, 'n_candidate_pairs': 482}

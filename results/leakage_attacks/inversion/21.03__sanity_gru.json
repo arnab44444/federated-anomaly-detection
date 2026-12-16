@@ -1,0 +1,8 @@
+{
+  "dataset": "21.03",
+  "config": "sanity:gru",
+  "cos": 0.9961646795272827,
+  "corr_of_corr": 0.7260721203035325,
+  "loop_auc_true_batch": 0.5728451563691838,
+  "loop_auc_reconstruction": 0.6327993897787949
+}

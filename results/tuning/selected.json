@@ -1,0 +1,99 @@
+{
+  "gru_fedavg": {
+    "family": "gru_fedavg",
+    "tag": "lr0.001_window60_hidden128",
+    "config": {
+      "lr": 0.001,
+      "window": 60,
+      "model_kw.hidden": 128
+    },
+    "best_val_loss": 0.09004317642815973,
+    "best_round": 20,
+    "wall_s": 39.74341250001453
+  },
+  "gdn_fedavg": {
+    "family": "gdn_fedavg",
+    "tag": "lr0.003_window60_topk10",
+    "config": {
+      "lr": 0.003,
+      "window": 60,
+      "model_kw.topk": 10
+    },
+    "best_val_loss": 0.33793249583178236,
+    "best_round": 19,
+    "wall_s": 52.961505500017665
+  },
+  "stgnn_fedpg": {
+    "family": "stgnn_fedpg",
+    "tag": "lr0.003_window30_temporalconv",
+    "config": {
+      "lr": 0.003,
+      "window": 30,
+      "model_kw.temporal": "conv"
+    },
+    "best_val_loss": 0.08427405070670717,
+    "best_round": 20,
+    "wall_s": 114.45658750005532
+  },
+  "hybrid_fedpg": {
+    "family": "hybrid_fedpg",
+    "tag": "lr0.003_window30_temporalconv_residualTrue",
+    "config": {
+      "lr": 0.003,
+      "window": 30,
+      "model_kw.temporal": "conv",
+      "model_kw.residual": true
+    },
+    "best_val_loss": 0.07521742199316994,
+    "best_round": 19,
+    "wall_s": 796.6155409000348
+  },
+  "gru_fedpg_full": {
+    "family": "gru_fedpg_full",
+    "tag": "lr0.001_window30_hidden256",
+    "config": {
+      "lr": 0.001,
+      "window": 30,
+      "model_kw.hidden": 256
+    },
+    "best_val_loss": 0.12444908119638043,
+    "best_round": 6,
+    "wall_s": 78.9991334999213
+  },
+  "gru_local": {
+    "family": "gru_local",
+    "tag": "lr0.001_window60_hidden256",
+    "config": {
+      "lr": 0.001,
+      "window": 60,
+      "model_kw.hidden": 256
+    },
+    "best_val_loss": 0.14948196217701798,
+    "best_round": null,
+    "wall_s": 94.09317350003403
+  },
+  "mlp_fedavg": {
+    "family": "mlp_fedavg",
+    "tag": "lr0.001_window30_hidden256",
+    "config": {
+      "lr": 0.001,
+      "window": 30,
+      "model_kw.hidden": 256
+    },
+    "best_val_loss": 0.12876455579506974,
+    "best_round": 20,
+    "wall_s": 49.23823351500002
+  },
+  "grufact_fedpg": {
+    "family": "grufact_fedpg",
+    "tag": "lr0.001_window30_hidden256",
+    "config": {
+      "lr": 0.001,
+      "window": 30,
+      "model_kw.hidden": 256
+    },
+    "best_val_loss": 0.07644487164803453,
+    "best_round": 20,
+    "wall_s": 338.4380077889999
+  }
+}

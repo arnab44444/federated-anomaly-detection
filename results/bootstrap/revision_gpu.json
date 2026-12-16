@@ -1,0 +1,694 @@
+{
+ "residual": [
+  {
+   "dataset": "HAI 21.03",
+   "comparison": "add residual (tuned GRU)",
+   "variant": "GRU + FedAvg, residual",
+   "reference": "GRU + FedAvg, no residual",
+   "seeds": 3,
+   "auc_pr_variant": 0.3130493812675283,
+   "auc_pr_variant_std": 0.00419084425520406,
+   "auc_pr_reference": 0.5467309378751565,
+   "auc_pr_reference_std": 0.016800191897419724,
+   "delta": -0.23368155660762824,
+   "p": 0.0037415941755648886,
+   "fails_variant": 0,
+   "fails_reference": 0,
+   "sites": 18,
+   "best_round_variant": [
+    20,
+    20,
+    20
+   ],
+   "best_round_reference": [
+    20,
+    20,
+    20
+   ]
+  },
+  {
+   "dataset": "HAI 21.03",
+   "comparison": "add residual (tuned GRU)",
+   "variant": "GRU + FedPG, residual",
+   "reference": "GRU + FedPG, no residual",
+   "seeds": 3,
+   "auc_pr_variant": 0.24796766473057774,
+   "auc_pr_variant_std": 0.0028672771764095633,
+   "auc_pr_reference": 0.3922301625595821,
+   "auc_pr_reference_std": 0.004203780852013321,
+   "delta": -0.14426249782900438,
+   "p": 0.0011605191508416005,
+   "fails_variant": 0,
+   "fails_reference": 6,
+   "sites": 18,
+   "best_round_variant": [
+    20,
+    18,
+    20
+   ],
+   "best_round_reference": [
+    8,
+    9,
+    10
+   ]
+  },
+  {
+   "dataset": "HAI 21.03",
+   "comparison": "add residual (tuned GRU)",
+   "variant": "GRU local-only, residual",
+   "reference": "GRU local-only, no residual",
+   "seeds": 3,
+   "auc_pr_variant": 0.2828524652672569,
+   "auc_pr_variant_std": 0.0007688082352610522,
+   "auc_pr_reference": 0.3476092736008592,
+   "auc_pr_reference_std": 0.0011777154198286096,
+   "delta": -0.06475680833360227,
+   "p": 0.00014819800379014026,
+   "fails_variant": 0,
+   "fails_reference": 9,
+   "sites": 18,
+   "best_round_variant": [
+    null,
+    null,
+    null
+   ],
+   "best_round_reference": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "dataset": "HAI 21.03",
+   "comparison": "remove residual (default GRU-PG)",
+   "variant": "GRU-PG + FedPG, no residual",
+   "reference": "GRU-PG + FedPG, residual",
+   "seeds": 3,
+   "auc_pr_variant": 0.356991642337347,
+   "auc_pr_variant_std": 0.006670406037235784,
+   "auc_pr_reference": 0.273170284420906,
+   "auc_pr_reference_std": 0.0069188196044829885,
+   "delta": 0.083821357916441,
+   "p": 0.012401087018253576,
+   "fails_variant": 9,
+   "fails_reference": 0,
+   "sites": 18,
+   "best_round_variant": [
+    18,
+    18,
+    15
+   ],
+   "best_round_reference": [
+    20,
+    20,
+    20
+   ]
+  },
+  {
+   "dataset": "HAI 21.03",
+   "comparison": "remove residual (default GRU-PG)",
+   "variant": "GRU-PG local-only, no residual",
+   "reference": "GRU-PG local-only, residual",
+   "seeds": 3,
+   "auc_pr_variant": 0.33382595367128515,
+   "auc_pr_variant_std": 0.008777017845327783,
+   "auc_pr_reference": 0.2767536287646031,
+   "auc_pr_reference_std": 0.0004629465337179218,
+   "delta": 0.057072324906682126,
+   "p": 0.012417803656611057,
+   "fails_variant": 9,
+   "fails_reference": 0,
+   "sites": 18,
+   "best_round_variant": [
+    null,
+    null,
+    null
+   ],
+   "best_round_reference": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "dataset": "HAI 23.05",
+   "comparison": "add residual (tuned GRU)",
+   "variant": "GRU + FedAvg, residual",
+   "reference": "GRU + FedAvg, no residual",
+   "seeds": 3,
+   "auc_pr_variant": 0.22579550867059253,
+   "auc_pr_variant_std": 0.0024715868203009006,
+   "auc_pr_reference": 0.3173680108624968,
+   "auc_pr_reference_std": 0.005535198870402229,
+   "delta": -0.09157250219190423,
+   "p": 0.0033676263154855998,
+   "fails_variant": 0,
+   "fails_reference": 0,
+   "sites": 24,
+   "best_round_variant": [
+    20,
+    20,
+    20
+   ],
+   "best_round_reference": [
+    20,
+    20,
+    20
+   ]
+  },
+  {
+   "dataset": "HAI 23.05",
+   "comparison": "add residual (tuned GRU)",
+   "variant": "GRU + FedPG, residual",
+   "reference": "GRU + FedPG, no residual",
+   "seeds": 3,
+   "auc_pr_variant": 0.22087733593587058,
+   "auc_pr_variant_std": 0.002071880066113602,
+   "auc_pr_reference": 0.22441703991974635,
+   "auc_pr_reference_std": 0.003950549456740535,
+   "delta": -0.003539703983875745,
+   "p": 0.3049871941878847,
+   "fails_variant": 0,
+   "fails_reference": 8,
+   "sites": 24,
+   "best_round_variant": [
+    20,
+    20,
+    20
+   ],
+   "best_round_reference": [
+    20,
+    20,
+    20
+   ]
+  },
+  {
+   "dataset": "HAI 23.05",
+   "comparison": "add residual (tuned GRU)",
+   "variant": "GRU local-only, residual",
+   "reference": "GRU local-only, no residual",
+   "seeds": 3,
+   "auc_pr_variant": 0.23055313564557947,
+   "auc_pr_variant_std": 0.0015579914005482449,
+   "auc_pr_reference": 0.2155682305336146,
+   "auc_pr_reference_std": 0.0011347154733739068,
+   "delta": 0.014984905111964875,
+   "p": 0.0021887741025375337,
+   "fails_variant": 0,
+   "fails_reference": 11,
+   "sites": 24,
+   "best_round_variant": [
+    null,
+    null,
+    null
+   ],
+   "best_round_reference": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "dataset": "HAI 23.05",
+   "comparison": "remove residual (default GRU-PG)",
+   "variant": "GRU-PG + FedPG, no residual",
+   "reference": "GRU-PG + FedPG, residual",
+   "seeds": 3,
+   "auc_pr_variant": 0.20461925714286644,
+   "auc_pr_variant_std": 0.003647773023226132,
+   "auc_pr_reference": 0.2237265344808391,
+   "auc_pr_reference_std": 0.0011092546656750915,
+   "delta": -0.019107277337972645,
+   "p": 0.02962008822475833,
+   "fails_variant": 11,
+   "fails_reference": 0,
+   "sites": 24,
+   "best_round_variant": [
+    20,
+    20,
+    20
+   ],
+   "best_round_reference": [
+    20,
+    20,
+    20
+   ]
+  },
+  {
+   "dataset": "HAI 23.05",
+   "comparison": "remove residual (default GRU-PG)",
+   "variant": "GRU-PG local-only, no residual",
+   "reference": "GRU-PG local-only, residual",
+   "seeds": 3,
+   "auc_pr_variant": 0.19918108527624198,
+   "auc_pr_variant_std": 0.005249511695064658,
+   "auc_pr_reference": 0.22797546536817714,
+   "auc_pr_reference_std": 0.00036362515525202664,
+   "delta": -0.028794380091935145,
+   "p": 0.014867439633396949,
+   "fails_variant": 10,
+   "fails_reference": 0,
+   "sites": 24,
+   "best_round_variant": [
+    null,
+    null,
+    null
+   ],
+   "best_round_reference": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "dataset": "BATADAL",
+   "comparison": "add residual (tuned GRU)",
+   "variant": "GRU + FedAvg, residual",
+   "reference": "GRU + FedAvg, no residual",
+   "seeds": 3,
+   "auc_pr_variant": 0.5920031041042618,
+   "auc_pr_variant_std": 0.005053989362510176,
+   "auc_pr_reference": 0.7039996306097578,
+   "auc_pr_reference_std": 0.005596756756039413,
+   "delta": -0.111996526505496,
+   "p": 0.0020392323558426385,
+   "fails_variant": 0,
+   "fails_reference": 0,
+   "sites": 12,
+   "best_round_variant": [
+    20,
+    20,
+    20
+   ],
+   "best_round_reference": [
+    20,
+    20,
+    20
+   ]
+  },
+  {
+   "dataset": "BATADAL",
+   "comparison": "add residual (tuned GRU)",
+   "variant": "GRU + FedPG, residual",
+   "reference": "GRU + FedPG, no residual",
+   "seeds": 3,
+   "auc_pr_variant": 0.5905147367092173,
+   "auc_pr_variant_std": 0.010857454491053534,
+   "auc_pr_reference": 0.700076971324069,
+   "auc_pr_reference_std": 0.0042024433555320345,
+   "delta": -0.10956223461485186,
+   "p": 0.00819297525553818,
+   "fails_variant": 0,
+   "fails_reference": 0,
+   "sites": 12,
+   "best_round_variant": [
+    20,
+    12,
+    18
+   ],
+   "best_round_reference": [
+    8,
+    10,
+    11
+   ]
+  },
+  {
+   "dataset": "BATADAL",
+   "comparison": "add residual (tuned GRU)",
+   "variant": "GRU local-only, residual",
+   "reference": "GRU local-only, no residual",
+   "seeds": 3,
+   "auc_pr_variant": 0.5636320212349505,
+   "auc_pr_variant_std": 0.005747059494224065,
+   "auc_pr_reference": 0.6466630142532453,
+   "auc_pr_reference_std": 0.007898237535405481,
+   "delta": -0.08303099301829482,
+   "p": 0.013223075744220663,
+   "fails_variant": 0,
+   "fails_reference": 0,
+   "sites": 12,
+   "best_round_variant": [
+    null,
+    null,
+    null
+   ],
+   "best_round_reference": [
+    null,
+    null,
+    null
+   ]
+  }
+ ],
+ "fairness": [
+  {
+   "dataset": "HAI 21.03",
+   "comparison": "tuning",
+   "variant": "MLP + FedAvg, tuned",
+   "reference": "MLP + FedAvg, default",
+   "seeds": 3,
+   "auc_pr_variant": 0.4615662568849041,
+   "auc_pr_variant_std": 0.0136221697459657,
+   "auc_pr_reference": 0.41895866413756333,
+   "auc_pr_reference_std": 0.00988679774422598,
+   "delta": 0.04260759274734077,
+   "p": 0.007422586546660966,
+   "fails_variant": 0,
+   "fails_reference": 0,
+   "sites": 18,
+   "best_round_variant": [
+    20,
+    19,
+    20
+   ],
+   "best_round_reference": [
+    18,
+    19,
+    18
+   ]
+  },
+  {
+   "dataset": "HAI 21.03",
+   "comparison": "tuning",
+   "variant": "GRU-PG + FedAvg, tuned",
+   "reference": "GRU-PG + FedAvg, default",
+   "seeds": 3,
+   "auc_pr_variant": 0.26911587364556183,
+   "auc_pr_variant_std": 0.0053868001407760295,
+   "auc_pr_reference": 0.3051051282359684,
+   "auc_pr_reference_std": 0.00517309242955253,
+   "delta": -0.03598925459040658,
+   "p": 0.011990708998273245,
+   "fails_variant": 0,
+   "fails_reference": 0,
+   "sites": 18,
+   "best_round_variant": [
+    20,
+    19,
+    20
+   ],
+   "best_round_reference": [
+    20,
+    20,
+    20
+   ]
+  },
+  {
+   "dataset": "HAI 21.03",
+   "comparison": "tuning",
+   "variant": "GRU-PG + FedPG, tuned",
+   "reference": "GRU-PG + FedPG, default",
+   "seeds": 3,
+   "auc_pr_variant": 0.2390209509766296,
+   "auc_pr_variant_std": 0.009250624352216909,
+   "auc_pr_reference": 0.273170284420906,
+   "auc_pr_reference_std": 0.0069188196044829885,
+   "delta": -0.0341493334442764,
+   "p": 0.06671845310939793,
+   "fails_variant": 0,
+   "fails_reference": 0,
+   "sites": 18,
+   "best_round_variant": [
+    20,
+    17,
+    20
+   ],
+   "best_round_reference": [
+    20,
+    20,
+    20
+   ]
+  },
+  {
+   "dataset": "HAI 21.03",
+   "comparison": "tuning",
+   "variant": "GRU-PG local-only, tuned",
+   "reference": "GRU-PG local-only, default",
+   "seeds": 3,
+   "auc_pr_variant": 0.2709981544804673,
+   "auc_pr_variant_std": 0.010575151671197228,
+   "auc_pr_reference": 0.2767536287646031,
+   "auc_pr_reference_std": 0.0004629465337179218,
+   "delta": -0.005755474284135753,
+   "p": 0.5173444592271712,
+   "fails_variant": 0,
+   "fails_reference": 0,
+   "sites": 18,
+   "best_round_variant": [
+    null,
+    null,
+    null
+   ],
+   "best_round_reference": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "dataset": "HAI 21.03",
+   "comparison": "USAD protocol",
+   "variant": "USAD + FedAvg, last round",
+   "reference": "USAD + FedAvg, validation-selected round",
+   "seeds": 3,
+   "auc_pr_variant": 0.1551888591761007,
+   "auc_pr_variant_std": 0.039638249692444935,
+   "auc_pr_reference": 0.12751966561902855,
+   "auc_pr_reference_std": 0.005257026259466707,
+   "delta": 0.02766919355707215,
+   "p": 0.45842164916947387,
+   "fails_variant": 5,
+   "fails_reference": 11,
+   "sites": 18,
+   "best_round_variant": [
+    20,
+    20,
+    20
+   ],
+   "best_round_reference": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "dataset": "HAI 23.05",
+   "comparison": "tuning",
+   "variant": "MLP + FedAvg, tuned",
+   "reference": "MLP + FedAvg, default",
+   "seeds": 3,
+   "auc_pr_variant": 0.30746559057091655,
+   "auc_pr_variant_std": 0.0013547692208479014,
+   "auc_pr_reference": 0.34853334512774525,
+   "auc_pr_reference_std": 0.0016837174812350322,
+   "delta": -0.04106775455682876,
+   "p": 0.0013389628939197617,
+   "fails_variant": 0,
+   "fails_reference": 0,
+   "sites": 24,
+   "best_round_variant": [
+    20,
+    19,
+    19
+   ],
+   "best_round_reference": [
+    20,
+    19,
+    20
+   ]
+  },
+  {
+   "dataset": "HAI 23.05",
+   "comparison": "tuning",
+   "variant": "GRU-PG + FedAvg, tuned",
+   "reference": "GRU-PG + FedAvg, default",
+   "seeds": 3,
+   "auc_pr_variant": 0.2163598245168695,
+   "auc_pr_variant_std": 0.0013182419269279202,
+   "auc_pr_reference": 0.22541001970521526,
+   "auc_pr_reference_std": 0.0012663414938770077,
+   "delta": -0.00905019518834573,
+   "p": 0.026134083308216725,
+   "fails_variant": 0,
+   "fails_reference": 0,
+   "sites": 24,
+   "best_round_variant": [
+    20,
+    20,
+    20
+   ],
+   "best_round_reference": [
+    20,
+    20,
+    20
+   ]
+  },
+  {
+   "dataset": "HAI 23.05",
+   "comparison": "tuning",
+   "variant": "GRU-PG + FedPG, tuned",
+   "reference": "GRU-PG + FedPG, default",
+   "seeds": 3,
+   "auc_pr_variant": 0.21864547380653857,
+   "auc_pr_variant_std": 0.0013434728076770265,
+   "auc_pr_reference": 0.2237265344808391,
+   "auc_pr_reference_std": 0.0011092546656750915,
+   "delta": -0.0050810606743004845,
+   "p": 0.0644273703923037,
+   "fails_variant": 0,
+   "fails_reference": 0,
+   "sites": 24,
+   "best_round_variant": [
+    20,
+    20,
+    20
+   ],
+   "best_round_reference": [
+    20,
+    20,
+    20
+   ]
+  },
+  {
+   "dataset": "HAI 23.05",
+   "comparison": "tuning",
+   "variant": "GRU-PG local-only, tuned",
+   "reference": "GRU-PG local-only, default",
+   "seeds": 3,
+   "auc_pr_variant": 0.22816372542946342,
+   "auc_pr_variant_std": 0.0016358452105365113,
+   "auc_pr_reference": 0.22797546536817714,
+   "auc_pr_reference_std": 0.00036362515525202664,
+   "delta": 0.00018826006128630501,
+   "p": 0.8733047035153184,
+   "fails_variant": 0,
+   "fails_reference": 0,
+   "sites": 24,
+   "best_round_variant": [
+    null,
+    null,
+    null
+   ],
+   "best_round_reference": [
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "dataset": "HAI 23.05",
+   "comparison": "USAD protocol",
+   "variant": "USAD + FedAvg, last round",
+   "reference": "USAD + FedAvg, validation-selected round",
+   "seeds": 3,
+   "auc_pr_variant": 0.1710805721628782,
+   "auc_pr_variant_std": 0.03712446207203335,
+   "auc_pr_reference": 0.1476071591905582,
+   "auc_pr_reference_std": 0.011203029391381656,
+   "delta": 0.02347341297232,
+   "p": 0.5593940647798644,
+   "fails_variant": 19,
+   "fails_reference": 21,
+   "sites": 24,
+   "best_round_variant": [
+    20,
+    20,
+    20
+   ],
+   "best_round_reference": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "dataset": "BATADAL",
+   "comparison": "tuning",
+   "variant": "MLP + FedAvg, tuned",
+   "reference": "MLP + FedAvg, default",
+   "seeds": 3,
+   "auc_pr_variant": 0.6400384394919526,
+   "auc_pr_variant_std": 0.0064881350392787295,
+   "auc_pr_reference": 0.6400384394919526,
+   "auc_pr_reference_std": 0.0064881350392787295,
+   "delta": 0.0,
+   "p": NaN,
+   "fails_variant": 0,
+   "fails_reference": 0,
+   "sites": 12,
+   "best_round_variant": [
+    17,
+    17,
+    20
+   ],
+   "best_round_reference": [
+    17,
+    17,
+    20
+   ]
+  },
+  {
+   "dataset": "BATADAL",
+   "comparison": "tuning",
+   "variant": "GRU-PG + FedAvg, tuned",
+   "reference": "GRU-PG + FedAvg, default",
+   "seeds": 3,
+   "auc_pr_variant": 0.6685621753759884,
+   "auc_pr_variant_std": 0.008054663000208333,
+   "auc_pr_reference": 0.6247451123988416,
+   "auc_pr_reference_std": 0.00821383095822512,
+   "delta": 0.04381706297714697,
+   "p": 0.002874296302348293,
+   "fails_variant": 0,
+   "fails_reference": 0,
+   "sites": 12,
+   "best_round_variant": [
+    19,
+    20,
+    20
+   ],
+   "best_round_reference": [
+    20,
+    20,
+    20
+   ]
+  },
+  {
+   "dataset": "BATADAL",
+   "comparison": "USAD protocol",
+   "variant": "USAD + FedAvg, last round",
+   "reference": "USAD + FedAvg, validation-selected round",
+   "seeds": 3,
+   "auc_pr_variant": 0.29156897360815187,
+   "auc_pr_variant_std": 0.06282591613718272,
+   "auc_pr_reference": 0.3529325743941986,
+   "auc_pr_reference_std": 0.001542296199067062,
+   "delta": -0.06136360078604675,
+   "p": 0.29769886191076705,
+   "fails_variant": 0,
+   "fails_reference": 0,
+   "sites": 12,
+   "best_round_variant": [
+    20,
+    20,
+    20
+   ],
+   "best_round_reference": [
+    1,
+    1,
+    1
+   ]
+  }
+ ],
+ "selected": {
+  "mlp_fedavg": {
+   "lr": 0.001,
+   "window": 30,
+   "model_kw.hidden": 256
+  },
+  "grufact_fedpg": {
+   "lr": 0.001,
+   "window": 30,
+   "model_kw.hidden": 256
+  }
+ }
+}

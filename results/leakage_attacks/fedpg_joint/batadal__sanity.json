@@ -1,0 +1,27 @@
+{
+  "dataset": "batadal",
+  "config": "sanity:joint",
+  "cos": 0.9881874918937683,
+  "corr_of_corr": 0.09163068655415808,
+  "loop_auc_true_batch": 0.5537340619307832,
+  "loop_auc_reconstruction": 0.51183970856102,
+  "priv_auc_est": 0.6168434586949534,
+  "priv_auc_true": 0.7753134040501447,
+  "recovery": {
+    "gru.weight_ih_l0": {
+      "cos_update": 0.08529725996616275,
+      "rel_err_init": 0.7257245159880836,
+      "rel_err_est": 1.4375511883243148
+    },
+    "head.weight": {
+      "cos_update": 0.2099945957337503,
+      "rel_err_init": 0.716393452055213,
+      "rel_err_est": 1.1351137982080497
+    },
+    "head.bias": {
+      "cos_update": -0.20696594744536143,
+      "rel_err_init": 0.4456116801334846,
+      "rel_err_est": 1.9399441140121352
+    }
+  }
+}

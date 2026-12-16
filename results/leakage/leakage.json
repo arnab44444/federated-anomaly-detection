@@ -1,0 +1,1670 @@
+[
+  {
+    "config": "stgnn_fedavg",
+    "model": "stgnn",
+    "n_loop_pairs": 45,
+    "n_candidate_pairs": 482,
+    "uploaded_sensor_indexed_params": [
+      "node_emb"
+    ],
+    "private_params": [],
+    "per_client": [
+      {
+        "client": "train1_part1",
+        "server_auc": 0.5645054665649631,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6261378082888379
+      },
+      {
+        "client": "train1_part2",
+        "server_auc": 0.5566234426646326,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.7429951690821256
+      },
+      {
+        "client": "train2_part1",
+        "server_auc": 0.5649631324688532,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6217137045512331
+      },
+      {
+        "client": "train2_part2",
+        "server_auc": 0.5584032545130944,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6347826086956522
+      },
+      {
+        "client": "train3_part1",
+        "server_auc": 0.5673531655225019,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6922451055174168
+      },
+      {
+        "client": "train3_part2",
+        "server_auc": 0.5677599796592931,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.7064836003051106
+      }
+    ],
+    "name_only_attacker_auc": 0.5,
+    "server_auc": 0.5632680735655563,
+    "kept_private_auc": null,
+    "data_corr_auc": 0.6707263327400628,
+    "seed": 0,
+    "detection_auc_pr": 0.4431530737776097
+  },
+  {
+    "config": "stgnn_fedpg",
+    "model": "stgnn",
+    "n_loop_pairs": 45,
+    "n_candidate_pairs": 482,
+    "uploaded_sensor_indexed_params": [],
+    "private_params": [
+      "node_emb"
+    ],
+    "per_client": [
+      {
+        "client": "train1_part1",
+        "server_auc": null,
+        "kept_private_auc": 0.4628019323671497,
+        "data_corr_auc": 0.6261378082888379
+      },
+      {
+        "client": "train1_part2",
+        "server_auc": null,
+        "kept_private_auc": 0.47520976353928296,
+        "data_corr_auc": 0.7429951690821256
+      },
+      {
+        "client": "train2_part1",
+        "server_auc": null,
+        "kept_private_auc": 0.4823290109331299,
+        "data_corr_auc": 0.6217137045512331
+      },
+      {
+        "client": "train2_part2",
+        "server_auc": null,
+        "kept_private_auc": 0.48924485125858125,
+        "data_corr_auc": 0.6347826086956522
+      },
+      {
+        "client": "train3_part1",
+        "server_auc": null,
+        "kept_private_auc": 0.5783879989829646,
+        "data_corr_auc": 0.6922451055174168
+      },
+      {
+        "client": "train3_part2",
+        "server_auc": null,
+        "kept_private_auc": 0.5760996694635138,
+        "data_corr_auc": 0.7064836003051106
+      }
+    ],
+    "name_only_attacker_auc": 0.5,
+    "server_auc": null,
+    "kept_private_auc": 0.5106788710907704,
+    "data_corr_auc": 0.6707263327400628,
+    "seed": 0,
+    "detection_auc_pr": 0.4270920315990323
+  },
+  {
+    "config": "grufact_fedavg",
+    "model": "grufact",
+    "n_loop_pairs": 45,
+    "n_candidate_pairs": 482,
+    "uploaded_sensor_indexed_params": [
+      "node_in.bias",
+      "node_in.weight",
+      "node_out.bias",
+      "node_out.weight"
+    ],
+    "private_params": [],
+    "per_client": [
+      {
+        "client": "train1_part1",
+        "server_auc": 0.5864225781845919,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6261378082888379
+      },
+      {
+        "client": "train1_part2",
+        "server_auc": 0.5921179760996694,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.7429951690821256
+      },
+      {
+        "client": "train2_part1",
+        "server_auc": 0.5963386727688786,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6217137045512331
+      },
+      {
+        "client": "train2_part2",
+        "server_auc": 0.5913551995931859,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6347826086956522
+      },
+      {
+        "client": "train3_part1",
+        "server_auc": 0.5829138062547673,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6922451055174168
+      },
+      {
+        "client": "train3_part2",
+        "server_auc": 0.5887109077040427,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.7064836003051106
+      }
+    ],
+    "name_only_attacker_auc": 0.5,
+    "server_auc": 0.589643190100856,
+    "kept_private_auc": null,
+    "data_corr_auc": 0.6707263327400628,
+    "seed": 0,
+    "detection_auc_pr": 0.31308938647172013
+  },
+  {
+    "config": "grufact_fedpg",
+    "model": "grufact",
+    "n_loop_pairs": 45,
+    "n_candidate_pairs": 482,
+    "uploaded_sensor_indexed_params": [],
+    "private_params": [
+      "node_in.weight",
+      "node_in.bias",
+      "node_out.weight",
+      "node_out.bias"
+    ],
+    "per_client": [
+      {
+        "client": "train1_part1",
+        "server_auc": null,
+        "kept_private_auc": 0.6081871345029239,
+        "data_corr_auc": 0.6261378082888379
+      },
+      {
+        "client": "train1_part2",
+        "server_auc": null,
+        "kept_private_auc": 0.6213577421815408,
+        "data_corr_auc": 0.7429951690821256
+      },
+      {
+        "client": "train2_part1",
+        "server_auc": null,
+        "kept_private_auc": 0.5563183320620391,
+        "data_corr_auc": 0.6217137045512331
+      },
+      {
+        "client": "train2_part2",
+        "server_auc": null,
+        "kept_private_auc": 0.5784897025171625,
+        "data_corr_auc": 0.6347826086956522
+      },
+      {
+        "client": "train3_part1",
+        "server_auc": null,
+        "kept_private_auc": 0.5746758199847444,
+        "data_corr_auc": 0.6922451055174168
+      },
+      {
+        "client": "train3_part2",
+        "server_auc": null,
+        "kept_private_auc": 0.5975591151792524,
+        "data_corr_auc": 0.7064836003051106
+      }
+    ],
+    "name_only_attacker_auc": 0.5,
+    "server_auc": null,
+    "kept_private_auc": 0.5894313077379438,
+    "data_corr_auc": 0.6707263327400628,
+    "seed": 0,
+    "detection_auc_pr": 0.27872757129384246
+  },
+  {
+    "config": "stgnn_fedavg",
+    "model": "stgnn",
+    "n_loop_pairs": 45,
+    "n_candidate_pairs": 482,
+    "uploaded_sensor_indexed_params": [
+      "node_emb"
+    ],
+    "private_params": [],
+    "per_client": [
+      {
+        "client": "train1_part1",
+        "server_auc": 0.5809814391050089,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6261378082888379
+      },
+      {
+        "client": "train1_part2",
+        "server_auc": 0.5842868039664378,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.7429951690821256
+      },
+      {
+        "client": "train2_part1",
+        "server_auc": 0.5806254767353165,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6217137045512331
+      },
+      {
+        "client": "train2_part2",
+        "server_auc": 0.5810831426392067,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6347826086956522
+      },
+      {
+        "client": "train3_part1",
+        "server_auc": 0.5763030765319096,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6922451055174168
+      },
+      {
+        "client": "train3_part2",
+        "server_auc": 0.5803712178998219,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.7064836003051106
+      }
+    ],
+    "name_only_attacker_auc": 0.5,
+    "server_auc": 0.5806085261462836,
+    "kept_private_auc": null,
+    "data_corr_auc": 0.6707263327400628,
+    "seed": 1,
+    "detection_auc_pr": 0.4056225146826033
+  },
+  {
+    "config": "stgnn_fedpg",
+    "model": "stgnn",
+    "n_loop_pairs": 45,
+    "n_candidate_pairs": 482,
+    "uploaded_sensor_indexed_params": [],
+    "private_params": [
+      "node_emb"
+    ],
+    "per_client": [
+      {
+        "client": "train1_part1",
+        "server_auc": null,
+        "kept_private_auc": 0.5879481311975592,
+        "data_corr_auc": 0.6261378082888379
+      },
+      {
+        "client": "train1_part2",
+        "server_auc": null,
+        "kept_private_auc": 0.6110348334604627,
+        "data_corr_auc": 0.7429951690821256
+      },
+      {
+        "client": "train2_part1",
+        "server_auc": null,
+        "kept_private_auc": 0.5732011187388761,
+        "data_corr_auc": 0.6217137045512331
+      },
+      {
+        "client": "train2_part2",
+        "server_auc": null,
+        "kept_private_auc": 0.5580981439105009,
+        "data_corr_auc": 0.6347826086956522
+      },
+      {
+        "client": "train3_part1",
+        "server_auc": null,
+        "kept_private_auc": 0.6008136282735825,
+        "data_corr_auc": 0.6922451055174168
+      },
+      {
+        "client": "train3_part2",
+        "server_auc": null,
+        "kept_private_auc": 0.6181540808543097,
+        "data_corr_auc": 0.7064836003051106
+      }
+    ],
+    "name_only_attacker_auc": 0.5,
+    "server_auc": null,
+    "kept_private_auc": 0.5915416560725485,
+    "data_corr_auc": 0.6707263327400628,
+    "seed": 1,
+    "detection_auc_pr": 0.3956296879417695
+  },
+  {
+    "config": "grufact_fedavg",
+    "model": "grufact",
+    "n_loop_pairs": 45,
+    "n_candidate_pairs": 482,
+    "uploaded_sensor_indexed_params": [
+      "node_in.bias",
+      "node_in.weight",
+      "node_out.bias",
+      "node_out.weight"
+    ],
+    "private_params": [],
+    "per_client": [
+      {
+        "client": "train1_part1",
+        "server_auc": 0.5335367404017289,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6261378082888379
+      },
+      {
+        "client": "train1_part2",
+        "server_auc": 0.5393338418510043,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.7429951690821256
+      },
+      {
+        "client": "train2_part1",
+        "server_auc": 0.5335875921688279,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6217137045512331
+      },
+      {
+        "client": "train2_part2",
+        "server_auc": 0.5325197050597509,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6347826086956522
+      },
+      {
+        "client": "train3_part1",
+        "server_auc": 0.555860666158149,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6922451055174168
+      },
+      {
+        "client": "train3_part2",
+        "server_auc": 0.5405034324942791,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.7064836003051106
+      }
+    ],
+    "name_only_attacker_auc": 0.5,
+    "server_auc": 0.5392236630222901,
+    "kept_private_auc": null,
+    "data_corr_auc": 0.6707263327400628,
+    "seed": 1,
+    "detection_auc_pr": 0.300738838141729
+  },
+  {
+    "config": "grufact_fedpg",
+    "model": "grufact",
+    "n_loop_pairs": 45,
+    "n_candidate_pairs": 482,
+    "uploaded_sensor_indexed_params": [],
+    "private_params": [
+      "node_in.weight",
+      "node_in.bias",
+      "node_out.weight",
+      "node_out.bias"
+    ],
+    "per_client": [
+      {
+        "client": "train1_part1",
+        "server_auc": null,
+        "kept_private_auc": 0.5129417747266717,
+        "data_corr_auc": 0.6261378082888379
+      },
+      {
+        "client": "train1_part2",
+        "server_auc": null,
+        "kept_private_auc": 0.5035850495804729,
+        "data_corr_auc": 0.7429951690821256
+      },
+      {
+        "client": "train2_part1",
+        "server_auc": null,
+        "kept_private_auc": 0.4876684464785151,
+        "data_corr_auc": 0.6217137045512331
+      },
+      {
+        "client": "train2_part2",
+        "server_auc": null,
+        "kept_private_auc": 0.5232646834477498,
+        "data_corr_auc": 0.6347826086956522
+      },
+      {
+        "client": "train3_part1",
+        "server_auc": null,
+        "kept_private_auc": 0.5708110856852275,
+        "data_corr_auc": 0.6922451055174168
+      },
+      {
+        "client": "train3_part2",
+        "server_auc": null,
+        "kept_private_auc": 0.5528095601322146,
+        "data_corr_auc": 0.7064836003051106
+      }
+    ],
+    "name_only_attacker_auc": 0.5,
+    "server_auc": null,
+    "kept_private_auc": 0.5251801000084753,
+    "data_corr_auc": 0.6707263327400628,
+    "seed": 1,
+    "detection_auc_pr": 0.2712905367095747
+  },
+  {
+    "config": "stgnn_fedavg",
+    "model": "stgnn",
+    "n_loop_pairs": 45,
+    "n_candidate_pairs": 482,
+    "uploaded_sensor_indexed_params": [
+      "node_emb"
+    ],
+    "private_params": [],
+    "per_client": [
+      {
+        "client": "train1_part1",
+        "server_auc": 0.5736079328756675,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6261378082888379
+      },
+      {
+        "client": "train1_part2",
+        "server_auc": 0.5620645817442157,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.7429951690821256
+      },
+      {
+        "client": "train2_part1",
+        "server_auc": 0.5773709636409865,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6217137045512331
+      },
+      {
+        "client": "train2_part2",
+        "server_auc": 0.5737604881769641,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6347826086956522
+      },
+      {
+        "client": "train3_part1",
+        "server_auc": 0.5823035850495806,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6922451055174168
+      },
+      {
+        "client": "train3_part2",
+        "server_auc": 0.5741673023137553,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.7064836003051106
+      }
+    ],
+    "name_only_attacker_auc": 0.5,
+    "server_auc": 0.573879142300195,
+    "kept_private_auc": null,
+    "data_corr_auc": 0.6707263327400628,
+    "seed": 2,
+    "detection_auc_pr": 0.41275915715313616
+  },
+  {
+    "config": "stgnn_fedpg",
+    "model": "stgnn",
+    "n_loop_pairs": 45,
+    "n_candidate_pairs": 482,
+    "uploaded_sensor_indexed_params": [],
+    "private_params": [
+      "node_emb"
+    ],
+    "per_client": [
+      {
+        "client": "train1_part1",
+        "server_auc": null,
+        "kept_private_auc": 0.564607170099161,
+        "data_corr_auc": 0.6261378082888379
+      },
+      {
+        "client": "train1_part2",
+        "server_auc": null,
+        "kept_private_auc": 0.5706585303839309,
+        "data_corr_auc": 0.7429951690821256
+      },
+      {
+        "client": "train2_part1",
+        "server_auc": null,
+        "kept_private_auc": 0.5898804983473176,
+        "data_corr_auc": 0.6217137045512331
+      },
+      {
+        "client": "train2_part2",
+        "server_auc": null,
+        "kept_private_auc": 0.5873887617594712,
+        "data_corr_auc": 0.6347826086956522
+      },
+      {
+        "client": "train3_part1",
+        "server_auc": null,
+        "kept_private_auc": 0.5875921688278668,
+        "data_corr_auc": 0.6922451055174168
+      },
+      {
+        "client": "train3_part2",
+        "server_auc": null,
+        "kept_private_auc": 0.5987287058225274,
+        "data_corr_auc": 0.7064836003051106
+      }
+    ],
+    "name_only_attacker_auc": 0.5,
+    "server_auc": null,
+    "kept_private_auc": 0.5831426392067125,
+    "data_corr_auc": 0.6707263327400628,
+    "seed": 2,
+    "detection_auc_pr": 0.39728842042617124
+  },
+  {
+    "config": "grufact_fedavg",
+    "model": "grufact",
+    "n_loop_pairs": 45,
+    "n_candidate_pairs": 482,
+    "uploaded_sensor_indexed_params": [
+      "node_in.bias",
+      "node_in.weight",
+      "node_out.bias",
+      "node_out.weight"
+    ],
+    "private_params": [],
+    "per_client": [
+      {
+        "client": "train1_part1",
+        "server_auc": 0.4974319857615052,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6261378082888379
+      },
+      {
+        "client": "train1_part2",
+        "server_auc": 0.4928044749555047,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.7429951690821256
+      },
+      {
+        "client": "train2_part1",
+        "server_auc": 0.49346554792779046,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6217137045512331
+      },
+      {
+        "client": "train2_part2",
+        "server_auc": 0.5072463768115942,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6347826086956522
+      },
+      {
+        "client": "train3_part1",
+        "server_auc": 0.4943808797355708,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6922451055174168
+      },
+      {
+        "client": "train3_part2",
+        "server_auc": 0.49580472921434027,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.7064836003051106
+      }
+    ],
+    "name_only_attacker_auc": 0.5,
+    "server_auc": 0.4968556657343843,
+    "kept_private_auc": null,
+    "data_corr_auc": 0.6707263327400628,
+    "seed": 2,
+    "detection_auc_pr": 0.29747985445186415
+  },
+  {
+    "config": "grufact_fedpg",
+    "model": "grufact",
+    "n_loop_pairs": 45,
+    "n_candidate_pairs": 482,
+    "uploaded_sensor_indexed_params": [],
+    "private_params": [
+      "node_in.weight",
+      "node_in.bias",
+      "node_out.weight",
+      "node_out.bias"
+    ],
+    "per_client": [
+      {
+        "client": "train1_part1",
+        "server_auc": null,
+        "kept_private_auc": 0.5066870073735062,
+        "data_corr_auc": 0.6261378082888379
+      },
+      {
+        "client": "train1_part2",
+        "server_auc": null,
+        "kept_private_auc": 0.493719806763285,
+        "data_corr_auc": 0.7429951690821256
+      },
+      {
+        "client": "train2_part1",
+        "server_auc": null,
+        "kept_private_auc": 0.5049071955250445,
+        "data_corr_auc": 0.6217137045512331
+      },
+      {
+        "client": "train2_part2",
+        "server_auc": null,
+        "kept_private_auc": 0.5392829900839055,
+        "data_corr_auc": 0.6347826086956522
+      },
+      {
+        "client": "train3_part1",
+        "server_auc": null,
+        "kept_private_auc": 0.5221459445715739,
+        "data_corr_auc": 0.6922451055174168
+      },
+      {
+        "client": "train3_part2",
+        "server_auc": null,
+        "kept_private_auc": 0.5105517416730232,
+        "data_corr_auc": 0.7064836003051106
+      }
+    ],
+    "name_only_attacker_auc": 0.5,
+    "server_auc": null,
+    "kept_private_auc": 0.5128824476650564,
+    "data_corr_auc": 0.6707263327400628,
+    "seed": 2,
+    "detection_auc_pr": 0.2692228843060864
+  },
+  {
+    "config": "gru_fedavg",
+    "model": "gru",
+    "n_loop_pairs": 45,
+    "n_candidate_pairs": 482,
+    "uploaded_sensor_indexed_params": [
+      "gru.weight_ih_l0",
+      "head.bias",
+      "head.weight"
+    ],
+    "private_params": [],
+    "per_client": [
+      {
+        "client": "train1_part1",
+        "server_auc": 0.7124841088227816,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6261378082888379
+      },
+      {
+        "client": "train1_part2",
+        "server_auc": 0.7222476481057717,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.7429951690821256
+      },
+      {
+        "client": "train2_part1",
+        "server_auc": 0.6912280701754386,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6217137045512331
+      },
+      {
+        "client": "train2_part2",
+        "server_auc": 0.7113145181795067,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6347826086956522
+      },
+      {
+        "client": "train3_part1",
+        "server_auc": 0.7044495296211544,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6922451055174168
+      },
+      {
+        "client": "train3_part2",
+        "server_auc": 0.7118230358504959,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.7064836003051106
+      }
+    ],
+    "name_only_attacker_auc": 0.5,
+    "server_auc": 0.7089244851258582,
+    "kept_private_auc": null,
+    "data_corr_auc": 0.6707263327400628,
+    "seed": 0,
+    "detection_auc_pr": 0.5702340122013368
+  },
+  {
+    "config": "gru_fedavg",
+    "model": "gru",
+    "n_loop_pairs": 45,
+    "n_candidate_pairs": 482,
+    "uploaded_sensor_indexed_params": [
+      "gru.weight_ih_l0",
+      "head.bias",
+      "head.weight"
+    ],
+    "private_params": [],
+    "per_client": [
+      {
+        "client": "train1_part1",
+        "server_auc": 0.6605644546147978,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6261378082888379
+      },
+      {
+        "client": "train1_part2",
+        "server_auc": 0.6737350622934146,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.7429951690821256
+      },
+      {
+        "client": "train2_part1",
+        "server_auc": 0.6687007373506229,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6217137045512331
+      },
+      {
+        "client": "train2_part2",
+        "server_auc": 0.6665649631324688,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6347826086956522
+      },
+      {
+        "client": "train3_part1",
+        "server_auc": 0.6745486905669972,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6922451055174168
+      },
+      {
+        "client": "train3_part2",
+        "server_auc": 0.675769132977371,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.7064836003051106
+      }
+    ],
+    "name_only_attacker_auc": 0.5,
+    "server_auc": 0.6699805068226121,
+    "kept_private_auc": null,
+    "data_corr_auc": 0.6707263327400628,
+    "seed": 1,
+    "detection_auc_pr": 0.5300118344882679
+  },
+  {
+    "config": "gru_fedavg",
+    "model": "gru",
+    "n_loop_pairs": 45,
+    "n_candidate_pairs": 482,
+    "uploaded_sensor_indexed_params": [
+      "gru.weight_ih_l0",
+      "head.bias",
+      "head.weight"
+    ],
+    "private_params": [],
+    "per_client": [
+      {
+        "client": "train1_part1",
+        "server_auc": 0.6524281718789727,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6261378082888379
+      },
+      {
+        "client": "train1_part2",
+        "server_auc": 0.632697686244597,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.7429951690821256
+      },
+      {
+        "client": "train2_part1",
+        "server_auc": 0.6485125858123569,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6217137045512331
+      },
+      {
+        "client": "train2_part2",
+        "server_auc": 0.6638698194762268,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6347826086956522
+      },
+      {
+        "client": "train3_part1",
+        "server_auc": 0.6262395118230358,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6922451055174168
+      },
+      {
+        "client": "train3_part2",
+        "server_auc": 0.635443681667938,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.7064836003051106
+      }
+    ],
+    "name_only_attacker_auc": 0.5,
+    "server_auc": 0.6431985761505213,
+    "kept_private_auc": null,
+    "data_corr_auc": 0.6707263327400628,
+    "seed": 2,
+    "detection_auc_pr": 0.5409361826208533
+  },
+  {
+    "config": "gru_fedpg_head",
+    "model": "gru",
+    "n_loop_pairs": 45,
+    "n_candidate_pairs": 482,
+    "uploaded_sensor_indexed_params": [
+      "gru.weight_ih_l0"
+    ],
+    "private_params": [
+      "head.weight",
+      "head.bias"
+    ],
+    "per_client": [
+      {
+        "client": "train1_part1",
+        "server_auc": 0.6038647342995169,
+        "kept_private_auc": 0.6999745741164506,
+        "data_corr_auc": 0.6261378082888379
+      },
+      {
+        "client": "train1_part2",
+        "server_auc": 0.596236969234681,
+        "kept_private_auc": 0.7295194508009153,
+        "data_corr_auc": 0.7429951690821256
+      },
+      {
+        "client": "train2_part1",
+        "server_auc": 0.5561657767607425,
+        "kept_private_auc": 0.5762013729977117,
+        "data_corr_auc": 0.6217137045512331
+      },
+      {
+        "client": "train2_part2",
+        "server_auc": 0.58743961352657,
+        "kept_private_auc": 0.7273328248156623,
+        "data_corr_auc": 0.6347826086956522
+      },
+      {
+        "client": "train3_part1",
+        "server_auc": 0.6063564708873633,
+        "kept_private_auc": 0.7225019069412661,
+        "data_corr_auc": 0.6922451055174168
+      },
+      {
+        "client": "train3_part2",
+        "server_auc": 0.6075769132977372,
+        "kept_private_auc": 0.7546910755148741,
+        "data_corr_auc": 0.7064836003051106
+      }
+    ],
+    "name_only_attacker_auc": 0.5,
+    "server_auc": 0.5929400796677685,
+    "kept_private_auc": 0.7017035341978133,
+    "data_corr_auc": 0.6707263327400628,
+    "seed": 0,
+    "detection_auc_pr": 0.3360113206107999
+  },
+  {
+    "config": "gru_fedpg_full",
+    "model": "gru",
+    "n_loop_pairs": 45,
+    "n_candidate_pairs": 482,
+    "uploaded_sensor_indexed_params": [],
+    "private_params": [
+      "gru.weight_ih_l0",
+      "head.weight",
+      "head.bias"
+    ],
+    "per_client": [
+      {
+        "client": "train1_part1",
+        "server_auc": null,
+        "kept_private_auc": 0.6069158403254513,
+        "data_corr_auc": 0.6261378082888379
+      },
+      {
+        "client": "train1_part2",
+        "server_auc": null,
+        "kept_private_auc": 0.6099160945842867,
+        "data_corr_auc": 0.7429951690821256
+      },
+      {
+        "client": "train2_part1",
+        "server_auc": null,
+        "kept_private_auc": 0.5268243071446732,
+        "data_corr_auc": 0.6217137045512331
+      },
+      {
+        "client": "train2_part2",
+        "server_auc": null,
+        "kept_private_auc": 0.6456648868548183,
+        "data_corr_auc": 0.6347826086956522
+      },
+      {
+        "client": "train3_part1",
+        "server_auc": null,
+        "kept_private_auc": 0.5960844139333843,
+        "data_corr_auc": 0.6922451055174168
+      },
+      {
+        "client": "train3_part2",
+        "server_auc": null,
+        "kept_private_auc": 0.6796338672768878,
+        "data_corr_auc": 0.7064836003051106
+      }
+    ],
+    "name_only_attacker_auc": 0.5,
+    "server_auc": null,
+    "kept_private_auc": 0.6108399016865836,
+    "data_corr_auc": 0.6707263327400628,
+    "seed": 0,
+    "detection_auc_pr": 0.3754511308001323
+  },
+  {
+    "config": "gru_fedpg_head",
+    "model": "gru",
+    "n_loop_pairs": 45,
+    "n_candidate_pairs": 482,
+    "uploaded_sensor_indexed_params": [
+      "gru.weight_ih_l0"
+    ],
+    "private_params": [
+      "head.weight",
+      "head.bias"
+    ],
+    "per_client": [
+      {
+        "client": "train1_part1",
+        "server_auc": 0.5210780574624969,
+        "kept_private_auc": 0.7099415204678362,
+        "data_corr_auc": 0.6261378082888379
+      },
+      {
+        "client": "train1_part2",
+        "server_auc": 0.5408593948639715,
+        "kept_private_auc": 0.7183320620391558,
+        "data_corr_auc": 0.7429951690821256
+      },
+      {
+        "client": "train2_part1",
+        "server_auc": 0.48619374523264686,
+        "kept_private_auc": 0.5511314518179506,
+        "data_corr_auc": 0.6217137045512331
+      },
+      {
+        "client": "train2_part2",
+        "server_auc": 0.5189422832443427,
+        "kept_private_auc": 0.7031782354436817,
+        "data_corr_auc": 0.6347826086956522
+      },
+      {
+        "client": "train3_part1",
+        "server_auc": 0.5475209763539283,
+        "kept_private_auc": 0.7305873379099924,
+        "data_corr_auc": 0.6922451055174168
+      },
+      {
+        "client": "train3_part2",
+        "server_auc": 0.519857615052123,
+        "kept_private_auc": 0.7561149249936435,
+        "data_corr_auc": 0.7064836003051106
+      }
+    ],
+    "name_only_attacker_auc": 0.5,
+    "server_auc": 0.5224086787015849,
+    "kept_private_auc": 0.6948809221120434,
+    "data_corr_auc": 0.6707263327400628,
+    "seed": 1,
+    "detection_auc_pr": 0.33677685800284923
+  },
+  {
+    "config": "gru_fedpg_full",
+    "model": "gru",
+    "n_loop_pairs": 45,
+    "n_candidate_pairs": 482,
+    "uploaded_sensor_indexed_params": [],
+    "private_params": [
+      "gru.weight_ih_l0",
+      "head.weight",
+      "head.bias"
+    ],
+    "per_client": [
+      {
+        "client": "train1_part1",
+        "server_auc": null,
+        "kept_private_auc": 0.6010170353419781,
+        "data_corr_auc": 0.6261378082888379
+      },
+      {
+        "client": "train1_part2",
+        "server_auc": null,
+        "kept_private_auc": 0.6237477752351894,
+        "data_corr_auc": 0.7429951690821256
+      },
+      {
+        "client": "train2_part1",
+        "server_auc": null,
+        "kept_private_auc": 0.5185863208746504,
+        "data_corr_auc": 0.6217137045512331
+      },
+      {
+        "client": "train2_part2",
+        "server_auc": null,
+        "kept_private_auc": 0.6343757945588608,
+        "data_corr_auc": 0.6347826086956522
+      },
+      {
+        "client": "train3_part1",
+        "server_auc": null,
+        "kept_private_auc": 0.6134757182812102,
+        "data_corr_auc": 0.6922451055174168
+      },
+      {
+        "client": "train3_part2",
+        "server_auc": null,
+        "kept_private_auc": 0.661022120518688,
+        "data_corr_auc": 0.7064836003051106
+      }
+    ],
+    "name_only_attacker_auc": 0.5,
+    "server_auc": null,
+    "kept_private_auc": 0.6087041274684295,
+    "data_corr_auc": 0.6707263327400628,
+    "seed": 1,
+    "detection_auc_pr": 0.3765121401661289
+  },
+  {
+    "config": "gru_fedpg_head",
+    "model": "gru",
+    "n_loop_pairs": 45,
+    "n_candidate_pairs": 482,
+    "uploaded_sensor_indexed_params": [
+      "gru.weight_ih_l0"
+    ],
+    "private_params": [
+      "head.weight",
+      "head.bias"
+    ],
+    "per_client": [
+      {
+        "client": "train1_part1",
+        "server_auc": 0.5103483346046275,
+        "kept_private_auc": 0.7029239766081871,
+        "data_corr_auc": 0.6261378082888379
+      },
+      {
+        "client": "train1_part2",
+        "server_auc": 0.5117213323162979,
+        "kept_private_auc": 0.7167048054919909,
+        "data_corr_auc": 0.7429951690821256
+      },
+      {
+        "client": "train2_part1",
+        "server_auc": 0.5148741418764302,
+        "kept_private_auc": 0.5714721586575133,
+        "data_corr_auc": 0.6217137045512331
+      },
+      {
+        "client": "train2_part2",
+        "server_auc": 0.5042461225527588,
+        "kept_private_auc": 0.7214340198321891,
+        "data_corr_auc": 0.6347826086956522
+      },
+      {
+        "client": "train3_part1",
+        "server_auc": 0.4968217645563183,
+        "kept_private_auc": 0.7513857106534452,
+        "data_corr_auc": 0.6922451055174168
+      },
+      {
+        "client": "train3_part2",
+        "server_auc": 0.4939232138316806,
+        "kept_private_auc": 0.753674040172896,
+        "data_corr_auc": 0.7064836003051106
+      }
+    ],
+    "name_only_attacker_auc": 0.5,
+    "server_auc": 0.5053224849563522,
+    "kept_private_auc": 0.7029324519027037,
+    "data_corr_auc": 0.6707263327400628,
+    "seed": 2,
+    "detection_auc_pr": 0.32108362659909345
+  },
+  {
+    "config": "gru_fedpg_full",
+    "model": "gru",
+    "n_loop_pairs": 45,
+    "n_candidate_pairs": 482,
+    "uploaded_sensor_indexed_params": [],
+    "private_params": [
+      "gru.weight_ih_l0",
+      "head.weight",
+      "head.bias"
+    ],
+    "per_client": [
+      {
+        "client": "train1_part1",
+        "server_auc": null,
+        "kept_private_auc": 0.6067124332570557,
+        "data_corr_auc": 0.6261378082888379
+      },
+      {
+        "client": "train1_part2",
+        "server_auc": null,
+        "kept_private_auc": 0.6108314263920671,
+        "data_corr_auc": 0.7429951690821256
+      },
+      {
+        "client": "train2_part1",
+        "server_auc": null,
+        "kept_private_auc": 0.5505720823798627,
+        "data_corr_auc": 0.6217137045512331
+      },
+      {
+        "client": "train2_part2",
+        "server_auc": null,
+        "kept_private_auc": 0.6268497330282228,
+        "data_corr_auc": 0.6347826086956522
+      },
+      {
+        "client": "train3_part1",
+        "server_auc": null,
+        "kept_private_auc": 0.5893211289092296,
+        "data_corr_auc": 0.6922451055174168
+      },
+      {
+        "client": "train3_part2",
+        "server_auc": null,
+        "kept_private_auc": 0.6335621662852784,
+        "data_corr_auc": 0.7064836003051106
+      }
+    ],
+    "name_only_attacker_auc": 0.5,
+    "server_auc": null,
+    "kept_private_auc": 0.602974828375286,
+    "data_corr_auc": 0.6707263327400628,
+    "seed": 2,
+    "detection_auc_pr": 0.3735641995741379
+  },
+  {
+    "config": "mlp_fedavg",
+    "model": "mlp",
+    "n_loop_pairs": 45,
+    "n_candidate_pairs": 482,
+    "uploaded_sensor_indexed_params": [
+      "net.1.weight",
+      "net.6.bias",
+      "net.6.weight"
+    ],
+    "private_params": [],
+    "per_client": [
+      {
+        "client": "train1_part1",
+        "server_auc": 0.6558352402745995,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6261378082888379
+      },
+      {
+        "client": "train1_part2",
+        "server_auc": 0.6693618103229086,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.7429951690821256
+      },
+      {
+        "client": "train2_part1",
+        "server_auc": 0.5979659293160438,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6217137045512331
+      },
+      {
+        "client": "train2_part2",
+        "server_auc": 0.6772946859903382,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6347826086956522
+      },
+      {
+        "client": "train3_part1",
+        "server_auc": 0.6612763793541826,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6922451055174168
+      },
+      {
+        "client": "train3_part2",
+        "server_auc": 0.6791253496058989,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.7064836003051106
+      }
+    ],
+    "name_only_attacker_auc": 0.5,
+    "server_auc": 0.6568098991439952,
+    "kept_private_auc": null,
+    "data_corr_auc": 0.6707263327400628,
+    "seed": 0,
+    "detection_auc_pr": 0.4139889928218253
+  },
+  {
+    "config": "mlp_fedavg",
+    "model": "mlp",
+    "n_loop_pairs": 45,
+    "n_candidate_pairs": 482,
+    "uploaded_sensor_indexed_params": [
+      "net.1.weight",
+      "net.6.bias",
+      "net.6.weight"
+    ],
+    "private_params": [],
+    "per_client": [
+      {
+        "client": "train1_part1",
+        "server_auc": 0.7357233663869819,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6261378082888379
+      },
+      {
+        "client": "train1_part2",
+        "server_auc": 0.7206203915586067,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.7429951690821256
+      },
+      {
+        "client": "train2_part1",
+        "server_auc": 0.5744724129163488,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6217137045512331
+      },
+      {
+        "client": "train2_part2",
+        "server_auc": 0.7167556572590897,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6347826086956522
+      },
+      {
+        "client": "train3_part1",
+        "server_auc": 0.7197559115179252,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6922451055174168
+      },
+      {
+        "client": "train3_part2",
+        "server_auc": 0.7099415204678363,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.7064836003051106
+      }
+    ],
+    "name_only_attacker_auc": 0.5,
+    "server_auc": 0.6962115433511314,
+    "kept_private_auc": null,
+    "data_corr_auc": 0.6707263327400628,
+    "seed": 1,
+    "detection_auc_pr": 0.4139223945075475
+  },
+  {
+    "config": "mlp_fedavg",
+    "model": "mlp",
+    "n_loop_pairs": 45,
+    "n_candidate_pairs": 482,
+    "uploaded_sensor_indexed_params": [
+      "net.1.weight",
+      "net.6.bias",
+      "net.6.weight"
+    ],
+    "private_params": [],
+    "per_client": [
+      {
+        "client": "train1_part1",
+        "server_auc": 0.663768115942029,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6261378082888379
+      },
+      {
+        "client": "train1_part2",
+        "server_auc": 0.678972794304602,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.7429951690821256
+      },
+      {
+        "client": "train2_part1",
+        "server_auc": 0.5895245359776252,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6217137045512331
+      },
+      {
+        "client": "train2_part2",
+        "server_auc": 0.684973302822273,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6347826086956522
+      },
+      {
+        "client": "train3_part1",
+        "server_auc": 0.6841088227815917,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6922451055174168
+      },
+      {
+        "client": "train3_part2",
+        "server_auc": 0.6761250953470633,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.7064836003051106
+      }
+    ],
+    "name_only_attacker_auc": 0.5,
+    "server_auc": 0.662912111195864,
+    "kept_private_auc": null,
+    "data_corr_auc": 0.6707263327400628,
+    "seed": 2,
+    "detection_auc_pr": 0.4153920516744885
+  },
+  {
+    "config": "gdn_fedavg",
+    "model": "gdn",
+    "n_loop_pairs": 45,
+    "n_candidate_pairs": 482,
+    "uploaded_sensor_indexed_params": [
+      "node_emb"
+    ],
+    "private_params": [],
+    "per_client": [
+      {
+        "client": "train1_part1",
+        "server_auc": 0.5777777777777777,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6261378082888379
+      },
+      {
+        "client": "train1_part2",
+        "server_auc": 0.5811848461734045,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.7429951690821256
+      },
+      {
+        "client": "train2_part1",
+        "server_auc": 0.558047292143402,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6217137045512331
+      },
+      {
+        "client": "train2_part2",
+        "server_auc": 0.5389778794813119,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6347826086956522
+      },
+      {
+        "client": "train3_part1",
+        "server_auc": 0.5887617594711417,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6922451055174168
+      },
+      {
+        "client": "train3_part2",
+        "server_auc": 0.5735062293414696,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.7064836003051106
+      }
+    ],
+    "name_only_attacker_auc": 0.5,
+    "server_auc": 0.5697092973980845,
+    "kept_private_auc": null,
+    "data_corr_auc": 0.6707263327400628,
+    "seed": 0,
+    "detection_auc_pr": 0.43787761093428745
+  },
+  {
+    "config": "hybrid_fedavg",
+    "model": "hybrid",
+    "n_loop_pairs": 45,
+    "n_candidate_pairs": 482,
+    "uploaded_sensor_indexed_params": [
+      "node_emb",
+      "node_in.weight"
+    ],
+    "private_params": [],
+    "per_client": [
+      {
+        "client": "train1_part1",
+        "server_auc": 0.584286803966438,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6261378082888379
+      },
+      {
+        "client": "train1_part2",
+        "server_auc": 0.5930333079074498,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.7429951690821256
+      },
+      {
+        "client": "train2_part1",
+        "server_auc": 0.597254004576659,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6217137045512331
+      },
+      {
+        "client": "train2_part2",
+        "server_auc": 0.583117213323163,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6347826086956522
+      },
+      {
+        "client": "train3_part1",
+        "server_auc": 0.6010170353419781,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6922451055174168
+      },
+      {
+        "client": "train3_part2",
+        "server_auc": 0.5800661072972286,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.7064836003051106
+      }
+    ],
+    "name_only_attacker_auc": 0.5,
+    "server_auc": 0.5897957454021526,
+    "kept_private_auc": null,
+    "data_corr_auc": 0.6707263327400628,
+    "seed": 0,
+    "detection_auc_pr": 0.47793195794943544
+  },
+  {
+    "config": "gdn_fedavg",
+    "model": "gdn",
+    "n_loop_pairs": 45,
+    "n_candidate_pairs": 482,
+    "uploaded_sensor_indexed_params": [
+      "node_emb"
+    ],
+    "private_params": [],
+    "per_client": [
+      {
+        "client": "train1_part1",
+        "server_auc": 0.6003559623696924,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6261378082888379
+      },
+      {
+        "client": "train1_part2",
+        "server_auc": 0.6060513602847698,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.7429951690821256
+      },
+      {
+        "client": "train2_part1",
+        "server_auc": 0.5651665395372489,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6217137045512331
+      },
+      {
+        "client": "train2_part2",
+        "server_auc": 0.5954233409610984,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6347826086956522
+      },
+      {
+        "client": "train3_part1",
+        "server_auc": 0.6092041698449021,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6922451055174168
+      },
+      {
+        "client": "train3_part2",
+        "server_auc": 0.6077294685990338,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.7064836003051106
+      }
+    ],
+    "name_only_attacker_auc": 0.5,
+    "server_auc": 0.5973218069327909,
+    "kept_private_auc": null,
+    "data_corr_auc": 0.6707263327400628,
+    "seed": 1,
+    "detection_auc_pr": 0.41642727074575664
+  },
+  {
+    "config": "hybrid_fedavg",
+    "model": "hybrid",
+    "n_loop_pairs": 45,
+    "n_candidate_pairs": 482,
+    "uploaded_sensor_indexed_params": [
+      "node_emb",
+      "node_in.weight"
+    ],
+    "private_params": [],
+    "per_client": [
+      {
+        "client": "train1_part1",
+        "server_auc": 0.5012458682939231,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6261378082888379
+      },
+      {
+        "client": "train1_part2",
+        "server_auc": 0.5080091533180778,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.7429951690821256
+      },
+      {
+        "client": "train2_part1",
+        "server_auc": 0.5005339435545385,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6217137045512331
+      },
+      {
+        "client": "train2_part2",
+        "server_auc": 0.5038901601830663,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6347826086956522
+      },
+      {
+        "client": "train3_part1",
+        "server_auc": 0.5016018306636155,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6922451055174168
+      },
+      {
+        "client": "train3_part2",
+        "server_auc": 0.4999237223493516,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.7064836003051106
+      }
+    ],
+    "name_only_attacker_auc": 0.5,
+    "server_auc": 0.5025341130604289,
+    "kept_private_auc": null,
+    "data_corr_auc": 0.6707263327400628,
+    "seed": 1,
+    "detection_auc_pr": 0.4723464296201319
+  },
+  {
+    "config": "gdn_fedavg",
+    "model": "gdn",
+    "n_loop_pairs": 45,
+    "n_candidate_pairs": 482,
+    "uploaded_sensor_indexed_params": [
+      "node_emb"
+    ],
+    "private_params": [],
+    "per_client": [
+      {
+        "client": "train1_part1",
+        "server_auc": 0.5491482329010933,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6261378082888379
+      },
+      {
+        "client": "train1_part2",
+        "server_auc": 0.5538265954741927,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.7429951690821256
+      },
+      {
+        "client": "train2_part1",
+        "server_auc": 0.5326214085939486,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6217137045512331
+      },
+      {
+        "client": "train2_part2",
+        "server_auc": 0.5473175692855327,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6347826086956522
+      },
+      {
+        "client": "train3_part1",
+        "server_auc": 0.537299771167048,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6922451055174168
+      },
+      {
+        "client": "train3_part2",
+        "server_auc": 0.5286041189931349,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.7064836003051106
+      }
+    ],
+    "name_only_attacker_auc": 0.5,
+    "server_auc": 0.5414696160691583,
+    "kept_private_auc": null,
+    "data_corr_auc": 0.6707263327400628,
+    "seed": 2,
+    "detection_auc_pr": 0.4278307417447322
+  },
+  {
+    "config": "hybrid_fedavg",
+    "model": "hybrid",
+    "n_loop_pairs": 45,
+    "n_candidate_pairs": 482,
+    "uploaded_sensor_indexed_params": [
+      "node_emb",
+      "node_in.weight"
+    ],
+    "private_params": [],
+    "per_client": [
+      {
+        "client": "train1_part1",
+        "server_auc": 0.5545385202135774,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6261378082888379
+      },
+      {
+        "client": "train1_part2",
+        "server_auc": 0.5424357996440375,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.7429951690821256
+      },
+      {
+        "client": "train2_part1",
+        "server_auc": 0.5491990846681922,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6217137045512331
+      },
+      {
+        "client": "train2_part2",
+        "server_auc": 0.547114162217137,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6347826086956522
+      },
+      {
+        "client": "train3_part1",
+        "server_auc": 0.5549453343503686,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.6922451055174168
+      },
+      {
+        "client": "train3_part2",
+        "server_auc": 0.5447749809305873,
+        "kept_private_auc": null,
+        "data_corr_auc": 0.7064836003051106
+      }
+    ],
+    "name_only_attacker_auc": 0.5,
+    "server_auc": 0.5488346470039834,
+    "kept_private_auc": null,
+    "data_corr_auc": 0.6707263327400628,
+    "seed": 2,
+    "detection_auc_pr": 0.46063236299205923
+  }
+]

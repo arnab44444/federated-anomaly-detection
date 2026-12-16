@@ -1,0 +1,33 @@
+﻿[skip] stgnn_fedavg seed 0
+[skip] stgnn_fedpg seed 0
+[skip] grufact_fedavg seed 0
+[skip] grufact_fedpg seed 0
+[skip] gru_fedavg seed 0
+=== leakage gru_fedpg_head seed=0 ===
+{'uploaded_sensor_indexed_params': ['gru.weight_ih_l0'], 'server_auc': 0.5929400796677685, 'kept_private_auc': 0.7017035341978133, 'data_corr_auc': 0.6707263327400628, 'n_loop_pairs': 45, 'n_candidate_pairs': 482}
+=== leakage gru_fedpg_full seed=0 ===
+{'uploaded_sensor_indexed_params': [], 'server_auc': None, 'kept_private_auc': 0.6108399016865836, 'data_corr_auc': 0.6707263327400628, 'n_loop_pairs': 45, 'n_candidate_pairs': 482}
+[skip] stgnn_fedavg seed 1
+[skip] stgnn_fedpg seed 1
+[skip] grufact_fedavg seed 1
+[skip] grufact_fedpg seed 1
+[skip] gru_fedavg seed 1
+=== leakage gru_fedpg_head seed=1 ===
+{'uploaded_sensor_indexed_params': ['gru.weight_ih_l0'], 'server_auc': 0.5224086787015849, 'kept_private_auc': 0.6948809221120434, 'data_corr_auc': 0.6707263327400628, 'n_loop_pairs': 45, 'n_candidate_pairs': 482}
+=== leakage gru_fedpg_full seed=1 ===
+{'uploaded_sensor_indexed_params': [], 'server_auc': None, 'kept_private_auc': 0.6087041274684295, 'data_corr_auc': 0.6707263327400628, 'n_loop_pairs': 45, 'n_candidate_pairs': 482}
+[skip] stgnn_fedavg seed 2
+[skip] stgnn_fedpg seed 2
+[skip] grufact_fedavg seed 2
+[skip] grufact_fedpg seed 2
+[skip] gru_fedavg seed 2
+=== leakage gru_fedpg_head seed=2 ===
+{'uploaded_sensor_indexed_params': ['gru.weight_ih_l0'], 'server_auc': 0.5053224849563522, 'kept_private_auc': 0.7029324519027037, 'data_corr_auc': 0.6707263327400628, 'n_loop_pairs': 45, 'n_candidate_pairs': 482}
+=== leakage gru_fedpg_full seed=2 ===
+{'uploaded_sensor_indexed_params': [], 'server_auc': None, 'kept_private_auc': 0.602974828375286, 'data_corr_auc': 0.6707263327400628, 'n_loop_pairs': 45, 'n_candidate_pairs': 482}
+{'config': 'stgnn_fedavg', 'component': 'node_emb', 'n': 18, 'mean': 0.572585247337345, 'std': 0.008438123230624992}
+{'config': 'grufact_fedavg', 'component': 'node_in (input map)', 'n': 18, 'mean': 0.5365963217221799, 'std': 0.03968738987374576}
+{'config': 'grufact_fedavg', 'component': 'node_out (output map)', 'n': 18, 'mean': 0.5517444981213097, 'std': 0.027907097222076065}
+{'config': 'gru_fedavg', 'component': 'gru.weight_ih_l0 (input weights)', 'n': 18, 'mean': 0.5568833516964715, 'std': 0.05544353936056407}
+{'config': 'gru_fedavg', 'component': 'head (output layer)', 'n': 18, 'mean': 0.7484984603214961, 'std': 0.008693777751464297}
+{'config': 'gru_fedpg_head', 'component': 'gru.weight_ih_l0 (input weights; head private)', 'n': 18, 'mean': 0.5402237477752352, 'std': 0.041135043405770726}

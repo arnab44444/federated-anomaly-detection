@@ -1,0 +1,38 @@
+{
+  "adaptive_hai_auc": 0.940556837638651,
+  "fedavg_attack_auc": 0.5,
+  "trimmed_attack_auc": 0.9973526676995961,
+  "krum_attack_auc": 0.9887331904309004,
+  "compressed_auc": 0.6787343625329303,
+  "compressed_f1": 0.0035014527303881397,
+  "bench_tab_cpu": {
+    "total_params": 34000,
+    "trainable_params": 34000,
+    "model_size_kb": 132.8125,
+    "device": "cpu",
+    "mean_latency_ms": 0.1760346652008593,
+    "std_latency_ms": 0.03730519969096725,
+    "p95_latency_ms": 0.21168998209759587,
+    "throughput_samples_per_sec": 5680.699303509219
+  },
+  "bench_tab_gpu": {
+    "total_params": 34000,
+    "trainable_params": 34000,
+    "model_size_kb": 132.8125,
+    "device": "cuda:0",
+    "mean_latency_ms": 0.6785999975788096,
+    "std_latency_ms": 0.032290201683196976,
+    "p95_latency_ms": 0.7571650610771029,
+    "throughput_samples_per_sec": 1473.6221685351013
+  },
+  "bench_st_gpu": {
+    "total_params": 664994,
+    "trainable_params": 664994,
+    "model_size_kb": 2597.6328125,
+    "device": "cuda:0",
+    "mean_latency_ms": 5.346031994558871,
+    "std_latency_ms": 0.16408590196305464,
+    "p95_latency_ms": 5.597110063536092,
+    "throughput_samples_per_sec": 187.05462313315527
+  }
+}

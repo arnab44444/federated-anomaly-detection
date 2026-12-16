@@ -1,0 +1,27 @@
+{
+  "dataset": "21.03",
+  "config": "sanity:joint",
+  "cos": 0.9937910437583923,
+  "corr_of_corr": 0.14509335734050274,
+  "loop_auc_true_batch": 0.5728451563691838,
+  "loop_auc_reconstruction": 0.48314263920671247,
+  "priv_auc_est": 0.5294685990338164,
+  "priv_auc_true": 0.6069158403254513,
+  "recovery": {
+    "gru.weight_ih_l0": {
+      "cos_update": 0.015529764885606626,
+      "rel_err_init": 0.7458112632856908,
+      "rel_err_est": 1.5661979669796164
+    },
+    "head.weight": {
+      "cos_update": 0.11180345085525918,
+      "rel_err_init": 0.7345732068544054,
+      "rel_err_est": 0.9494446594653013
+    },
+    "head.bias": {
+      "cos_update": -0.12143535626009133,
+      "rel_err_init": 0.6816210350333857,
+      "rel_err_est": 0.9563925903400711
+    }
+  }
+}

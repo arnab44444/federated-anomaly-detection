@@ -1,0 +1,428 @@
+{
+ "models": {
+  "mlp": {
+   "hidden": 256,
+   "dropout": 0.1
+  },
+  "gru": {
+   "hidden": 128,
+   "layers": 2,
+   "dropout": 0.1,
+   "residual": false
+  },
+  "grufact": {
+   "hidden": 128,
+   "layers": 2,
+   "dropout": 0.1,
+   "residual": true
+  },
+  "usad": {
+   "latent": 40,
+   "alpha": 0.5,
+   "beta": 0.5
+  },
+  "gdn": {
+   "dim": 64,
+   "topk": 15,
+   "out_hidden": 128,
+   "graph": "learned"
+  },
+  "stgnn": {
+   "dim": 64,
+   "topk": 15,
+   "out_hidden": 128,
+   "temporal": "conv",
+   "graph": "learned",
+   "residual": true,
+   "channels": 32
+  },
+  "hybrid": {
+   "dim": 64,
+   "topk": 15,
+   "out_hidden": 128,
+   "temporal": "conv",
+   "hidden": 128,
+   "gru_layers": 2,
+   "dropout": 0.1,
+   "channels": 32,
+   "residual": true
+  }
+ },
+ "fl_defaults": {
+  "mode": "federated",
+  "rounds": 20,
+  "local_epochs": 1,
+  "batch_size": 512,
+  "lr": 0.001,
+  "weight_decay": 1e-05,
+  "train_frac": 0.2,
+  "val_frac": 0.25,
+  "mu": 0.0,
+  "personalized": false,
+  "private_prefixes": [
+   "node_emb"
+  ],
+  "aggregator": "fedavg",
+  "compression": "none",
+  "attack": "none",
+  "malicious": [],
+  "server_lr": 1.0,
+  "record_uploads": false,
+  "record_rounds": 0,
+  "dp_clip": 0.0,
+  "dp_noise": 0.0,
+  "select_last_round": false
+ },
+ "suite": {
+  "mlp_fedavg": {
+   "window": 60,
+   "fl": {
+    "rounds": 20,
+    "local_epochs": 1,
+    "batch_size": 512,
+    "lr": 0.001,
+    "weight_decay": 1e-05,
+    "train_frac": 0.2
+   },
+   "model_kw": {}
+  },
+  "gru_fedavg": {
+   "window": 60,
+   "fl": {
+    "rounds": 20,
+    "local_epochs": 1,
+    "batch_size": 512,
+    "lr": 0.001,
+    "weight_decay": 1e-05,
+    "train_frac": 0.2
+   },
+   "model_kw": {}
+  },
+  "gru_local": {
+   "window": 60,
+   "fl": {
+    "rounds": 20,
+    "local_epochs": 1,
+    "batch_size": 512,
+    "lr": 0.001,
+    "weight_decay": 1e-05,
+    "train_frac": 0.2,
+    "mode": "local"
+   },
+   "model_kw": {}
+  },
+  "usad_fedavg": {
+   "window": 60,
+   "fl": {
+    "rounds": 20,
+    "local_epochs": 1,
+    "batch_size": 512,
+    "lr": 0.001,
+    "weight_decay": 1e-05,
+    "train_frac": 0.2
+   },
+   "model_kw": {}
+  },
+  "gdn_fedavg": {
+   "window": 60,
+   "fl": {
+    "rounds": 20,
+    "local_epochs": 1,
+    "batch_size": 512,
+    "lr": 0.001,
+    "weight_decay": 1e-05,
+    "train_frac": 0.2
+   },
+   "model_kw": {}
+  },
+  "gdn_fedpg": {
+   "window": 60,
+   "fl": {
+    "rounds": 20,
+    "local_epochs": 1,
+    "batch_size": 512,
+    "lr": 0.001,
+    "weight_decay": 1e-05,
+    "train_frac": 0.2,
+    "personalized": true,
+    "private_prefixes": [
+     "node_emb"
+    ]
+   },
+   "model_kw": {}
+  },
+  "stgnn_fedavg": {
+   "window": 60,
+   "fl": {
+    "rounds": 20,
+    "local_epochs": 1,
+    "batch_size": 512,
+    "lr": 0.001,
+    "weight_decay": 1e-05,
+    "train_frac": 0.2
+   },
+   "model_kw": {}
+  },
+  "stgnn_fedprox": {
+   "window": 60,
+   "fl": {
+    "rounds": 20,
+    "local_epochs": 1,
+    "batch_size": 512,
+    "lr": 0.001,
+    "weight_decay": 1e-05,
+    "train_frac": 0.2,
+    "mu": 0.01
+   },
+   "model_kw": {}
+  },
+  "stgnn_fedpg": {
+   "window": 60,
+   "fl": {
+    "rounds": 20,
+    "local_epochs": 1,
+    "batch_size": 512,
+    "lr": 0.001,
+    "weight_decay": 1e-05,
+    "train_frac": 0.2,
+    "personalized": true,
+    "private_prefixes": [
+     "node_emb"
+    ]
+   },
+   "model_kw": {}
+  },
+  "stgnn_local": {
+   "window": 60,
+   "fl": {
+    "rounds": 20,
+    "local_epochs": 1,
+    "batch_size": 512,
+    "lr": 0.001,
+    "weight_decay": 1e-05,
+    "train_frac": 0.2,
+    "mode": "local"
+   },
+   "model_kw": {}
+  },
+  "grufact_fedavg": {
+   "window": 60,
+   "fl": {
+    "rounds": 20,
+    "local_epochs": 1,
+    "batch_size": 512,
+    "lr": 0.001,
+    "weight_decay": 1e-05,
+    "train_frac": 0.2
+   },
+   "model_kw": {}
+  },
+  "grufact_fedpg": {
+   "window": 60,
+   "fl": {
+    "rounds": 20,
+    "local_epochs": 1,
+    "batch_size": 512,
+    "lr": 0.001,
+    "weight_decay": 1e-05,
+    "train_frac": 0.2,
+    "personalized": true,
+    "private_prefixes": [
+     "node_in",
+     "node_out"
+    ]
+   },
+   "model_kw": {}
+  },
+  "grufact_local": {
+   "window": 60,
+   "fl": {
+    "rounds": 20,
+    "local_epochs": 1,
+    "batch_size": 512,
+    "lr": 0.001,
+    "weight_decay": 1e-05,
+    "train_frac": 0.2,
+    "mode": "local"
+   },
+   "model_kw": {}
+  },
+  "grufact_central": {
+   "window": 60,
+   "fl": {
+    "rounds": 20,
+    "local_epochs": 1,
+    "batch_size": 512,
+    "lr": 0.001,
+    "weight_decay": 1e-05,
+    "train_frac": 0.2
+   },
+   "model_kw": {}
+  },
+  "gdn_central": {
+   "window": 60,
+   "fl": {
+    "rounds": 20,
+    "local_epochs": 1,
+    "batch_size": 512,
+    "lr": 0.001,
+    "weight_decay": 1e-05,
+    "train_frac": 0.2
+   },
+   "model_kw": {}
+  },
+  "usad_central": {
+   "window": 60,
+   "fl": {
+    "rounds": 20,
+    "local_epochs": 1,
+    "batch_size": 512,
+    "lr": 0.001,
+    "weight_decay": 1e-05,
+    "train_frac": 0.2
+   },
+   "model_kw": {}
+  },
+  "gru_central": {
+   "window": 60,
+   "fl": {
+    "rounds": 20,
+    "local_epochs": 1,
+    "batch_size": 512,
+    "lr": 0.001,
+    "weight_decay": 1e-05,
+    "train_frac": 0.2
+   },
+   "model_kw": {}
+  },
+  "stgnn_central": {
+   "window": 60,
+   "fl": {
+    "rounds": 20,
+    "local_epochs": 1,
+    "batch_size": 512,
+    "lr": 0.001,
+    "weight_decay": 1e-05,
+    "train_frac": 0.2
+   },
+   "model_kw": {}
+  },
+  "hybrid_fedavg": {
+   "window": 30,
+   "fl": {
+    "rounds": 20,
+    "local_epochs": 1,
+    "batch_size": 512,
+    "lr": 0.003,
+    "weight_decay": 1e-05,
+    "train_frac": 0.2
+   },
+   "model_kw": {
+    "temporal": "conv",
+    "residual": true
+   }
+  },
+  "hybrid_fedpg": {
+   "window": 30,
+   "fl": {
+    "rounds": 20,
+    "local_epochs": 1,
+    "batch_size": 512,
+    "lr": 0.003,
+    "weight_decay": 1e-05,
+    "train_frac": 0.2,
+    "personalized": true,
+    "private_prefixes": [
+     "node_"
+    ]
+   },
+   "model_kw": {
+    "temporal": "conv",
+    "residual": true
+   }
+  },
+  "hybrid_local": {
+   "window": 30,
+   "fl": {
+    "rounds": 20,
+    "local_epochs": 1,
+    "batch_size": 512,
+    "lr": 0.003,
+    "weight_decay": 1e-05,
+    "train_frac": 0.2,
+    "personalized": true,
+    "private_prefixes": [
+     "node_"
+    ],
+    "mode": "local"
+   },
+   "model_kw": {
+    "temporal": "conv",
+    "residual": true
+   }
+  }
+ },
+ "selected": {
+  "gru_fedavg": {
+   "lr": 0.001,
+   "window": 60,
+   "model_kw.hidden": 128
+  },
+  "gdn_fedavg": {
+   "lr": 0.003,
+   "window": 60,
+   "model_kw.topk": 10
+  },
+  "stgnn_fedpg": {
+   "lr": 0.003,
+   "window": 30,
+   "model_kw.temporal": "conv"
+  },
+  "hybrid_fedpg": {
+   "lr": 0.003,
+   "window": 30,
+   "model_kw.temporal": "conv",
+   "model_kw.residual": true
+  },
+  "gru_fedpg_full": {
+   "lr": 0.001,
+   "window": 30,
+   "model_kw.hidden": 256
+  },
+  "gru_local": {
+   "lr": 0.001,
+   "window": 60,
+   "model_kw.hidden": 256
+  },
+  "mlp_fedavg": {
+   "lr": 0.001,
+   "window": 30,
+   "model_kw.hidden": 256
+  },
+  "grufact_fedpg": {
+   "lr": 0.001,
+   "window": 30,
+   "model_kw.hidden": 256
+  }
+ },
+ "batadal": {
+  "window": 24,
+  "train_frac": 1.0,
+  "local_epochs": 5
+ },
+ "calibrator": {
+  "eps": 0.01,
+  "smooth": 5,
+  "median": null,
+  "iqr": null,
+  "threshold": null
+ },
+ "fl_common": {
+  "rounds": 20,
+  "local_epochs": 1,
+  "batch_size": 512,
+  "lr": 0.001,
+  "weight_decay": 1e-05,
+  "train_frac": 0.2
+ }
+}

@@ -1,0 +1,8 @@
+{
+  "dataset": "batadal",
+  "config": "sanity:gru",
+  "cos": 0.9878712892532349,
+  "corr_of_corr": 0.7729211738452346,
+  "loop_auc_true_batch": 0.5537340619307832,
+  "loop_auc_reconstruction": 0.6064145148041001
+}

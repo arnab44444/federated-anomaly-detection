@@ -1,0 +1,200 @@
+[
+ {
+  "dataset": "HAI 21.03",
+  "signal": "GRU cosine, uploads",
+  "name-matched loop-AUC": 0.6859581470489502,
+  "ci95_lo": 0.5347059026360512,
+  "ci95_hi": 0.9108887389302253,
+  "beyond names": true,
+  "loop pairs usable": "45/45",
+  "coverage": 1.0,
+  "strata": 4
+ },
+ {
+  "dataset": "HAI 21.03",
+  "signal": "MLP cosine, uploads",
+  "name-matched loop-AUC": 0.6865378022193909,
+  "ci95_lo": 0.5055707976222038,
+  "ci95_hi": 0.9272660672664642,
+  "beyond names": true,
+  "loop pairs usable": "45/45",
+  "coverage": 1.0,
+  "strata": 4
+ },
+ {
+  "dataset": "HAI 21.03",
+  "signal": "GRU Jacobian, aggregate",
+  "name-matched loop-AUC": 0.6889886848941135,
+  "ci95_lo": 0.5588402722864798,
+  "ci95_hi": 0.8588832649859001,
+  "beyond names": true,
+  "loop pairs usable": "45/45",
+  "coverage": 1.0,
+  "strata": 4
+ },
+ {
+  "dataset": "HAI 21.03",
+  "signal": "MLP Jacobian, aggregate",
+  "name-matched loop-AUC": 0.6786421872936205,
+  "ci95_lo": 0.447630682391634,
+  "ci95_hi": 0.9340542942280402,
+  "beyond names": false,
+  "loop pairs usable": "45/45",
+  "coverage": 1.0,
+  "strata": 4
+ },
+ {
+  "dataset": "HAI 21.03",
+  "signal": "raw data |corr| (reference)",
+  "name-matched loop-AUC": 0.68755778628979,
+  "ci95_lo": 0.5983112715083992,
+  "ci95_hi": 0.8080156213687267,
+  "beyond names": true,
+  "loop pairs usable": "45/45",
+  "coverage": 1.0,
+  "strata": 4
+ },
+ {
+  "dataset": "HAI 21.03",
+  "signal": "name heuristic (check: 0.5)",
+  "name-matched loop-AUC": 0.5,
+  "ci95_lo": 0.5,
+  "ci95_hi": 0.5,
+  "beyond names": null,
+  "loop pairs usable": "45/45",
+  "coverage": 1.0,
+  "strata": 4
+ },
+ {
+  "dataset": "HAI 23.05",
+  "signal": "GRU cosine, uploads",
+  "name-matched loop-AUC": 0.7091684341430664,
+  "ci95_lo": 0.6424649968743325,
+  "ci95_hi": 0.820794406533241,
+  "beyond names": true,
+  "loop pairs usable": "38/38",
+  "coverage": 1.0,
+  "strata": 4
+ },
+ {
+  "dataset": "HAI 23.05",
+  "signal": "MLP cosine, uploads",
+  "name-matched loop-AUC": 0.7252656817436218,
+  "ci95_lo": 0.6459610030055046,
+  "ci95_hi": 0.8354880556464195,
+  "beyond names": true,
+  "loop pairs usable": "38/38",
+  "coverage": 1.0,
+  "strata": 4
+ },
+ {
+  "dataset": "HAI 23.05",
+  "signal": "GRU Jacobian, aggregate",
+  "name-matched loop-AUC": 0.6125850989374563,
+  "ci95_lo": 0.5079113205019644,
+  "ci95_hi": 0.8009710354508277,
+  "beyond names": true,
+  "loop pairs usable": "38/38",
+  "coverage": 1.0,
+  "strata": 4
+ },
+ {
+  "dataset": "HAI 23.05",
+  "signal": "MLP Jacobian, aggregate",
+  "name-matched loop-AUC": 0.718012343322517,
+  "ci95_lo": 0.6153998008410007,
+  "ci95_hi": 0.8757693103508682,
+  "beyond names": true,
+  "loop pairs usable": "38/38",
+  "coverage": 1.0,
+  "strata": 4
+ },
+ {
+  "dataset": "HAI 23.05",
+  "signal": "raw data |corr| (reference)",
+  "name-matched loop-AUC": 0.7184338614239358,
+  "ci95_lo": 0.6198243698771654,
+  "ci95_hi": 0.8325350406026537,
+  "beyond names": true,
+  "loop pairs usable": "38/38",
+  "coverage": 1.0,
+  "strata": 4
+ },
+ {
+  "dataset": "HAI 23.05",
+  "signal": "name heuristic (check: 0.5)",
+  "name-matched loop-AUC": 0.5,
+  "ci95_lo": 0.5,
+  "ci95_hi": 0.5,
+  "beyond names": null,
+  "loop pairs usable": "38/38",
+  "coverage": 1.0,
+  "strata": 4
+ },
+ {
+  "dataset": "BATADAL",
+  "signal": "GRU cosine, uploads",
+  "name-matched loop-AUC": 0.7322196364402771,
+  "ci95_lo": 0.6358439579606057,
+  "ci95_hi": 0.7948822140693664,
+  "beyond names": true,
+  "loop pairs usable": "51/51",
+  "coverage": 1.0,
+  "strata": 11
+ },
+ {
+  "dataset": "BATADAL",
+  "signal": "MLP cosine, uploads",
+  "name-matched loop-AUC": 0.766838014125824,
+  "ci95_lo": 0.7126353099942208,
+  "ci95_hi": 0.8385399416089058,
+  "beyond names": true,
+  "loop pairs usable": "51/51",
+  "coverage": 1.0,
+  "strata": 11
+ },
+ {
+  "dataset": "BATADAL",
+  "signal": "GRU Jacobian, aggregate",
+  "name-matched loop-AUC": 0.7453582554517135,
+  "ci95_lo": 0.6445918247645861,
+  "ci95_hi": 0.8634244211237053,
+  "beyond names": true,
+  "loop pairs usable": "51/51",
+  "coverage": 1.0,
+  "strata": 11
+ },
+ {
+  "dataset": "BATADAL",
+  "signal": "MLP Jacobian, aggregate",
+  "name-matched loop-AUC": 0.779190031152648,
+  "ci95_lo": 0.6837837646937103,
+  "ci95_hi": 0.8763904051568618,
+  "beyond names": true,
+  "loop pairs usable": "51/51",
+  "coverage": 1.0,
+  "strata": 11
+ },
+ {
+  "dataset": "BATADAL",
+  "signal": "raw data |corr| (reference)",
+  "name-matched loop-AUC": 0.6582242990654206,
+  "ci95_lo": 0.4826135018624182,
+  "ci95_hi": 0.8054889580018323,
+  "beyond names": false,
+  "loop pairs usable": "51/51",
+  "coverage": 1.0,
+  "strata": 11
+ },
+ {
+  "dataset": "BATADAL",
+  "signal": "name heuristic (check: 0.5)",
+  "name-matched loop-AUC": 0.5,
+  "ci95_lo": 0.5,
+  "ci95_hi": 0.5,
+  "beyond names": null,
+  "loop pairs usable": "51/51",
+  "coverage": 1.0,
+  "strata": 11
+ }
+]

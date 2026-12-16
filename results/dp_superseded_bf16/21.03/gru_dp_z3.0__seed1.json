@@ -1,0 +1,32 @@
+{
+  "method": {
+    "model": "gru",
+    "fl": {
+      "rounds": 20,
+      "local_epochs": 1,
+      "batch_size": 512,
+      "lr": 0.001,
+      "weight_decay": 1e-05,
+      "train_frac": 0.2,
+      "record_uploads": true,
+      "dp_clip": 2.3204565048217773,
+      "dp_noise": 3.0
+    },
+    "model_kw": {},
+    "window": 60,
+    "sensor_indexed": [
+      "gru.weight_ih_l0",
+      "head."
+    ]
+  },
+  "seed": 1,
+  "dp_record": {
+    "dataset": "21.03",
+    "seed": 1,
+    "z": 3.0,
+    "clip": 2.3204565048217773,
+    "epsilon": 18.750885381969084,
+    "delta": 1e-05,
+    "diverged": "non-finite global model at round 2"
+  }
+}

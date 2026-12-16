@@ -1,0 +1,387 @@
+{
+ "tests": [
+  {
+   "dataset": "21.03",
+   "id": "C1",
+   "label": "GRU: cost of privacy (FedAvg \u2212 FedPG)",
+   "test": "paired",
+   "n_a": 5,
+   "n_b": 5,
+   "mean_a": 0.5540605470897695,
+   "mean_b": 0.39620355737620755,
+   "delta": 0.15785698971356193,
+   "ci_lo": 0.14065923894607069,
+   "ci_hi": 0.1750547404810534,
+   "p": 1.4079311667578757e-05,
+   "p_holm": 9.85551816730513e-05
+  },
+  {
+   "dataset": "21.03",
+   "id": "C2",
+   "label": "GRU: gain from federation (FedAvg \u2212 local)",
+   "test": "paired",
+   "n_a": 5,
+   "n_b": 5,
+   "mean_a": 0.5540605470897695,
+   "mean_b": 0.34838580679239495,
+   "delta": 0.20567474029737454,
+   "ci_lo": 0.19177563218016172,
+   "ci_hi": 0.21957384841458757,
+   "p": 2.0975169787402172e-06,
+   "p_holm": 2.5170203744882607e-05
+  },
+  {
+   "dataset": "21.03",
+   "id": "C3",
+   "label": "Private ST-GNN FedPG \u2212 private GRU FedPG",
+   "test": "welch",
+   "n_a": 5,
+   "n_b": 5,
+   "mean_a": 0.40687808614701526,
+   "mean_b": 0.39620355737620755,
+   "delta": 0.010674528770807712,
+   "ci_lo": -0.007924186429454486,
+   "ci_hi": 0.02927324397106991,
+   "p": 0.2221538842642545,
+   "p_holm": 0.6664616527927635
+  },
+  {
+   "dataset": "21.03",
+   "id": "C4",
+   "label": "Private Hybrid FedPG \u2212 private GRU FedPG",
+   "test": "welch",
+   "n_a": 5,
+   "n_b": 5,
+   "mean_a": 0.4472300091725964,
+   "mean_b": 0.39620355737620755,
+   "delta": 0.05102645179638887,
+   "ci_lo": 0.03577522912582626,
+   "ci_hi": 0.06627767446695149,
+   "p": 0.00021871963540105163,
+   "p_holm": 0.0013123178124063097
+  },
+  {
+   "dataset": "21.03",
+   "id": "C5",
+   "label": "Shared GRU \u2212 private ST-GNN FedPG",
+   "test": "welch",
+   "n_a": 5,
+   "n_b": 5,
+   "mean_a": 0.5540605470897695,
+   "mean_b": 0.40687808614701526,
+   "delta": 0.14718246094275422,
+   "ci_lo": 0.1288925827994161,
+   "ci_hi": 0.16547233908609235,
+   "p": 7.89260056079191e-08,
+   "p_holm": 1.0260380729029484e-06
+  },
+  {
+   "dataset": "23.05",
+   "id": "C1",
+   "label": "GRU: cost of privacy (FedAvg \u2212 FedPG)",
+   "test": "paired",
+   "n_a": 5,
+   "n_b": 5,
+   "mean_a": 0.3263303841777384,
+   "mean_b": 0.21532912213253513,
+   "delta": 0.11100126204520327,
+   "ci_lo": 0.1013125511891788,
+   "ci_hi": 0.12068997290122781,
+   "p": 5.8222536900091205e-06,
+   "p_holm": 5.8222536900091205e-05
+  },
+  {
+   "dataset": "23.05",
+   "id": "C2",
+   "label": "GRU: gain from federation (FedAvg \u2212 local)",
+   "test": "paired",
+   "n_a": 5,
+   "n_b": 5,
+   "mean_a": 0.3263303841777384,
+   "mean_b": 0.21499783499593467,
+   "delta": 0.11133254918180374,
+   "ci_lo": 0.10040555066383777,
+   "ci_hi": 0.12225954769976974,
+   "p": 9.291812025329335e-06,
+   "p_holm": 8.362630822796401e-05
+  },
+  {
+   "dataset": "23.05",
+   "id": "C3",
+   "label": "Private ST-GNN FedPG \u2212 private GRU FedPG",
+   "test": "welch",
+   "n_a": 5,
+   "n_b": 5,
+   "mean_a": 0.2223589434448842,
+   "mean_b": 0.21532912213253513,
+   "delta": 0.007029821312349055,
+   "ci_lo": -0.009656408834563927,
+   "ci_hi": 0.023716051459262037,
+   "p": 0.3175316820646044,
+   "p_holm": 0.6664616527927635
+  },
+  {
+   "dataset": "23.05",
+   "id": "C4",
+   "label": "Private Hybrid FedPG \u2212 private GRU FedPG",
+   "test": "welch",
+   "n_a": 5,
+   "n_b": 5,
+   "mean_a": 0.23238953675403104,
+   "mean_b": 0.21532912213253513,
+   "delta": 0.017060414621495906,
+   "ci_lo": 0.007668905537984647,
+   "ci_hi": 0.026451923705007166,
+   "p": 0.005049000728812069,
+   "p_holm": 0.020196002915248278
+  },
+  {
+   "dataset": "23.05",
+   "id": "C5",
+   "label": "Shared GRU \u2212 private ST-GNN FedPG",
+   "test": "welch",
+   "n_a": 5,
+   "n_b": 5,
+   "mean_a": 0.3263303841777384,
+   "mean_b": 0.2223589434448842,
+   "delta": 0.10397144073285422,
+   "ci_lo": 0.0871738068065617,
+   "ci_hi": 0.12076907465914674,
+   "p": 4.557715460707828e-06,
+   "p_holm": 5.0134870067786113e-05
+  },
+  {
+   "dataset": "batadal",
+   "id": "C1",
+   "label": "GRU: cost of privacy (FedAvg \u2212 FedPG)",
+   "test": "paired",
+   "n_a": 5,
+   "n_b": 5,
+   "mean_a": 0.7057812244000681,
+   "mean_b": 0.702169074002408,
+   "delta": 0.003612150397660052,
+   "ci_lo": -0.017872685940239424,
+   "ci_hi": 0.02509698673555962,
+   "p": 0.6649399348264913,
+   "p_holm": 0.6664616527927635
+  },
+  {
+   "dataset": "batadal",
+   "id": "C2",
+   "label": "GRU: gain from federation (FedAvg \u2212 local)",
+   "test": "paired",
+   "n_a": 5,
+   "n_b": 5,
+   "mean_a": 0.7057812244000681,
+   "mean_b": 0.6489629549051341,
+   "delta": 0.05681826949493396,
+   "ci_lo": 0.04130156509535138,
+   "ci_hi": 0.07233497389451694,
+   "p": 0.0005271520239287294,
+   "p_holm": 0.0026357601196436466
+  },
+  {
+   "dataset": "batadal",
+   "id": "C3",
+   "label": "Private ST-GNN FedPG \u2212 private GRU FedPG",
+   "test": "welch",
+   "n_a": 5,
+   "n_b": 5,
+   "mean_a": 0.4798812772392217,
+   "mean_b": 0.702169074002408,
+   "delta": -0.22228779676318633,
+   "ci_lo": -0.23588181292808835,
+   "ci_hi": -0.2086937805982843,
+   "p": 2.854078846931269e-10,
+   "p_holm": 3.9957103857037764e-09
+  },
+  {
+   "dataset": "batadal",
+   "id": "C4",
+   "label": "Private Hybrid FedPG \u2212 private GRU FedPG",
+   "test": "welch",
+   "n_a": 5,
+   "n_b": 5,
+   "mean_a": 0.6442197739018646,
+   "mean_b": 0.702169074002408,
+   "delta": -0.057949300100543444,
+   "ci_lo": -0.07193150578181147,
+   "ci_hi": -0.04396709441927542,
+   "p": 1.1890896561413401e-05,
+   "p_holm": 9.512717249130721e-05
+  },
+  {
+   "dataset": "batadal",
+   "id": "C5",
+   "label": "Shared GRU \u2212 private ST-GNN FedPG",
+   "test": "welch",
+   "n_a": 5,
+   "n_b": 5,
+   "mean_a": 0.7057812244000681,
+   "mean_b": 0.4798812772392217,
+   "delta": 0.22589994716084638,
+   "ci_lo": 0.21261129146672772,
+   "ci_hi": 0.23918860285496504,
+   "p": 1.9835955142445722e-10,
+   "p_holm": 2.9753932713668584e-09
+  }
+ ],
+ "calibration": [
+  {
+   "dataset": "21.03",
+   "config": "gru_fedavg",
+   "sites": 30,
+   "sites_fpr_gt_0.2": 0,
+   "clients_failing": [],
+   "failing_clients_by_seed_count": {}
+  },
+  {
+   "dataset": "21.03",
+   "config": "gru_fedpg_full",
+   "sites": 30,
+   "sites_fpr_gt_0.2": 10,
+   "clients_failing": [
+    "train2_part2",
+    "train3_part1"
+   ],
+   "failing_clients_by_seed_count": {
+    "train2_part2": 5,
+    "train3_part1": 5
+   }
+  },
+  {
+   "dataset": "21.03",
+   "config": "gru_local",
+   "sites": 30,
+   "sites_fpr_gt_0.2": 14,
+   "clients_failing": [
+    "train2_part2",
+    "train3_part1",
+    "train3_part2"
+   ],
+   "failing_clients_by_seed_count": {
+    "train2_part2": 4,
+    "train3_part1": 5,
+    "train3_part2": 5
+   }
+  },
+  {
+   "dataset": "21.03",
+   "config": "hybrid_fedpg",
+   "sites": 30,
+   "sites_fpr_gt_0.2": 0,
+   "clients_failing": [],
+   "failing_clients_by_seed_count": {}
+  },
+  {
+   "dataset": "21.03",
+   "config": "stgnn_fedpg",
+   "sites": 30,
+   "sites_fpr_gt_0.2": 0,
+   "clients_failing": [],
+   "failing_clients_by_seed_count": {}
+  },
+  {
+   "dataset": "23.05",
+   "config": "gru_fedavg",
+   "sites": 40,
+   "sites_fpr_gt_0.2": 0,
+   "clients_failing": [],
+   "failing_clients_by_seed_count": {}
+  },
+  {
+   "dataset": "23.05",
+   "config": "gru_fedpg_full",
+   "sites": 40,
+   "sites_fpr_gt_0.2": 17,
+   "clients_failing": [
+    "train1_part1",
+    "train2_part1",
+    "train2_part2",
+    "train3_part2",
+    "train4_part1"
+   ],
+   "failing_clients_by_seed_count": {
+    "train1_part1": 1,
+    "train2_part1": 5,
+    "train2_part2": 5,
+    "train3_part2": 5,
+    "train4_part1": 1
+   }
+  },
+  {
+   "dataset": "23.05",
+   "config": "gru_local",
+   "sites": 40,
+   "sites_fpr_gt_0.2": 17,
+   "clients_failing": [
+    "train2_part1",
+    "train2_part2",
+    "train3_part1",
+    "train3_part2"
+   ],
+   "failing_clients_by_seed_count": {
+    "train2_part1": 5,
+    "train2_part2": 5,
+    "train3_part1": 2,
+    "train3_part2": 5
+   }
+  },
+  {
+   "dataset": "23.05",
+   "config": "hybrid_fedpg",
+   "sites": 40,
+   "sites_fpr_gt_0.2": 0,
+   "clients_failing": [],
+   "failing_clients_by_seed_count": {}
+  },
+  {
+   "dataset": "23.05",
+   "config": "stgnn_fedpg",
+   "sites": 40,
+   "sites_fpr_gt_0.2": 0,
+   "clients_failing": [],
+   "failing_clients_by_seed_count": {}
+  },
+  {
+   "dataset": "batadal",
+   "config": "gru_fedavg",
+   "sites": 20,
+   "sites_fpr_gt_0.2": 0,
+   "clients_failing": [],
+   "failing_clients_by_seed_count": {}
+  },
+  {
+   "dataset": "batadal",
+   "config": "gru_fedpg_full",
+   "sites": 20,
+   "sites_fpr_gt_0.2": 0,
+   "clients_failing": [],
+   "failing_clients_by_seed_count": {}
+  },
+  {
+   "dataset": "batadal",
+   "config": "gru_local",
+   "sites": 20,
+   "sites_fpr_gt_0.2": 0,
+   "clients_failing": [],
+   "failing_clients_by_seed_count": {}
+  },
+  {
+   "dataset": "batadal",
+   "config": "hybrid_fedpg",
+   "sites": 20,
+   "sites_fpr_gt_0.2": 0,
+   "clients_failing": [],
+   "failing_clients_by_seed_count": {}
+  },
+  {
+   "dataset": "batadal",
+   "config": "stgnn_fedpg",
+   "sites": 20,
+   "sites_fpr_gt_0.2": 0,
+   "clients_failing": [],
+   "failing_clients_by_seed_count": {}
+  }
+ ]
+}

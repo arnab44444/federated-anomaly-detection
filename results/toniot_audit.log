@@ -1,0 +1,33 @@
+Fridge {'dup_full_row_share': 0.23003495288514605, 'dup_features_label_share': 0.9994855861932697, 'auc_timestamp_only': (0.9984539818268043, 0.00011063559674999939), 'auc_time_of_day_only': (0.8203335987024266, 0.0006377730677504346), 'auc_values_only': (0.49760777684920027, 0.0006791519944181232), 'auc_values_plus_timestamp': (0.9984216287471809, 0.00011314311075556239)}
+Garage_Door {'dup_full_row_share': 0.6535446606011812, 'dup_features_label_share': 0.9999877216892851, 'auc_timestamp_only': (0.9983141841379392, 0.00020342590239304784), 'auc_time_of_day_only': (0.83324488003132, 0.0006602891649878108), 'auc_values_only': (0.8864865048219085, 0.000404077239277054), 'auc_values_plus_timestamp': (0.998314949356868, 0.00020528814810207247)}
+GPS_Tracker {'dup_full_row_share': 0.08140866161031148, 'dup_features_label_share': 0.08461840634159608, 'auc_timestamp_only': (0.9984140068213087, 0.00023782513925071967), 'auc_time_of_day_only': (0.8083724310721694, 0.00048425953711764855), 'auc_values_only': (0.8501241031754084, 0.000324914614606933), 'auc_values_plus_timestamp': (0.9993692854729509, 1.9934200913757554e-05)}
+Modbus {'dup_full_row_share': 0.02143847016302569, 'dup_features_label_share': 0.6071087836096855, 'auc_timestamp_only': (0.9986054641477601, 3.7492676731109585e-05), 'auc_time_of_day_only': (0.7548441659687435, 0.00043978072204644593), 'auc_values_only': (0.654931673284874, 0.0014564637029780586), 'auc_values_plus_timestamp': (0.998908821200872, 3.112211215617515e-05)}
+Motion_Light {'dup_full_row_share': 0.5083579871844196, 'dup_features_label_share': 0.999991155569117, 'auc_timestamp_only': (0.9984555058738475, 8.493122622935281e-05), 'auc_time_of_day_only': (0.8131221308330249, 0.0010297791475395747), 'auc_values_only': (0.49926438509247056, 0.002048128203046453), 'auc_values_plus_timestamp': (0.9984547957813931, 8.464460452794634e-05)}
+Thermostat {'dup_full_row_share': 0.10961661947820761, 'dup_features_label_share': 0.14243830651703468, 'auc_timestamp_only': (0.9993200340006299, 7.742011562709849e-05), 'auc_time_of_day_only': (0.8396443230677001, 0.0014855508062956919), 'auc_values_only': (0.5050226218405378, 0.0035833625623419266), 'auc_values_plus_timestamp': (0.9992988671381138, 7.698532258492726e-05)}
+Weather {'dup_full_row_share': 0.07569335724238054, 'dup_features_label_share': 0.11931096422562677, 'auc_timestamp_only': (0.998256821770661, 0.00017542483345959342), 'auc_time_of_day_only': (0.8033091861804328, 0.0009227094369124845), 'auc_values_only': (0.8465456270795332, 0.0013906870638841274), 'auc_values_plus_timestamp': (0.999278010735361, 4.11693361318951e-05)}
+# ToN-IoT (processed IoT telemetry) audit
+
+Random stratified 70/30 split, HistGradientBoosting, seeds [0, 1, 2] (mean ± std ROC-AUC).
+
+| Device | Features | Rows | Attack share | Dup. rows (features+label) | Conflicting-label rows | AUC timestamp only | AUC values only | AUC values + timestamp |
+|---|---|---|---|---|---|---|---|---|
+| Fridge | 2 | 587,076 | 0.147 | 0.999 | 1.000 | 0.998 ± 0.000 | 0.498 ± 0.001 | 0.998 ± 0.000 |
+| Garage_Door | 2 | 570,111 | 0.133 | 1.000 | 0.330 | 0.998 ± 0.000 | 0.886 ± 0.000 | 0.998 ± 0.000 |
+| GPS_Tracker | 2 | 595,686 | 0.137 | 0.085 | 0.004 | 0.998 ± 0.000 | 0.850 ± 0.000 | 0.999 ± 0.000 |
+| Modbus | 4 | 287,194 | 0.224 | 0.607 | 0.014 | 0.999 ± 0.000 | 0.655 ± 0.001 | 0.999 ± 0.000 |
+| Motion_Light | 2 | 452,262 | 0.141 | 1.000 | 1.000 | 0.998 ± 0.000 | 0.499 ± 0.002 | 0.998 ± 0.000 |
+| Thermostat | 2 | 437,607 | 0.129 | 0.142 | 0.056 | 0.999 ± 0.000 | 0.505 ± 0.004 | 0.999 ± 0.000 |
+| Weather | 3 | 650,242 | 0.139 | 0.119 | 0.000 | 0.998 ± 0.000 | 0.847 ± 0.001 | 0.999 ± 0.000 |
+
+Timestamp overlap across the 7 devices: 400,544 distinct timestamps, 29,717 common to all devices, 41.145% present in at least 4 devices.
+Blank rows (no timestamp, all labelled normal) were dropped before the analysis: Garage_Door 21,335, Thermostat 4,621.
+
+| Device | Time-of-day-only AUC | Normal hours before first attack | Exact duplicate rows | Attack types |
+|---|---|---|---|---|
+| Fridge | 0.820 ± 0.001 | 595.2 | 0.230 | backdoor (35,568), password (28,425), ddos (10,233), injection (7,079), ransomware (2,902), xss (2,042) |
+| Garage_Door | 0.833 ± 0.001 | 559.7 | 0.654 | backdoor (35,568), password (19,287), ddos (10,230), injection (6,331), ransomware (2,902), xss (1,156), scanning (529) |
+| GPS_Tracker | 0.808 ± 0.000 | 559.7 | 0.081 | backdoor (35,571), password (25,176), ddos (10,226), injection (6,904), ransomware (2,833), xss (577), scanning (550) |
+| Modbus | 0.755 ± 0.000 | 559.7 | 0.021 | backdoor (40,011), password (18,115), injection (5,186), scanning (529), xss (498) |
+| Motion_Light | 0.813 ± 0.001 | 595.2 | 0.508 | backdoor (28,209), password (17,521), ddos (8,121), injection (5,595), ransomware (2,264), scanning (1,775), xss (449) |
+| Thermostat | 0.840 ± 0.001 | 559.7 | 0.110 | backdoor (35,568), injection (9,498), password (8,435), ransomware (2,264), xss (449), scanning (61) |
+| Weather | 0.803 ± 0.001 | 559.7 | 0.076 | backdoor (35,641), password (25,715), ddos (15,182), injection (9,726), ransomware (2,865), xss (866), scanning (529) |

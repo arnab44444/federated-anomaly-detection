@@ -1,0 +1,133 @@
+{
+  "dataset": "batadal",
+  "config": "gru_fedpg_full",
+  "seed": 1,
+  "device": "cpu",
+  "private": [
+    "gru.weight_ih_l0",
+    "head.weight",
+    "head.bias"
+  ],
+  "priv_lr": 0.01,
+  "inv_cos": 0.7209855765104294,
+  "jinv_auc": 0.5004285867352405,
+  "priv_est_auc": 0.470123932997607,
+  "jac_est_auc": 0.5459659273545484,
+  "jac_init_auc": 0.5156612736169148,
+  "oracle_jac_auc": 0.6619879281402907,
+  "oracle_priv_auc": 0.6475766991678275,
+  "jac_est_global_auc": 0.5556984178006357,
+  "jac_init_global_auc": 0.5119111396835601,
+  "recovery_cos_update": {
+    "gru.weight_ih_l0": 0.03213562437415238,
+    "head.weight": 0.002248916029865511,
+    "head.bias": -0.16707162344150878
+  },
+  "per_client": [
+    {
+      "inv_cos": 0.7145816087722778,
+      "jinv_auc": 0.48462445087324546,
+      "priv_est_auc": 0.4368013143326547,
+      "jac_est_auc": 0.5806278795671274,
+      "jac_init_auc": 0.5105182327940283,
+      "oracle_jac_auc": 0.6444515875566984,
+      "oracle_priv_auc": 0.6973820493589057,
+      "recovery": {
+        "gru.weight_ih_l0": {
+          "cos_update": 0.05388979782856927,
+          "rel_err_init": 0.7011598296194101,
+          "rel_err_est": 2.229689674318171
+        },
+        "head.weight": {
+          "cos_update": 0.03493909209369971,
+          "rel_err_init": 0.670044003470822,
+          "rel_err_est": 1.4515919002880053
+        },
+        "head.bias": {
+          "cos_update": -0.3070354442818672,
+          "rel_err_init": 0.5520680175469751,
+          "rel_err_est": 1.174992868232355
+        }
+      }
+    },
+    {
+      "inv_cos": 0.743247926235199,
+      "jinv_auc": 0.48080288581735064,
+      "priv_est_auc": 0.49891067538126366,
+      "jac_est_auc": 0.5119111396835602,
+      "jac_init_auc": 0.5234472659737848,
+      "oracle_jac_auc": 0.7347762420086432,
+      "oracle_priv_auc": 0.6383085110182506,
+      "recovery": {
+        "gru.weight_ih_l0": {
+          "cos_update": 0.03895816286246625,
+          "rel_err_init": 0.7150523797469283,
+          "rel_err_est": 2.1242786127487765
+        },
+        "head.weight": {
+          "cos_update": -0.03551834368928251,
+          "rel_err_init": 0.7061390178025871,
+          "rel_err_est": 1.3353968407192653
+        },
+        "head.bias": {
+          "cos_update": -0.1097500288854791,
+          "rel_err_init": 0.6297196824377073,
+          "rel_err_est": 1.1646402365904136
+        }
+      }
+    },
+    {
+      "inv_cos": 0.7175872921943665,
+      "jinv_auc": 0.5478767098824958,
+      "priv_est_auc": 0.455159112825458,
+      "jac_est_auc": 0.5463766563091539,
+      "jac_init_auc": 0.5114825529483196,
+      "oracle_jac_auc": 0.6429872495446266,
+      "oracle_priv_auc": 0.6302010786099504,
+      "recovery": {
+        "gru.weight_ih_l0": {
+          "cos_update": 0.022589127028161335,
+          "rel_err_init": 0.6979674802342889,
+          "rel_err_est": 2.330395397748674
+        },
+        "head.weight": {
+          "cos_update": 0.02956160808510885,
+          "rel_err_init": 0.664743451395407,
+          "rel_err_est": 1.5247037456367902
+        },
+        "head.bias": {
+          "cos_update": -0.2483733095096789,
+          "rel_err_init": 0.5543130420322467,
+          "rel_err_est": 1.1793246172993717
+        }
+      }
+    },
+    {
+      "inv_cos": 0.7085254788398743,
+      "jinv_auc": 0.48841030036787025,
+      "priv_est_auc": 0.48962462945105184,
+      "jac_est_auc": 0.5449480338583521,
+      "jac_init_auc": 0.5171970427515268,
+      "oracle_jac_auc": 0.6257366334511947,
+      "oracle_priv_auc": 0.6244151576842031,
+      "recovery": {
+        "gru.weight_ih_l0": {
+          "cos_update": 0.013105409777412666,
+          "rel_err_init": 0.6915921470427715,
+          "rel_err_est": 2.2414402975369914
+        },
+        "head.weight": {
+          "cos_update": -0.01998669237006401,
+          "rel_err_init": 0.6545725267915101,
+          "rel_err_est": 1.422926655540717
+        },
+        "head.bias": {
+          "cos_update": -0.003127711089009963,
+          "rel_err_init": 0.4813480203855393,
+          "rel_err_est": 0.8094944643605434
+        }
+      }
+    }
+  ],
+  "seconds": 158.06559991836548
+}

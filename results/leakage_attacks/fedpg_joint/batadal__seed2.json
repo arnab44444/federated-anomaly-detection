@@ -1,0 +1,133 @@
+{
+  "dataset": "batadal",
+  "config": "gru_fedpg_full",
+  "seed": 2,
+  "device": "cpu",
+  "private": [
+    "gru.weight_ih_l0",
+    "head.weight",
+    "head.bias"
+  ],
+  "priv_lr": 0.01,
+  "inv_cos": 0.7147715091705322,
+  "jinv_auc": 0.5018482802957249,
+  "priv_est_auc": 0.4807671702560805,
+  "jac_est_auc": 0.5692971177542054,
+  "jac_init_auc": 0.5703864423729419,
+  "oracle_jac_auc": 0.6990249651773277,
+  "oracle_priv_auc": 0.6797296332011857,
+  "jac_est_global_auc": 0.6017357762777242,
+  "jac_init_global_auc": 0.5769848923175829,
+  "recovery_cos_update": {
+    "gru.weight_ih_l0": 0.032801842181910984,
+    "head.weight": 0.018165145293812763,
+    "head.bias": -0.028665663172121145
+  },
+  "per_client": [
+    {
+      "inv_cos": 0.7059305310249329,
+      "jinv_auc": 0.4677309903925141,
+      "priv_est_auc": 0.49826779527840276,
+      "jac_est_auc": 0.5628415300546449,
+      "jac_init_auc": 0.5783777992071145,
+      "oracle_jac_auc": 0.6693453337619201,
+      "oracle_priv_auc": 0.7067395264116575,
+      "recovery": {
+        "gru.weight_ih_l0": {
+          "cos_update": 0.02917476906055629,
+          "rel_err_init": 0.7079665577994582,
+          "rel_err_est": 2.2417993475597577
+        },
+        "head.weight": {
+          "cos_update": 0.027432178709542197,
+          "rel_err_init": 0.6903052645183061,
+          "rel_err_est": 1.4553653035941603
+        },
+        "head.bias": {
+          "cos_update": -0.08882985501088811,
+          "rel_err_init": 0.4476970631369905,
+          "rel_err_est": 0.9028954347053352
+        }
+      }
+    },
+    {
+      "inv_cos": 0.74195796251297,
+      "jinv_auc": 0.4986606664523733,
+      "priv_est_auc": 0.5059466409514626,
+      "jac_est_auc": 0.5649844637308474,
+      "jac_init_auc": 0.5628058144933746,
+      "oracle_jac_auc": 0.7914211221829351,
+      "oracle_priv_auc": 0.7034179792135433,
+      "recovery": {
+        "gru.weight_ih_l0": {
+          "cos_update": 0.032872417391319776,
+          "rel_err_init": 0.7270271641560331,
+          "rel_err_est": 2.1235853898837607
+        },
+        "head.weight": {
+          "cos_update": -0.01136884912857041,
+          "rel_err_init": 0.7256523024095346,
+          "rel_err_est": 1.207700508353947
+        },
+        "head.bias": {
+          "cos_update": 0.13954524094972715,
+          "rel_err_init": 0.5364194828208405,
+          "rel_err_est": 0.6696101772762098
+        }
+      }
+    },
+    {
+      "inv_cos": 0.7051830887794495,
+      "jinv_auc": 0.47169541769348905,
+      "priv_est_auc": 0.4730168934604807,
+      "jac_est_auc": 0.5505553769777491,
+      "jac_init_auc": 0.5793778349226757,
+      "oracle_jac_auc": 0.6640594306939533,
+      "oracle_priv_auc": 0.6564877317047038,
+      "recovery": {
+        "gru.weight_ih_l0": {
+          "cos_update": 0.030104373175613652,
+          "rel_err_init": 0.6980203565030156,
+          "rel_err_est": 2.252139752901055
+        },
+        "head.weight": {
+          "cos_update": 0.02168821904721318,
+          "rel_err_init": 0.683822055180878,
+          "rel_err_est": 1.4215010934531824
+        },
+        "head.bias": {
+          "cos_update": -0.03338292325179789,
+          "rel_err_init": 0.43535346560902655,
+          "rel_err_est": 0.7234270791690184
+        }
+      }
+    },
+    {
+      "inv_cos": 0.7060144543647766,
+      "jinv_auc": 0.569306046644523,
+      "priv_est_auc": 0.44583735133397623,
+      "jac_est_auc": 0.5988071002535805,
+      "jac_init_auc": 0.5609843208686025,
+      "oracle_jac_auc": 0.6712739740705025,
+      "oracle_priv_auc": 0.6522732954748384,
+      "recovery": {
+        "gru.weight_ih_l0": {
+          "cos_update": 0.03905580910015423,
+          "rel_err_init": 0.7023187689648589,
+          "rel_err_est": 2.2456436156636665
+        },
+        "head.weight": {
+          "cos_update": 0.034909032547066086,
+          "rel_err_init": 0.6715153404095855,
+          "rel_err_est": 1.4064018334630293
+        },
+        "head.bias": {
+          "cos_update": -0.13199511537552572,
+          "rel_err_init": 0.41894249628040753,
+          "rel_err_est": 0.8795532036386168
+        }
+      }
+    }
+  ],
+  "seconds": 163.65552639961243
+}

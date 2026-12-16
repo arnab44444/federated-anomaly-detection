@@ -1,0 +1,423 @@
+
+## hai_data_scarce
+Data-scarce sites: each of the 6 clients holds only the first 1 h / 4 h of its normal history.
+| Normal history per site   | Model        | Training   |   seeds | AUC-ROC       | AUC-PR        | Event recall   | AC@1          |
+|:--------------------------|:-------------|:-----------|--------:|:--------------|:--------------|:---------------|:--------------|
+| 1 h                       | GRU          | local      |       3 | 0.801 ± 0.005 | 0.446 ± 0.012 | 0.768 ± 0.025  | 0.908 ± 0.010 |
+| 1 h                       | GRU          | fedavg     |       3 | 0.847 ± 0.006 | 0.507 ± 0.006 | 0.760 ± 0.005  | 0.968 ± 0.003 |
+| 1 h                       | GRU-PG model | local      |       3 | 0.801 ± 0.003 | 0.241 ± 0.004 | 0.659 ± 0.002  | 0.879 ± 0.011 |
+| 1 h                       | GRU-PG model | fedavg     |       3 | 0.812 ± 0.004 | 0.252 ± 0.002 | 0.646 ± 0.002  | 0.910 ± 0.015 |
+| 1 h                       | GRU-PG model | fedpg      |       3 | 0.816 ± 0.003 | 0.262 ± 0.005 | 0.642 ± 0.006  | 0.913 ± 0.011 |
+| 1 h                       | ST-GNN       | local      |       3 | 0.818 ± 0.009 | 0.318 ± 0.035 | 0.497 ± 0.024  | 0.911 ± 0.019 |
+| 1 h                       | ST-GNN       | fedavg     |       3 | 0.813 ± 0.019 | 0.293 ± 0.050 | 0.462 ± 0.034  | 0.944 ± 0.007 |
+| 1 h                       | ST-GNN       | fedpg      |       3 | 0.817 ± 0.014 | 0.297 ± 0.038 | 0.478 ± 0.039  | 0.938 ± 0.015 |
+| 4 h                       | GRU          | local      |       3 | 0.760 ± 0.011 | 0.370 ± 0.022 | 0.777 ± 0.015  | 0.903 ± 0.005 |
+| 4 h                       | GRU          | fedavg     |       3 | 0.842 ± 0.003 | 0.494 ± 0.005 | 0.771 ± 0.022  | 0.978 ± 0.006 |
+| 4 h                       | GRU-PG model | local      |       3 | 0.822 ± 0.004 | 0.272 ± 0.004 | 0.643 ± 0.027  | 0.948 ± 0.008 |
+| 4 h                       | GRU-PG model | fedavg     |       3 | 0.843 ± 0.002 | 0.313 ± 0.006 | 0.676 ± 0.004  | 0.960 ± 0.003 |
+| 4 h                       | GRU-PG model | fedpg      |       3 | 0.822 ± 0.002 | 0.265 ± 0.003 | 0.660 ± 0.015  | 0.949 ± 0.007 |
+| 4 h                       | ST-GNN       | local      |       3 | 0.839 ± 0.006 | 0.402 ± 0.023 | 0.574 ± 0.043  | 0.960 ± 0.005 |
+| 4 h                       | ST-GNN       | fedavg     |       3 | 0.831 ± 0.007 | 0.369 ± 0.038 | 0.586 ± 0.034  | 0.968 ± 0.006 |
+| 4 h                       | ST-GNN       | fedpg      |       3 | 0.839 ± 0.011 | 0.382 ± 0.049 | 0.588 ± 0.037  | 0.961 ± 0.003 |
+
+## hai_main
+HAI 21.03, 6 clients, test1-5 (50 attacks). Mean ± std over seeds of the per-client mean. τ = max validation score (fixed before testing).
+| Method                                       |   seeds | AUC-ROC       | AUC-PR        | F1@τ          | Prec@τ        | Rec@τ         | Event recall   | FA episodes/h   | Delay (s)       | AC@1          | AC@2          |   Uplink MB (total) |   Train s |
+|:---------------------------------------------|--------:|:--------------|:--------------|:--------------|:--------------|:--------------|:---------------|:----------------|:----------------|:--------------|:--------------|--------------------:|----------:|
+| Z-score (no model)                           |       3 | 0.579 ± 0.000 | 0.112 ± 0.000 | 0.090 ± 0.000 | 0.108 ± 0.000 | 0.192 ± 0.000 | 0.373 ± 0.000  | 0.683 ± 0.000   | 41.563 ± 0.000  | 0.610 ± 0.000 | 0.930 ± 0.000 |                 0   |         0 |
+| Persistence (no model)                       |       3 | 0.732 ± 0.000 | 0.145 ± 0.000 | 0.121 ± 0.000 | 0.739 ± 0.000 | 0.067 ± 0.000 | 0.567 ± 0.000  | 1.028 ± 0.000   | 66.897 ± 0.000  | 0.833 ± 0.000 | 0.960 ± 0.000 |                 0   |         0 |
+| Isolation Forest (central)                   |       3 | 0.759 ± 0.007 | 0.108 ± 0.018 | 0.082 ± 0.015 | 0.202 ± 0.061 | 0.068 ± 0.008 | 0.312 ± 0.028  | 5.601 ± 0.756   | 68.462 ± 10.720 | –             | –             |                 0   |         1 |
+| MLP-forecaster + FedAvg                      |       3 | 0.849 ± 0.003 | 0.414 ± 0.001 | 0.439 ± 0.014 | 0.533 ± 0.038 | 0.389 ± 0.018 | 0.867 ± 0.016  | 2.196 ± 0.250   | 27.437 ± 1.102  | 0.920 ± 0.014 | 0.966 ± 0.006 |               437.7 |        22 |
+| GRU-forecaster + FedAvg                      |       3 | 0.877 ± 0.003 | 0.547 ± 0.017 | 0.521 ± 0.022 | 0.722 ± 0.029 | 0.441 ± 0.013 | 0.832 ± 0.011  | 1.564 ± 0.765   | 25.117 ± 0.409  | 0.960 ± 0.007 | 1.000 ± 0.000 |                81.6 |        55 |
+| GRU + FedPG (private output layer)           |       3 | 0.723 ± 0.007 | 0.331 ± 0.007 | 0.216 ± 0.011 | 0.243 ± 0.029 | 0.712 ± 0.005 | 0.928 ± 0.004  | 1.096 ± 0.388   | 11.981 ± 0.536  | 0.867 ± 0.019 | 0.992 ± 0.003 |                78.2 |        60 |
+| GRU + FedPG (private input & output weights) |       3 | 0.759 ± 0.005 | 0.375 ± 0.001 | 0.243 ± 0.025 | 0.318 ± 0.042 | 0.657 ± 0.053 | 0.887 ± 0.029  | 0.657 ± 0.023   | 15.838 ± 2.669  | 0.886 ± 0.003 | 0.993 ± 0.003 |                68.2 |        67 |
+| GRU local-only                               |       3 | 0.746 ± 0.005 | 0.345 ± 0.008 | 0.169 ± 0.040 | 0.214 ± 0.042 | 0.696 ± 0.008 | 0.922 ± 0.003  | 3.488 ± 4.398   | 13.964 ± 0.313  | 0.882 ± 0.003 | 0.991 ± 0.004 |                 0   |        67 |
+| USAD + FedAvg                                |       3 | 0.583 ± 0.009 | 0.127 ± 0.006 | 0.085 ± 0.013 | 0.108 ± 0.039 | 0.344 ± 0.123 | 0.511 ± 0.114  | 0.937 ± 0.622   | 32.759 ± 8.197  | 0.694 ± 0.019 | 0.937 ± 0.007 |             10092.7 |       160 |
+| GDN + FedAvg                                 |       3 | 0.799 ± 0.016 | 0.427 ± 0.009 | 0.415 ± 0.015 | 0.517 ± 0.003 | 0.423 ± 0.016 | 0.774 ± 0.004  | 3.577 ± 1.754   | 34.363 ± 4.260  | 0.843 ± 0.034 | 0.977 ± 0.000 |                 7.5 |        54 |
+| GDN + FedPG (private graph)                  |       3 | 0.696 ± 0.014 | 0.255 ± 0.017 | 0.170 ± 0.026 | 0.219 ± 0.092 | 0.558 ± 0.040 | 0.801 ± 0.045  | 4.913 ± 1.868   | 25.191 ± 2.887  | 0.829 ± 0.037 | 0.969 ± 0.011 |                 5.8 |        55 |
+| ST-GNN + FedAvg                              |       3 | 0.848 ± 0.005 | 0.421 ± 0.016 | 0.349 ± 0.049 | 0.826 ± 0.019 | 0.233 ± 0.040 | 0.638 ± 0.027  | 0.480 ± 0.041   | 45.981 ± 4.473  | 0.978 ± 0.002 | 0.982 ± 0.002 |                21.4 |       149 |
+| ST-GNN + FedProx                             |       3 | 0.819 ± 0.006 | 0.347 ± 0.012 | 0.267 ± 0.035 | 0.849 ± 0.026 | 0.168 ± 0.027 | 0.600 ± 0.034  | 0.385 ± 0.056   | 55.187 ± 4.094  | 0.967 ± 0.005 | 0.980 ± 0.000 |                21.4 |       147 |
+| ST-GNN + FedPG (private graph)               |       3 | 0.847 ± 0.002 | 0.407 ± 0.014 | 0.323 ± 0.036 | 0.825 ± 0.012 | 0.214 ± 0.028 | 0.622 ± 0.028  | 0.467 ± 0.024   | 48.079 ± 2.357  | 0.973 ± 0.003 | 0.987 ± 0.005 |                19.8 |       144 |
+| ST-GNN local-only                            |       3 | 0.848 ± 0.007 | 0.414 ± 0.018 | 0.321 ± 0.029 | 0.824 ± 0.015 | 0.216 ± 0.025 | 0.597 ± 0.033  | 0.500 ± 0.025   | 44.978 ± 1.834  | 0.967 ± 0.008 | 0.981 ± 0.003 |                 0   |       146 |
+| GRU-PG model + FedAvg                        |       3 | 0.831 ± 0.000 | 0.304 ± 0.007 | 0.210 ± 0.005 | 0.763 ± 0.002 | 0.129 ± 0.006 | 0.690 ± 0.005  | 0.738 ± 0.141   | 58.519 ± 0.636  | 0.941 ± 0.007 | 0.988 ± 0.009 |                97.5 |       463 |
+| GRU-PG + FedPG (private sensor maps)         |       3 | 0.825 ± 0.002 | 0.273 ± 0.004 | 0.202 ± 0.005 | 0.724 ± 0.019 | 0.122 ± 0.003 | 0.702 ± 0.008  | 1.245 ± 0.224   | 59.892 ± 0.353  | 0.913 ± 0.015 | 0.979 ± 0.003 |                90.7 |       996 |
+| GRU-PG model local-only                      |       3 | 0.823 ± 0.001 | 0.283 ± 0.003 | 0.197 ± 0.000 | 0.694 ± 0.006 | 0.124 ± 0.001 | 0.659 ± 0.003  | 1.592 ± 0.067   | 57.452 ± 0.643  | 0.921 ± 0.022 | 0.979 ± 0.003 |                 0   |       675 |
+| GRU-PG model centralised (ref.)              |       3 | 0.861 ± 0.004 | 0.379 ± 0.025 | 0.246 ± 0.024 | 0.789 ± 0.024 | 0.151 ± 0.016 | 0.713 ± 0.003  | 0.654 ± 0.092   | 60.969 ± 1.473  | 0.906 ± 0.037 | 0.977 ± 0.003 |                16.2 |       639 |
+| USAD centralised (ref.)                      |       3 | 0.859 ± 0.006 | 0.506 ± 0.015 | 0.460 ± 0.034 | 0.681 ± 0.041 | 0.408 ± 0.016 | 0.758 ± 0.002  | 1.573 ± 0.676   | 38.342 ± 0.483  | 0.894 ± 0.025 | 0.996 ± 0.002 |              1682.1 |       256 |
+| GRU centralised (ref.)                       |       3 | 0.924 ± 0.002 | 0.614 ± 0.014 | 0.619 ± 0.014 | 0.786 ± 0.030 | 0.517 ± 0.009 | 0.889 ± 0.006  | 0.596 ± 0.088   | 20.883 ± 0.591  | 0.966 ± 0.006 | 1.000 ± 0.000 |                13.6 |        73 |
+| GDN centralised (ref.)                       |       3 | 0.809 ± 0.013 | 0.359 ± 0.035 | 0.357 ± 0.055 | 0.355 ± 0.087 | 0.424 ± 0.008 | 0.769 ± 0.025  | 3.812 ± 1.394   | 31.655 ± 1.661  | 0.900 ± 0.037 | 0.980 ± 0.009 |                 1.3 |        58 |
+| ST-GNN centralised (ref.)                    |       3 | 0.858 ± 0.001 | 0.440 ± 0.016 | 0.402 ± 0.025 | 0.782 ± 0.007 | 0.279 ± 0.025 | 0.671 ± 0.011  | 0.656 ± 0.162   | 42.771 ± 2.677  | 0.961 ± 0.009 | 0.987 ± 0.009 |                 3.6 |       150 |
+
+## hai_reference_metrics
+Reference-only metrics (oracle threshold / point adjustment inflate scores; not used for claims).
+| Method                                       |   seeds | best-F1 (oracle)   | PA-F1         |
+|:---------------------------------------------|--------:|:-------------------|:--------------|
+| Z-score (no model)                           |       3 | 0.191 ± 0.000      | 0.180 ± 0.000 |
+| Persistence (no model)                       |       3 | 0.200 ± 0.000      | 0.730 ± 0.000 |
+| Isolation Forest (central)                   |       3 | 0.198 ± 0.031      | 0.384 ± 0.061 |
+| MLP-forecaster + FedAvg                      |       3 | 0.486 ± 0.002      | 0.781 ± 0.019 |
+| GRU-forecaster + FedAvg                      |       3 | 0.611 ± 0.008      | 0.820 ± 0.017 |
+| GRU + FedPG (private output layer)           |       3 | 0.449 ± 0.003      | 0.322 ± 0.014 |
+| GRU + FedPG (private input & output weights) |       3 | 0.487 ± 0.006      | 0.371 ± 0.051 |
+| GRU local-only                               |       3 | 0.461 ± 0.010      | 0.267 ± 0.048 |
+| USAD + FedAvg                                |       3 | 0.204 ± 0.006      | 0.170 ± 0.037 |
+| GDN + FedAvg                                 |       3 | 0.514 ± 0.008      | 0.678 ± 0.027 |
+| GDN + FedPG (private graph)                  |       3 | 0.349 ± 0.022      | 0.292 ± 0.058 |
+| ST-GNN + FedAvg                              |       3 | 0.489 ± 0.016      | 0.759 ± 0.019 |
+| ST-GNN + FedProx                             |       3 | 0.426 ± 0.015      | 0.739 ± 0.034 |
+| ST-GNN + FedPG (private graph)               |       3 | 0.475 ± 0.017      | 0.748 ± 0.025 |
+| ST-GNN local-only                            |       3 | 0.486 ± 0.021      | 0.717 ± 0.031 |
+| GRU-PG model + FedAvg                        |       3 | 0.350 ± 0.012      | 0.799 ± 0.000 |
+| GRU-PG + FedPG (private sensor maps)         |       3 | 0.308 ± 0.008      | 0.806 ± 0.008 |
+| GRU-PG model local-only                      |       3 | 0.331 ± 0.005      | 0.760 ± 0.002 |
+| GRU-PG model centralised (ref.)              |       3 | 0.426 ± 0.027      | 0.820 ± 0.003 |
+| USAD centralised (ref.)                      |       3 | 0.615 ± 0.017      | 0.756 ± 0.047 |
+| GRU centralised (ref.)                       |       3 | 0.660 ± 0.018      | 0.871 ± 0.017 |
+| GDN centralised (ref.)                       |       3 | 0.429 ± 0.042      | 0.584 ± 0.072 |
+| ST-GNN centralised (ref.)                    |       3 | 0.499 ± 0.015      | 0.776 ± 0.005 |
+
+## hai_significance_aucpr
+Paired tests on AUC-PR.
+| vs                                           |   Δ (ST-GNN FedPG − other) |   paired t-test p (seeds) |   Wilcoxon p (seed×client, indicative) |   n seeds |
+|:---------------------------------------------|---------------------------:|--------------------------:|---------------------------------------:|----------:|
+| GDN centralised (ref.)                       |                     0.0472 |                  0.254    |                               0.00769  |         3 |
+| GDN + FedAvg                                 |                    -0.0207 |                  0.0682   |                               0.212    |         3 |
+| GDN + FedPG (private graph)                  |                     0.152  |                  0.018    |                               7.63e-06 |         3 |
+| GRU centralised (ref.)                       |                    -0.2069 |                  0.00845  |                               7.63e-06 |         3 |
+| GRU-forecaster + FedAvg                      |                    -0.1404 |                  0.000459 |                               7.63e-06 |         3 |
+| GRU + FedPG (private input & output weights) |                     0.0315 |                  0.0902   |                               0.551    |         3 |
+| GRU + FedPG (private output layer)           |                     0.0754 |                  0.0149   |                               0.0104   |         3 |
+| GRU local-only                               |                     0.062  |                  0.00969  |                               0.0237   |         3 |
+| GRU-PG model centralised (ref.)              |                     0.028  |                  0.33     |                               0.0304   |         3 |
+| GRU-PG model + FedAvg                        |                     0.1029 |                  0.00309  |                               7.63e-06 |         3 |
+| GRU-PG + FedPG (private sensor maps)         |                     0.1336 |                  0.00311  |                               7.63e-06 |         3 |
+| GRU-PG model local-only                      |                     0.1237 |                  0.00408  |                               7.63e-06 |         3 |
+| Isolation Forest (central)                   |                     0.2988 |                  0.000915 |                               7.63e-06 |         3 |
+| MLP-forecaster + FedAvg                      |                    -0.0078 |                  0.534    |                               0.265    |         3 |
+| Persistence (no model)                       |                     0.2621 |                  0.00152  |                               7.63e-06 |         3 |
+| ST-GNN centralised (ref.)                    |                    -0.0329 |                  0.00454  |                               2.29e-05 |         3 |
+| ST-GNN + FedAvg                              |                    -0.0138 |                  0.0189   |                               0.0342   |         3 |
+| ST-GNN + FedProx                             |                     0.0592 |                  0.0108   |                               2.29e-05 |         3 |
+| ST-GNN local-only                            |                    -0.0073 |                  0.54     |                               0.766    |         3 |
+| USAD centralised (ref.)                      |                    -0.0995 |                  0.00351  |                               1.53e-05 |         3 |
+| USAD + FedAvg                                |                     0.2801 |                  0.00258  |                               7.63e-06 |         3 |
+| Z-score (no model)                           |                     0.2946 |                  0.0012   |                               7.63e-06 |         3 |
+
+## hai_significance_aucroc
+Paired tests on AUC-ROC.
+| vs                                           |   Δ (ST-GNN FedPG − other) |   paired t-test p (seeds) |   Wilcoxon p (seed×client, indicative) |   n seeds |
+|:---------------------------------------------|---------------------------:|--------------------------:|---------------------------------------:|----------:|
+| GDN centralised (ref.)                       |                     0.0375 |                  0.0444   |                               1.53e-05 |         3 |
+| GDN + FedAvg                                 |                     0.0474 |                  0.0456   |                               1.53e-05 |         3 |
+| GDN + FedPG (private graph)                  |                     0.1504 |                  0.00525  |                               7.63e-06 |         3 |
+| GRU centralised (ref.)                       |                    -0.0771 |                  0.000748 |                               7.63e-06 |         3 |
+| GRU-forecaster + FedAvg                      |                    -0.0299 |                  0.000691 |                               7.63e-06 |         3 |
+| GRU + FedPG (private input & output weights) |                     0.0878 |                  0.00046  |                               0.000145 |         3 |
+| GRU + FedPG (private output layer)           |                     0.1238 |                  0.00113  |                               0.000107 |         3 |
+| GRU local-only                               |                     0.1009 |                  0.00119  |                               3.81e-05 |         3 |
+| GRU-PG model centralised (ref.)              |                    -0.0137 |                  0.0605   |                               5.34e-05 |         3 |
+| GRU-PG model + FedAvg                        |                     0.0155 |                  0.0112   |                               0.000107 |         3 |
+| GRU-PG + FedPG (private sensor maps)         |                     0.0218 |                  0.018    |                               7.63e-06 |         3 |
+| GRU-PG model local-only                      |                     0.0237 |                  0.01     |                               0.000107 |         3 |
+| Isolation Forest (central)                   |                     0.0883 |                  0.0029   |                               7.63e-06 |         3 |
+| MLP-forecaster + FedAvg                      |                    -0.0025 |                  0.0791   |                               0.325    |         3 |
+| Persistence (no model)                       |                     0.1143 |                  0.000201 |                               7.63e-06 |         3 |
+| ST-GNN centralised (ref.)                    |                    -0.0117 |                  0.0265   |                               7.63e-06 |         3 |
+| ST-GNN + FedAvg                              |                    -0.0011 |                  0.659    |                               0.58     |         3 |
+| ST-GNN + FedProx                             |                     0.0278 |                  0.0106   |                               1.53e-05 |         3 |
+| ST-GNN local-only                            |                    -0.0014 |                  0.809    |                               0.865    |         3 |
+| USAD centralised (ref.)                      |                    -0.0125 |                  0.0448   |                               0.0304   |         3 |
+| USAD + FedAvg                                |                     0.2641 |                  0.000815 |                               7.63e-06 |         3 |
+| Z-score (no model)                           |                     0.2674 |                  3.68e-05 |                               7.63e-06 |         3 |
+
+## hai_significance_localisation
+Per-event localisation comparison.
+| vs                                           |   AC@1 ST-GNN FedPG |   AC@1 other |   Wilcoxon p (50 events) |
+|:---------------------------------------------|--------------------:|-------------:|-------------------------:|
+| GDN centralised (ref.)                       |               0.973 |        0.9   |                 0.00131  |
+| GDN + FedAvg                                 |               0.973 |        0.843 |                 4.57e-06 |
+| GDN + FedPG (private graph)                  |               0.973 |        0.829 |                 8.83e-06 |
+| GRU centralised (ref.)                       |               0.973 |        0.966 |                 0.284    |
+| GRU-forecaster + FedAvg                      |               0.973 |        0.96  |                 0.573    |
+| GRU + FedPG (private input & output weights) |               0.973 |        0.886 |                 0.00573  |
+| GRU + FedPG (private output layer)           |               0.973 |        0.867 |                 2.73e-05 |
+| GRU local-only                               |               0.973 |        0.882 |                 0.00266  |
+| GRU-PG model centralised (ref.)              |               0.973 |        0.906 |                 0.0044   |
+| GRU-PG model + FedAvg                        |               0.973 |        0.941 |                 0.0348   |
+| GRU-PG + FedPG (private sensor maps)         |               0.973 |        0.913 |                 0.0143   |
+| GRU-PG model local-only                      |               0.973 |        0.921 |                 0.000927 |
+| MLP-forecaster + FedAvg                      |               0.973 |        0.92  |                 0.038    |
+| Persistence (no model)                       |               0.973 |        0.833 |                 0.00951  |
+| ST-GNN centralised (ref.)                    |               0.973 |        0.961 |                 0.172    |
+| ST-GNN + FedAvg                              |               0.973 |        0.978 |                 0.357    |
+| ST-GNN + FedProx                             |               0.973 |        0.967 |                 0.786    |
+| ST-GNN local-only                            |               0.973 |        0.967 |                 0.269    |
+| USAD centralised (ref.)                      |               0.973 |        0.894 |                 0.00131  |
+| USAD + FedAvg                                |               0.973 |        0.694 |                 2.64e-07 |
+| Z-score (no model)                           |               0.973 |        0.61  |                 1.77e-07 |
+
+## hai_localisation
+Process-level root-cause localisation on the 50 HAI 21.03 test attacks.
+| Method                                       | AC@1          | AC@2          | AC@1 raw-error scoring   |
+|:---------------------------------------------|:--------------|:--------------|:-------------------------|
+| GDN centralised (ref.)                       | 0.900 ± 0.037 | 0.980 ± 0.009 | 0.880 ± 0.028            |
+| GDN + FedAvg                                 | 0.843 ± 0.034 | 0.977 ± 0.000 | 0.873 ± 0.057            |
+| GDN + FedPG (private graph)                  | 0.829 ± 0.037 | 0.969 ± 0.011 | 0.868 ± 0.061            |
+| GRU centralised (ref.)                       | 0.966 ± 0.006 | 1.000 ± 0.000 | 0.913 ± 0.009            |
+| GRU-forecaster + FedAvg                      | 0.960 ± 0.007 | 1.000 ± 0.000 | 0.980 ± 0.000            |
+| GRU + FedPG (private input & output weights) | 0.886 ± 0.003 | 0.993 ± 0.003 | 0.932 ± 0.002            |
+| GRU + FedPG (private output layer)           | 0.867 ± 0.019 | 0.992 ± 0.003 | 0.936 ± 0.002            |
+| GRU local-only                               | 0.882 ± 0.003 | 0.991 ± 0.004 | 0.937 ± 0.000            |
+| GRU-PG model centralised (ref.)              | 0.906 ± 0.037 | 0.977 ± 0.003 | 0.620 ± 0.033            |
+| GRU-PG model + FedAvg                        | 0.941 ± 0.007 | 0.988 ± 0.009 | 0.580 ± 0.016            |
+| GRU-PG + FedPG (private sensor maps)         | 0.913 ± 0.015 | 0.979 ± 0.003 | 0.574 ± 0.011            |
+| GRU-PG model local-only                      | 0.921 ± 0.022 | 0.979 ± 0.003 | 0.561 ± 0.012            |
+| MLP-forecaster + FedAvg                      | 0.920 ± 0.014 | 0.966 ± 0.006 | 0.967 ± 0.009            |
+| Persistence (no model)                       | 0.833 ± 0.000 | 0.960 ± 0.000 | 0.500 ± 0.000            |
+| ST-GNN centralised (ref.)                    | 0.961 ± 0.009 | 0.987 ± 0.009 | 0.673 ± 0.041            |
+| ST-GNN + FedAvg                              | 0.978 ± 0.002 | 0.982 ± 0.002 | 0.680 ± 0.028            |
+| ST-GNN + FedPG (private graph)               | 0.973 ± 0.003 | 0.987 ± 0.005 | 0.681 ± 0.058            |
+| ST-GNN + FedProx                             | 0.967 ± 0.005 | 0.980 ± 0.000 | 0.700 ± 0.016            |
+| ST-GNN local-only                            | 0.967 ± 0.008 | 0.981 ± 0.003 | 0.696 ± 0.009            |
+| USAD centralised (ref.)                      | 0.894 ± 0.025 | 0.996 ± 0.002 | 0.973 ± 0.009            |
+| USAD + FedAvg                                | 0.694 ± 0.019 | 0.937 ± 0.007 | 0.920 ± 0.000            |
+| Z-score (no model)                           | 0.610 ± 0.000 | 0.930 ± 0.000 | 0.920 ± 0.000            |
+| Random ranking (expected)                    | 0.320         | –             | –                        |
+| Always most-attacked process (P1)            | 0.680         | –             | –                        |
+
+## hai_ablation
+Ablations of ST-GNN + FedPG (mean ± std over seeds).
+| Variant                                          |   seeds | AUC-ROC       | AUC-PR        | Event recall   | AC@1          |
+|:-------------------------------------------------|--------:|:--------------|:--------------|:---------------|:--------------|
+| FedPG ST-GNN (full)                              |       3 | 0.847 ± 0.002 | 0.407 ± 0.014 | 0.622 ± 0.028  | 0.973 ± 0.003 |
+| − score smoothing (k=1)                          |       3 | 0.838 ± 0.003 | 0.275 ± 0.018 | 0.596 ± 0.030  | 0.973 ± 0.003 |
+| − robust error normalisation (raw |e|)           |       3 | 0.762 ± 0.010 | 0.282 ± 0.010 | 0.774 ± 0.031  | 0.681 ± 0.058 |
+| − conv temporal encoder (linear, GDN-style)      |       3 | 0.845 ± 0.010 | 0.447 ± 0.009 | 0.672 ± 0.008  | 0.922 ± 0.026 |
+| − graph message passing                          |       3 | 0.827 ± 0.002 | 0.342 ± 0.011 | 0.629 ± 0.025  | 0.949 ± 0.004 |
+| − residual (delta) forecasting                   |       3 | 0.823 ± 0.009 | 0.361 ± 0.011 | 0.627 ± 0.022  | 0.882 ± 0.020 |
+| − private graph (all parameters shared = FedAvg) |       3 | 0.848 ± 0.005 | 0.421 ± 0.016 | 0.638 ± 0.027  | 0.978 ± 0.002 |
+
+## hai_robust_AUC-PR
+AUC-PR of FedPG with 1 of 6 clients Byzantine (client 6), evaluated on the 5 benign clients.
+| attack   | fedavg        | median        | trimmed_mean   | multikrum     |
+|:---------|:--------------|:--------------|:---------------|:--------------|
+| none     | 0.401 ± 0.014 | 0.397 ± 0.025 | 0.402 ± 0.018  | 0.395 ± 0.019 |
+| signflip | 0.266 ± 0.026 | 0.398 ± 0.025 | 0.401 ± 0.023  | 0.404 ± 0.016 |
+| gaussian | 0.407 ± 0.027 | 0.403 ± 0.020 | 0.403 ± 0.024  | 0.409 ± 0.023 |
+| alie     | 0.438 ± 0.005 | 0.439 ± 0.007 | 0.446 ± 0.006  | 0.448 ± 0.006 |
+
+## hai_robust_AUC-ROC
+AUC-ROC of FedPG with 1 of 6 clients Byzantine (client 6), evaluated on the 5 benign clients.
+| attack   | fedavg        | median        | trimmed_mean   | multikrum     |
+|:---------|:--------------|:--------------|:---------------|:--------------|
+| none     | 0.844 ± 0.002 | 0.844 ± 0.006 | 0.845 ± 0.005  | 0.843 ± 0.003 |
+| signflip | 0.765 ± 0.005 | 0.844 ± 0.007 | 0.846 ± 0.005  | 0.845 ± 0.002 |
+| gaussian | 0.848 ± 0.003 | 0.846 ± 0.006 | 0.847 ± 0.005  | 0.849 ± 0.004 |
+| alie     | 0.849 ± 0.001 | 0.851 ± 0.002 | 0.852 ± 0.001  | 0.851 ± 0.002 |
+
+## hai_robust_ACat1
+AC@1 of FedPG with 1 of 6 clients Byzantine (client 6), evaluated on the 5 benign clients.
+| attack   | fedavg        | median        | trimmed_mean   | multikrum     |
+|:---------|:--------------|:--------------|:---------------|:--------------|
+| none     | 0.972 ± 0.003 | 0.977 ± 0.004 | 0.976 ± 0.003  | 0.973 ± 0.004 |
+| signflip | 0.807 ± 0.019 | 0.979 ± 0.002 | 0.977 ± 0.002  | 0.975 ± 0.005 |
+| gaussian | 0.959 ± 0.022 | 0.972 ± 0.006 | 0.968 ± 0.009  | 0.977 ± 0.005 |
+| alie     | 0.947 ± 0.010 | 0.972 ± 0.007 | 0.964 ± 0.007  | 0.965 ± 0.009 |
+
+## hai_robust_2attackers_AUC-PR
+AUC-PR of FedPG with 2 of 6 clients Byzantine (clients 5-6), evaluated on the 4 benign clients.
+| attack   | fedavg        | median        | trimmed_mean   | multikrum     |
+|:---------|:--------------|:--------------|:---------------|:--------------|
+| none     | 0.398 ± 0.014 | 0.391 ± 0.026 | –              | 0.390 ± 0.031 |
+| signflip | 0.244 ± 0.023 | 0.396 ± 0.038 | 0.396 ± 0.038  | 0.390 ± 0.031 |
+| alie     | 0.458 ± 0.013 | 0.462 ± 0.015 | 0.462 ± 0.015  | 0.442 ± 0.001 |
+
+## hai_robust_2attackers_AUC-ROC
+AUC-ROC of FedPG with 2 of 6 clients Byzantine (clients 5-6), evaluated on the 4 benign clients.
+| attack   | fedavg        | median        | trimmed_mean   | multikrum     |
+|:---------|:--------------|:--------------|:---------------|:--------------|
+| none     | 0.842 ± 0.002 | 0.840 ± 0.007 | –              | 0.840 ± 0.006 |
+| signflip | 0.700 ± 0.035 | 0.845 ± 0.009 | 0.845 ± 0.009  | 0.840 ± 0.006 |
+| alie     | 0.844 ± 0.005 | 0.846 ± 0.007 | 0.846 ± 0.007  | 0.839 ± 0.001 |
+
+## hai_robust_2attackers_ACat1
+AC@1 of FedPG with 2 of 6 clients Byzantine (clients 5-6), evaluated on the 4 benign clients.
+| attack   | fedavg        | median        | trimmed_mean   | multikrum     |
+|:---------|:--------------|:--------------|:---------------|:--------------|
+| none     | 0.973 ± 0.005 | 0.977 ± 0.005 | –              | 0.975 ± 0.000 |
+| signflip | 0.757 ± 0.080 | 0.973 ± 0.006 | 0.973 ± 0.006  | 0.975 ± 0.000 |
+| alie     | 0.938 ± 0.024 | 0.940 ± 0.029 | 0.940 ± 0.029  | 0.942 ± 0.002 |
+
+## topology_leakage
+Honest-but-curious server: within-process ranking AUC of the 45 cross-device control-loop pairs (HAI P1-PC/LC/FC/TC, P2-SC, P3-LC) among 482 same-process pairs, from cosine similarity of per-sensor parameter vectors. 0.5 = no information beyond public tag names.
+| Model / protocol                             |   seeds | Sensor-indexed params uploaded   | Server loop-AUC (leaked)   | Kept-private loop-AUC (protected)   |   Name-only attacker | Site data |corr| loop-AUC (ref.)   | Detection AUC-PR   |
+|:---------------------------------------------|--------:|:---------------------------------|:---------------------------|:------------------------------------|---------------------:|:-----------------------------------|:-------------------|
+| ST-GNN + FedAvg                              |       3 | node_emb                         | 0.573 ± 0.007              | n/a (not uploaded)                  |                  0.5 | 0.671 ± 0.000                      | 0.421 ± 0.016      |
+| ST-GNN + FedPG (private graph)               |       3 | none                             | n/a (not uploaded)         | 0.562 ± 0.036                       |                  0.5 | 0.671 ± 0.000                      | 0.407 ± 0.014      |
+| GRU-PG model + FedAvg                        |       3 | node_in, node_out                | 0.542 ± 0.038              | n/a (not uploaded)                  |                  0.5 | 0.671 ± 0.000                      | 0.304 ± 0.007      |
+| GRU-PG + FedPG (private sensor maps)         |       3 | none                             | n/a (not uploaded)         | 0.542 ± 0.034                       |                  0.5 | 0.671 ± 0.000                      | 0.273 ± 0.004      |
+| GRU-forecaster + FedAvg                      |       3 | gru.weight_ih_l0, head           | 0.674 ± 0.027              | n/a (not uploaded)                  |                  0.5 | 0.671 ± 0.000                      | 0.547 ± 0.017      |
+| GRU + FedPG (private output layer)           |       3 | gru.weight_ih_l0                 | 0.540 ± 0.038              | 0.700 ± 0.004                       |                  0.5 | 0.671 ± 0.000                      | 0.331 ± 0.007      |
+| GRU + FedPG (private input & output weights) |       3 | none                             | n/a (not uploaded)         | 0.608 ± 0.003                       |                  0.5 | 0.671 ± 0.000                      | 0.375 ± 0.001      |
+| MLP-forecaster + FedAvg                      |       3 | net.1, net.6                     | 0.672 ± 0.017              | n/a (not uploaded)                  |                  0.5 | 0.671 ± 0.000                      | 0.414 ± 0.001      |
+
+## topology_leakage_components
+Leakage per uploaded sensor-indexed block (FedAvg; std over seed × client). A server can pick the most informative block, so the maximum per model is the relevant leakage.
+| Model / protocol                   | Uploaded block used by the server              | loop-AUC      |   n (seed × client) |
+|:-----------------------------------|:-----------------------------------------------|:--------------|--------------------:|
+| ST-GNN + FedAvg                    | node_emb                                       | 0.573 ± 0.008 |                  18 |
+| GRU-PG model + FedAvg              | node_in (input map)                            | 0.537 ± 0.040 |                  18 |
+| GRU-PG model + FedAvg              | node_out (output map)                          | 0.552 ± 0.028 |                  18 |
+| GRU-forecaster + FedAvg            | gru.weight_ih_l0 (input weights)               | 0.557 ± 0.055 |                  18 |
+| GRU-forecaster + FedAvg            | head (output layer)                            | 0.748 ± 0.009 |                  18 |
+| GRU + FedPG (private output layer) | gru.weight_ih_l0 (input weights; head private) | 0.540 ± 0.041 |                  18 |
+| MLP-forecaster + FedAvg            | net.1 (input layer, all time steps)            | 0.670 ± 0.041 |                  18 |
+| MLP-forecaster + FedAvg            | net.6 (output layer)                           | 0.704 ± 0.032 |                  18 |
+
+## hai_tuned
+Validation-tuned configurations (selection by best validation MSE on seed 0; test never used for selection).
+| Method (validation-tuned)                             | config                                                                              |   seeds | AUC-ROC       | AUC-PR        | F1@τ          | Prec@τ        | Rec@τ         | Event recall   | FA episodes/h   | Delay (s)       | AC@1          | AC@2          |
+|:------------------------------------------------------|:------------------------------------------------------------------------------------|--------:|:--------------|:--------------|:--------------|:--------------|:--------------|:---------------|:----------------|:----------------|:--------------|:--------------|
+| GRU + FedAvg                                          | {'lr': 0.001, 'window': 60, 'model_kw.hidden': 128}                                 |       3 | 0.877 ± 0.003 | 0.547 ± 0.017 | 0.521 ± 0.022 | 0.722 ± 0.029 | 0.441 ± 0.013 | 0.832 ± 0.011  | 1.564 ± 0.765   | 25.117 ± 0.409  | 0.960 ± 0.007 | 1.000 ± 0.000 |
+| GRU + FedPG (private input & output weights)          | {'lr': 0.001, 'window': 30, 'model_kw.hidden': 256}                                 |       3 | 0.784 ± 0.007 | 0.407 ± 0.009 | 0.307 ± 0.019 | 0.409 ± 0.040 | 0.587 ± 0.005 | 0.850 ± 0.010  | 1.168 ± 0.351   | 19.421 ± 1.030  | 0.894 ± 0.004 | 1.000 ± 0.000 |
+| GRU + FedPG (private output layer)                    | {'lr': 0.001, 'window': 30, 'model_kw.hidden': 256}                                 |       3 | 0.735 ± 0.009 | 0.346 ± 0.014 | 0.234 ± 0.042 | 0.262 ± 0.072 | 0.666 ± 0.036 | 0.913 ± 0.020  | 2.749 ± 1.739   | 14.169 ± 1.510  | 0.864 ± 0.013 | 0.996 ± 0.002 |
+| GRU local-only                                        | {'lr': 0.001, 'window': 60, 'model_kw.hidden': 256}                                 |       3 | 0.745 ± 0.008 | 0.348 ± 0.006 | 0.145 ± 0.002 | 0.182 ± 0.001 | 0.683 ± 0.021 | 0.913 ± 0.014  | 6.073 ± 3.932   | 14.463 ± 0.928  | 0.882 ± 0.007 | 0.991 ± 0.003 |
+| GDN + FedAvg                                          | {'lr': 0.003, 'window': 60, 'model_kw.topk': 10}                                    |       3 | 0.751 ± 0.015 | 0.284 ± 0.031 | 0.253 ± 0.080 | 0.392 ± 0.192 | 0.406 ± 0.197 | 0.681 ± 0.137  | 5.209 ± 4.545   | 37.418 ± 13.354 | 0.832 ± 0.006 | 0.987 ± 0.007 |
+| ST-GNN + FedAvg                                       | {'lr': 0.003, 'window': 30, 'model_kw.temporal': 'conv'}                            |       3 | 0.849 ± 0.002 | 0.422 ± 0.006 | 0.370 ± 0.011 | 0.818 ± 0.005 | 0.249 ± 0.009 | 0.660 ± 0.015  | 0.561 ± 0.074   | 38.623 ± 1.580  | 0.977 ± 0.005 | 0.987 ± 0.009 |
+| ST-GNN + FedPG                                        | {'lr': 0.003, 'window': 30, 'model_kw.temporal': 'conv'}                            |       3 | 0.838 ± 0.005 | 0.404 ± 0.003 | 0.337 ± 0.012 | 0.824 ± 0.020 | 0.225 ± 0.006 | 0.618 ± 0.008  | 0.539 ± 0.079   | 38.482 ± 2.232  | 0.952 ± 0.003 | 0.988 ± 0.007 |
+| Hybrid ST-GNN-GRU + FedAvg                            | {'lr': 0.003, 'window': 30, 'model_kw.temporal': 'conv', 'model_kw.residual': True} |       3 | 0.862 ± 0.003 | 0.470 ± 0.007 | 0.446 ± 0.001 | 0.815 ± 0.008 | 0.312 ± 0.001 | 0.686 ± 0.003  | 0.492 ± 0.067   | 36.184 ± 0.520  | 0.940 ± 0.008 | 0.989 ± 0.011 |
+| Hybrid ST-GNN-GRU + FedPG (private node_emb, node_in) | {'lr': 0.003, 'window': 30, 'model_kw.temporal': 'conv', 'model_kw.residual': True} |       3 | 0.836 ± 0.006 | 0.439 ± 0.012 | 0.424 ± 0.014 | 0.756 ± 0.047 | 0.311 ± 0.004 | 0.679 ± 0.006  | 1.761 ± 0.776   | 35.131 ± 0.210  | 0.906 ± 0.019 | 0.970 ± 0.011 |
+| Hybrid ST-GNN-GRU local-only                          | {'lr': 0.003, 'window': 30, 'model_kw.temporal': 'conv', 'model_kw.residual': True} |       3 | 0.844 ± 0.001 | 0.448 ± 0.003 | 0.399 ± 0.019 | 0.751 ± 0.009 | 0.301 ± 0.008 | 0.651 ± 0.008  | 1.749 ± 0.368   | 35.205 ± 0.963  | 0.903 ± 0.015 | 0.971 ± 0.011 |
+
+## tuning_search
+Hyper-parameter search (seed 0, validation MSE only).
+| family         | tag                                           |   best_val_loss |   best_round |
+|:---------------|:----------------------------------------------|----------------:|-------------:|
+| gdn_fedavg     | lr0.003_window60_topk10                       |       0.337932  |           19 |
+| gdn_fedavg     | lr0.003_window30_topk10                       |       0.339965  |           20 |
+| gdn_fedavg     | lr0.001_window30_topk10                       |       0.354731  |           20 |
+| gdn_fedavg     | lr0.003_window30_topk15                       |       0.355358  |           19 |
+| gdn_fedavg     | lr0.001_window30_topk15                       |       0.36862   |           20 |
+| gdn_fedavg     | lr0.003_window60_topk15                       |       0.369546  |           18 |
+| gdn_fedavg     | lr0.001_window60_topk15                       |       0.37544   |           20 |
+| gdn_fedavg     | lr0.001_window60_topk10                       |       0.379248  |           13 |
+| gru_fedavg     | lr0.001_window60_hidden128                    |       0.0900432 |           20 |
+| gru_fedavg     | lr0.001_window60_hidden256                    |       0.0902106 |           20 |
+| gru_fedavg     | lr0.001_window30_hidden256                    |       0.0902668 |           20 |
+| gru_fedavg     | lr0.001_window30_hidden128                    |       0.0902672 |           20 |
+| gru_fedavg     | lr0.003_window60_hidden128                    |       0.0936452 |           20 |
+| gru_fedavg     | lr0.003_window30_hidden128                    |       0.0947424 |           20 |
+| gru_fedavg     | lr0.003_window60_hidden256                    |       0.0972142 |           20 |
+| gru_fedavg     | lr0.003_window30_hidden256                    |       0.0999711 |           20 |
+| gru_fedpg_full | lr0.001_window30_hidden256                    |       0.124449  |            6 |
+| gru_fedpg_full | lr0.001_window60_hidden256                    |       0.124936  |            8 |
+| gru_fedpg_full | lr0.001_window30_hidden128                    |       0.135712  |           13 |
+| gru_fedpg_full | lr0.001_window60_hidden128                    |       0.136344  |           14 |
+| gru_fedpg_full | lr0.003_window30_hidden128                    |       0.141646  |            8 |
+| gru_fedpg_full | lr0.003_window60_hidden128                    |       0.141894  |            7 |
+| gru_fedpg_full | lr0.003_window60_hidden256                    |       0.146131  |            4 |
+| gru_fedpg_full | lr0.003_window30_hidden256                    |       0.147776  |            4 |
+| gru_local      | lr0.001_window60_hidden256                    |       0.149482  |          nan |
+| gru_local      | lr0.001_window30_hidden256                    |       0.149773  |          nan |
+| gru_local      | lr0.001_window30_hidden128                    |       0.16052   |          nan |
+| gru_local      | lr0.003_window30_hidden256                    |       0.160593  |          nan |
+| gru_local      | lr0.001_window60_hidden128                    |       0.160638  |          nan |
+| gru_local      | lr0.003_window60_hidden256                    |       0.161211  |          nan |
+| gru_local      | lr0.003_window60_hidden128                    |       0.164303  |          nan |
+| gru_local      | lr0.003_window30_hidden128                    |       0.167584  |          nan |
+| hybrid_fedpg   | lr0.003_window30_temporalconv_residualTrue    |       0.0752174 |           19 |
+| hybrid_fedpg   | lr0.003_window30_temporallinear_residualTrue  |       0.0757897 |           19 |
+| hybrid_fedpg   | lr0.003_window60_temporalconv_residualTrue    |       0.07584   |           18 |
+| hybrid_fedpg   | lr0.003_window60_temporalconv_residualFalse   |       0.0759098 |           15 |
+| hybrid_fedpg   | lr0.003_window60_temporallinear_residualTrue  |       0.0760878 |           17 |
+| hybrid_fedpg   | lr0.001_window30_temporalconv_residualTrue    |       0.0762412 |           20 |
+| hybrid_fedpg   | lr0.003_window30_temporalconv_residualFalse   |       0.0765475 |           18 |
+| hybrid_fedpg   | lr0.003_window60_temporallinear_residualFalse |       0.0766924 |           19 |
+| hybrid_fedpg   | lr0.001_window30_temporalconv_residualFalse   |       0.0768358 |           19 |
+| hybrid_fedpg   | lr0.001_window30_temporallinear_residualTrue  |       0.0769073 |           19 |
+| hybrid_fedpg   | lr0.001_window60_temporalconv_residualTrue    |       0.076988  |           20 |
+| hybrid_fedpg   | lr0.003_window30_temporallinear_residualFalse |       0.0770675 |           20 |
+| hybrid_fedpg   | lr0.001_window60_temporallinear_residualTrue  |       0.07711   |           20 |
+| hybrid_fedpg   | lr0.001_window60_temporalconv_residualFalse   |       0.0776068 |           19 |
+| hybrid_fedpg   | lr0.001_window30_temporallinear_residualFalse |       0.0793226 |           19 |
+| hybrid_fedpg   | lr0.001_window60_temporallinear_residualFalse |       0.079386  |           19 |
+| stgnn_fedpg    | lr0.003_window30_temporalconv                 |       0.0842741 |           20 |
+| stgnn_fedpg    | lr0.003_window60_temporalconv                 |       0.0843799 |           20 |
+| stgnn_fedpg    | lr0.001_window60_temporalconv                 |       0.0857984 |           18 |
+| stgnn_fedpg    | lr0.001_window30_temporalconv                 |       0.0863161 |           20 |
+| stgnn_fedpg    | lr0.003_window60_temporallinear               |       0.0864143 |           20 |
+| stgnn_fedpg    | lr0.003_window30_temporallinear               |       0.0865826 |           19 |
+| stgnn_fedpg    | lr0.001_window30_temporallinear               |       0.0887202 |           20 |
+| stgnn_fedpg    | lr0.001_window60_temporallinear               |       0.0889131 |           20 |
+
+## hai_tuned_significance
+Paired comparison of the tuned hybrid FedPG model.
+| Hybrid FedPG vs                              | metric       |       Δ |   paired t-test p (seeds) |   n |
+|:---------------------------------------------|:-------------|--------:|--------------------------:|----:|
+| GRU + FedAvg                                 | main.auc_pr  | -0.1078 |                  0.0215   |   3 |
+| GRU + FedAvg                                 | main.auc_roc | -0.0408 |                  0.0132   |   3 |
+| ST-GNN + FedPG                               | main.auc_pr  |  0.0353 |                  0.0397   |   3 |
+| ST-GNN + FedPG                               | main.auc_roc | -0.0022 |                  0.81     |   3 |
+| Hybrid ST-GNN-GRU + FedAvg                   | main.auc_pr  | -0.031  |                  0.0365   |   3 |
+| Hybrid ST-GNN-GRU + FedAvg                   | main.auc_roc | -0.0256 |                  0.0393   |   3 |
+| Hybrid ST-GNN-GRU local-only                 | main.auc_pr  | -0.0089 |                  0.426    |   3 |
+| Hybrid ST-GNN-GRU local-only                 | main.auc_roc | -0.0084 |                  0.241    |   3 |
+| GDN + FedAvg                                 | main.auc_pr  |  0.155  |                  0.0331   |   3 |
+| GDN + FedAvg                                 | main.auc_roc |  0.0849 |                  0.0259   |   3 |
+| GRU + FedPG (private input & output weights) | main.auc_pr  |  0.0325 |                  0.162    |   3 |
+| GRU + FedPG (private input & output weights) | main.auc_roc |  0.0519 |                  0.0317   |   3 |
+| GRU local-only                               | main.auc_pr  |  0.0911 |                  0.0022   |   3 |
+| GRU local-only                               | main.auc_roc |  0.0911 |                  0.000106 |   3 |
+
+## hai_communication
+Uplink compression of FedPG shared-parameter updates.
+| Uplink scheme         |   seeds |   Total uplink MB (6 clients, 20 rounds) | AUC-ROC       | AUC-PR        | AC@1          |
+|:----------------------|--------:|-----------------------------------------:|:--------------|:--------------|:--------------|
+| fp32 (no compression) |       3 |                                    19.76 | 0.847 ± 0.002 | 0.407 ± 0.014 | 0.973 ± 0.003 |
+| fedpg_int8            |       2 |                                     4.96 | 0.850 ± 0.004 | 0.418 ± 0.022 | 0.963 ± 0.003 |
+| fedpg_top10           |       2 |                                     3.95 | 0.847 ± 0.004 | 0.406 ± 0.012 | 0.968 ± 0.002 |
+| fedpg_top1            |       2 |                                     0.4  | 0.841 ± 0.010 | 0.388 ± 0.027 | 0.937 ± 0.020 |
+| fedpg_top1_noef       |       2 |                                     0.4  | 0.816 ± 0.006 | 0.249 ± 0.018 | 0.872 ± 0.012 |
+
+## edge_serialisation_audit
+Columns whose string format depends on the label (ML-EdgeIIoT-dataset.csv).
+| column            | normal_dominant_format   |   normal_share | attack_dominant_format   |   attack_share |   format_only_accuracy |
+|:------------------|:-------------------------|---------------:|:-------------------------|---------------:|-----------------------:|
+| dns.qry.name.len  | int                      |       0.998807 | float                    |       1        |               1        |
+| mqtt.conack.flags | int                      |       0.946957 | float                    |       1        |               1        |
+| mqtt.msg          | int                      |       0.948726 | float                    |       1        |               1        |
+| mqtt.protoname    | int                      |       0.948562 | float                    |       1        |               1        |
+| mqtt.topic        | int                      |       0.948726 | float                    |       1        |               1        |
+| tcp.options       | int                      |       0.895148 | text                     |       0.574776 |               0.948074 |
+
+## edge_leakage_effect
+Effect of the serialisation artifact (3 seeds).
+| Preprocessing             | Best single feature   | Best single-feature AUC   | Supervised MLP F1   | Supervised MLP AUC   | AE AUC-ROC    | AE AUC-PR     | AE F1         |
+|:--------------------------|:----------------------|:--------------------------|:--------------------|:---------------------|:--------------|:--------------|:--------------|
+| legacy (artifact present) | mqtt.topic_0.0        | 1.000 ± 0.000             | 1.000 ± 0.000       | 1.000 ± 0.000        | 0.998 ± 0.001 | 0.998 ± 0.001 | 0.999 ± 0.000 |
+| artifact fixed            | tcp.seq               | 0.656 ± 0.003             | 0.948 ± 0.000       | 0.907 ± 0.000        | 0.728 ± 0.007 | 0.944 ± 0.002 | 0.668 ± 0.001 |
+
+## edge_federated
+Federated AE on artifact-fixed Edge-IIoTset (5 clients, 3 seeds; threshold = 99th pct of each client's normal validation scores).
+| Partition   | Method          | auc_roc       | auc_pr        | f1            | precision     | recall        |
+|:------------|:----------------|:--------------|:--------------|:--------------|:--------------|:--------------|
+| -           | iforest_central | 0.509 ± 0.002 | 0.824 ± 0.001 | 0.000 ± 0.000 | 0.000 ± 0.000 | 0.000 ± 0.000 |
+| iid         | fedavg          | 0.713 ± 0.005 | 0.939 ± 0.001 | 0.651 ± 0.002 | 0.995 ± 0.001 | 0.483 ± 0.002 |
+| iid         | fedprox         | 0.713 ± 0.005 | 0.939 ± 0.001 | 0.651 ± 0.002 | 0.996 ± 0.001 | 0.483 ± 0.003 |
+| iid         | local           | 0.709 ± 0.003 | 0.938 ± 0.001 | 0.648 ± 0.007 | 0.995 ± 0.001 | 0.481 ± 0.007 |
+| iid         | central         | 0.732 ± 0.007 | 0.945 ± 0.001 | 0.668 ± 0.002 | 0.996 ± 0.000 | 0.502 ± 0.002 |
+| dirichlet   | fedavg          | 0.685 ± 0.028 | 0.921 ± 0.021 | 0.386 ± 0.267 | 0.928 ± 0.093 | 0.272 ± 0.197 |
+| dirichlet   | fedprox         | 0.685 ± 0.028 | 0.921 ± 0.021 | 0.386 ± 0.267 | 0.926 ± 0.096 | 0.272 ± 0.197 |
+| dirichlet   | local           | 0.662 ± 0.011 | 0.905 ± 0.006 | 0.256 ± 0.024 | 0.911 ± 0.068 | 0.170 ± 0.015 |
+
+## efficiency
+Measured on NVIDIA GeForce RTX 3060, batch 512, window as used in the experiments. FedPG uplink: gdn/stgnn private node embeddings, grufact private sensor maps, hybrid private node_* parameters, gru private input weights + output layer; '–' = no FedPG variant.
+| Model   |     Params |   Uplink MB/round (FedAvg) | Uplink MB/round (FedPG)   |   Window |   Train step ms BF16 |   Train step ms FP32 |   Peak VRAM MB BF16 |   GPU latency ms (1 window) |   CPU latency ms (1 window, 4 thr) |   GPU windows/s |
+|:--------|-----------:|---------------------------:|:--------------------------|---------:|---------------------:|---------------------:|--------------------:|----------------------------:|-----------------------------------:|----------------:|
+| mlp     |    956,217 |                      3.648 | –                         |       60 |                  2.2 |                  1.7 |                  45 |                        0.3  |                               0.19 |       4,674,732 |
+| gru     |    178,233 |                      0.68  | 0.568                     |       60 |                  6.2 |                 10   |                 365 |                        0.35 |                               3.86 |         417,040 |
+| usad    | 22,047,925 |                     84.106 | –                         |       60 |                 23   |                 38.8 |                 644 |                        1.1  |                               6.75 |         253,611 |
+| gdn     |     16,385 |                      0.063 | 0.049                     |       60 |                  7.3 |                  8.2 |                 323 |                        0.99 |                               0.45 |         252,829 |
+| stgnn   |     46,817 |                      0.179 | 0.165                     |       60 |                 21.1 |                 24.2 |                 466 |                        1.51 |                               1.07 |         108,975 |
+| grufact |    212,921 |                      0.812 | 0.756                     |       60 |                 66   |                 11.1 |                 315 |                        0.4  |                               3.7  |         279,990 |
+| hybrid  |    258,721 |                      0.987 | 0.945                     |       30 |                 46.8 |                 26.7 |                 419 |                        1.91 |                               3.05 |         112,187 |

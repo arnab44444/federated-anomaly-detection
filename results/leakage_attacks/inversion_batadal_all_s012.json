@@ -1,0 +1,511 @@
+[
+  {
+    "dataset": "batadal",
+    "config": "sanity:gru",
+    "cos": 0.9878712892532349,
+    "corr_of_corr": 0.7729211738452346,
+    "loop_auc_true_batch": 0.5537340619307832,
+    "loop_auc_reconstruction": 0.6064145148041001
+  },
+  {
+    "dataset": "batadal",
+    "config": "gru_fedavg",
+    "seed": 0,
+    "private": [],
+    "inv_auc": 0.6883817279188542,
+    "inv_cos": 0.5412216186523438,
+    "inv_clients": "even",
+    "jac_auc": 0.6982124361584342,
+    "jac_global_auc": 0.7036322725811636,
+    "inv_auc_clients": [
+      0.6341655059109254,
+      null,
+      0.7425979499267831,
+      null
+    ],
+    "jac_auc_clients": [
+      0.6927390263937998,
+      0.7222400800028572,
+      0.688203150112504,
+      0.6896674881245759
+    ]
+  },
+  {
+    "dataset": "batadal",
+    "config": "gru_fedavg",
+    "seed": 1,
+    "private": [],
+    "inv_auc": 0.6665952355441266,
+    "inv_cos": 0.5380120873451233,
+    "inv_clients": "even",
+    "jac_auc": 0.6762920104289438,
+    "jac_global_auc": 0.6981677917068466,
+    "inv_auc_clients": [
+      0.6880602878674238,
+      null,
+      0.6451301832208294,
+      null
+    ],
+    "jac_auc_clients": [
+      0.6633451194685525,
+      0.7098110646808814,
+      0.6689167470266796,
+      0.6630951105396621
+    ]
+  },
+  {
+    "dataset": "batadal",
+    "config": "gru_fedavg",
+    "seed": 2,
+    "private": [],
+    "inv_auc": 0.6886317368477446,
+    "inv_cos": 0.5231965780258179,
+    "inv_clients": "even",
+    "jac_auc": 0.7073199042822957,
+    "jac_global_auc": 0.7215971998999965,
+    "inv_auc_clients": [
+      0.6805957355619843,
+      null,
+      0.6966677381335048,
+      null
+    ],
+    "jac_auc_clients": [
+      0.6970963248687454,
+      0.7385263759419979,
+      0.6858816386299511,
+      0.7077752776884889
+    ]
+  },
+  {
+    "dataset": "batadal",
+    "config": "mlp_fedavg",
+    "seed": 0,
+    "private": [],
+    "inv_auc": 0.6738633522625808,
+    "inv_cos": 0.5805848836898804,
+    "inv_clients": "even",
+    "jac_auc": 0.7333297617772062,
+    "jac_global_auc": 0.7164541590771099,
+    "inv_auc_clients": [
+      0.662166505946641,
+      null,
+      0.6855601985785207,
+      null
+    ],
+    "jac_auc_clients": [
+      0.6995606985963784,
+      0.8374941962212936,
+      0.6834886960248581,
+      0.7127754562662952
+    ]
+  },
+  {
+    "dataset": "batadal",
+    "config": "mlp_fedavg",
+    "seed": 1,
+    "private": [],
+    "inv_auc": 0.594521232901175,
+    "inv_cos": 0.5803537964820862,
+    "inv_clients": "even",
+    "jac_auc": 0.7423479409978928,
+    "jac_global_auc": 0.7744919461409336,
+    "inv_auc_clients": [
+      0.600807171684703,
+      null,
+      0.588235294117647,
+      null
+    ],
+    "jac_auc_clients": [
+      0.696132004714454,
+      0.851244687310261,
+      0.6939533554769813,
+      0.7280617164898746
+    ]
+  },
+  {
+    "dataset": "batadal",
+    "config": "mlp_fedavg",
+    "seed": 2,
+    "private": [],
+    "inv_auc": 0.6239865709489625,
+    "inv_cos": 0.5818941593170166,
+    "inv_clients": "even",
+    "jac_auc": 0.7332136862030787,
+    "jac_global_auc": 0.6942033644058716,
+    "inv_auc_clients": [
+      0.5863423693703347,
+      null,
+      0.6616307725275903,
+      null
+    ],
+    "jac_auc_clients": [
+      0.6746312368298868,
+      0.8496732026143792,
+      0.6927033108325297,
+      0.7158469945355191
+    ]
+  },
+  {
+    "dataset": "batadal",
+    "config": "stgnn_fedavg",
+    "seed": 0,
+    "private": [],
+    "inv_auc": 0.580288581735062,
+    "inv_cos": 0.7363835573196411,
+    "inv_clients": "even",
+    "jac_auc": 0.6189997857066324,
+    "jac_global_auc": 0.6304510875388407,
+    "inv_auc_clients": [
+      0.6009500339297832,
+      null,
+      0.5596271295403408,
+      null
+    ],
+    "jac_auc_clients": [
+      0.6309689631772564,
+      0.610950391085396,
+      0.6232901175041966,
+      0.6107896710596807
+    ]
+  },
+  {
+    "dataset": "batadal",
+    "config": "stgnn_fedavg",
+    "seed": 1,
+    "private": [],
+    "inv_auc": 0.6028608164577305,
+    "inv_cos": 0.759090930223465,
+    "inv_clients": "even",
+    "jac_auc": 0.5942444373013323,
+    "jac_global_auc": 0.5869138183506553,
+    "inv_auc_clients": [
+      0.6292010428943889,
+      null,
+      0.5765205900210721,
+      null
+    ],
+    "jac_auc_clients": [
+      0.5863602271509697,
+      0.5975749133897639,
+      0.6079859994999821,
+      0.585056609164613
+    ]
+  },
+  {
+    "dataset": "batadal",
+    "config": "stgnn_fedavg",
+    "seed": 2,
+    "private": [],
+    "inv_auc": 0.5389299617843495,
+    "inv_cos": 0.7776471972465515,
+    "inv_clients": "even",
+    "jac_auc": 0.5633058323511554,
+    "jac_global_auc": 0.5571984713739777,
+    "inv_auc_clients": [
+      0.5576627736704882,
+      null,
+      0.5201971498982106,
+      null
+    ],
+    "jac_auc_clients": [
+      0.55905568056002,
+      0.5584128004571591,
+      0.571698989249616,
+      0.5640558591378264
+    ]
+  },
+  {
+    "dataset": "batadal",
+    "config": "gdn_fedavg",
+    "seed": 0,
+    "private": [],
+    "inv_auc": 0.4597128468873889,
+    "inv_cos": 0.7358835339546204,
+    "inv_clients": "even",
+    "jac_auc": 0.5726767027393835,
+    "jac_global_auc": 0.5672345440908604,
+    "inv_auc_clients": [
+      0.4964105860923605,
+      null,
+      0.42301510768241724,
+      null
+    ],
+    "jac_auc_clients": [
+      0.5727525983070825,
+      0.5702167934569091,
+      0.577217043465838,
+      0.5705203757277046
+    ]
+  },
+  {
+    "dataset": "batadal",
+    "config": "gdn_fedavg",
+    "seed": 1,
+    "private": [],
+    "inv_auc": 0.595271259687846,
+    "inv_cos": 0.7313960790634155,
+    "inv_clients": "even",
+    "jac_auc": 0.5901282188649595,
+    "jac_global_auc": 0.5943783706560949,
+    "inv_auc_clients": [
+      0.5773777634915532,
+      null,
+      0.6131647558841387,
+      null
+    ],
+    "jac_auc_clients": [
+      0.5840565734490517,
+      0.5899496410586091,
+      0.5996642737240616,
+      0.5868423872281152
+    ]
+  },
+  {
+    "dataset": "batadal",
+    "config": "gdn_fedavg",
+    "seed": 2,
+    "private": [],
+    "inv_auc": 0.5504303725133041,
+    "inv_cos": 0.7431639432907104,
+    "inv_clients": "even",
+    "jac_auc": 0.5943515839851423,
+    "jac_global_auc": 0.5974856244865887,
+    "inv_auc_clients": [
+      0.5286974534804815,
+      null,
+      0.5721632915461267,
+      null
+    ],
+    "jac_auc_clients": [
+      0.5901639344262295,
+      0.616557734204793,
+      0.5851280402871532,
+      0.5855566270223936
+    ]
+  },
+  {
+    "dataset": "batadal",
+    "config": "hybrid_fedavg",
+    "seed": 0,
+    "private": [],
+    "inv_auc": 0.7022572234722668,
+    "inv_cos": 0.4608694314956665,
+    "inv_clients": "even",
+    "jac_auc": 0.6498178506375228,
+    "jac_global_auc": 0.6394871245401621,
+    "inv_auc_clients": [
+      0.6812386156648452,
+      null,
+      0.7232758312796885,
+      null
+    ],
+    "jac_auc_clients": [
+      0.6277367048823173,
+      0.6838101360762885,
+      0.6365227329547485,
+      0.651201828636737
+    ]
+  },
+  {
+    "dataset": "batadal",
+    "config": "hybrid_fedavg",
+    "seed": 1,
+    "private": [],
+    "inv_auc": 0.6454159077109897,
+    "inv_cos": 0.47074463963508606,
+    "inv_clients": "even",
+    "jac_auc": 0.698399942855102,
+    "jac_global_auc": 0.6806314511232544,
+    "inv_auc_clients": [
+      0.6103789421050752,
+      null,
+      0.6804528733169042,
+      null
+    ],
+    "jac_auc_clients": [
+      0.699989285331619,
+      0.744169434622665,
+      0.6744169434622665,
+      0.6750241080038573
+    ]
+  },
+  {
+    "dataset": "batadal",
+    "config": "hybrid_fedavg",
+    "seed": 2,
+    "private": [],
+    "inv_auc": 0.6658809243187257,
+    "inv_cos": 0.4546627253293991,
+    "inv_clients": "even",
+    "jac_auc": 0.6711489696060573,
+    "jac_global_auc": 0.6350226793814066,
+    "inv_auc_clients": [
+      0.6415586270938248,
+      null,
+      0.6902032215436266,
+      null
+    ],
+    "jac_auc_clients": [
+      0.6507018107789564,
+      0.7447051680417158,
+      0.6373799064252296,
+      0.6518089931783277
+    ]
+  },
+  {
+    "dataset": "batadal",
+    "config": "gru_fedpg_full",
+    "seed": 0,
+    "private": [
+      "gru.weight_ih_l0",
+      "head.bias",
+      "head.weight"
+    ],
+    "inv_auc": 0.6201828636737026,
+    "inv_cos": 0.5082452297210693,
+    "inv_clients": "even",
+    "jac_auc": 0.5854137647773134,
+    "jac_global_auc": 0.5801278617093467,
+    "inv_auc_clients": [
+      0.6473802635808422,
+      null,
+      0.592985463766563,
+      null
+    ],
+    "jac_auc_clients": [
+      0.5922354369798921,
+      0.5915568413157613,
+      0.5814136219150684,
+      0.5764491588985321
+    ]
+  },
+  {
+    "dataset": "batadal",
+    "config": "gru_fedpg_full",
+    "seed": 1,
+    "private": [
+      "gru.weight_ih_l0",
+      "head.bias",
+      "head.weight"
+    ],
+    "inv_auc": 0.5864673738347799,
+    "inv_cos": 0.515525609254837,
+    "inv_clients": "even",
+    "jac_auc": 0.517375620557877,
+    "jac_global_auc": 0.5170541805064466,
+    "inv_auc_clients": [
+      0.5838779956427015,
+      null,
+      0.5890567520268581,
+      null
+    ],
+    "jac_auc_clients": [
+      0.5203400121432908,
+      0.5213400478588521,
+      0.5163755848423157,
+      0.5114468373870495
+    ]
+  },
+  {
+    "dataset": "batadal",
+    "config": "gru_fedpg_full",
+    "seed": 2,
+    "private": [
+      "gru.weight_ih_l0",
+      "head.bias",
+      "head.weight"
+    ],
+    "inv_auc": 0.6105932354726955,
+    "inv_cos": 0.5090336203575134,
+    "inv_clients": "even",
+    "jac_auc": 0.5702882245794492,
+    "jac_global_auc": 0.563770134647666,
+    "inv_auc_clients": [
+      0.6126290224650881,
+      null,
+      0.6085574484803028,
+      null
+    ],
+    "jac_auc_clients": [
+      0.5682702953676917,
+      0.5648773170470374,
+      0.5859852137576341,
+      0.5620200721454337
+    ]
+  },
+  {
+    "dataset": "batadal",
+    "config": "stgnn_fedpg",
+    "seed": 0,
+    "private": [
+      "node_emb"
+    ],
+    "inv_auc": 0.5554662666523804,
+    "inv_cos": 0.6922992467880249,
+    "inv_clients": "even",
+    "jac_auc": 0.5640380013571913,
+    "jac_global_auc": 0.5612521875781278,
+    "inv_auc_clients": [
+      0.5665202328654595,
+      null,
+      0.5444123004393013,
+      null
+    ],
+    "jac_auc_clients": [
+      0.563823707989571,
+      0.5589663916568449,
+      0.5698953534054787,
+      0.5634665523768706
+    ]
+  },
+  {
+    "dataset": "batadal",
+    "config": "stgnn_fedpg",
+    "seed": 1,
+    "private": [
+      "node_emb"
+    ],
+    "inv_auc": 0.5466445230186792,
+    "inv_cos": 0.7298388481140137,
+    "inv_clients": "even",
+    "jac_auc": 0.496401657202043,
+    "jac_global_auc": 0.5020536447730276,
+    "inv_auc_clients": [
+      0.5843780135004821,
+      null,
+      0.5089110325368763,
+      null
+    ],
+    "jac_auc_clients": [
+      0.4975177684917319,
+      0.49776777742062217,
+      0.49980356441301477,
+      0.490517518482803
+    ]
+  },
+  {
+    "dataset": "batadal",
+    "config": "stgnn_fedpg",
+    "seed": 2,
+    "private": [
+      "node_emb"
+    ],
+    "inv_auc": 0.4838029929640344,
+    "inv_cos": 0.7422690391540527,
+    "inv_clients": "even",
+    "jac_auc": 0.5338762098646379,
+    "jac_global_auc": 0.5349833922640094,
+    "inv_auc_clients": [
+      0.5081967213114754,
+      null,
+      0.4594092646165934,
+      null
+    ],
+    "jac_auc_clients": [
+      0.5367334547662416,
+      0.5303403692989035,
+      0.5356262723668702,
+      0.5328047430265366
+    ]
+  }
+]

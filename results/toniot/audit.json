@@ -1,0 +1,346 @@
+{
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "devices": [
+    {
+      "device": "Fridge",
+      "features": [
+        "fridge_temperature",
+        "temp_condition"
+      ],
+      "n_features": 2,
+      "rows": 587076,
+      "blank_rows_dropped": 0,
+      "blank_rows_labels": {},
+      "time_span": [
+        "2019-03-31 12:36:52",
+        "2019-04-29 14:47:39"
+      ],
+      "attack_share": 0.1469128358168278,
+      "attack_types": {
+        "backdoor": 35568,
+        "password": 28425,
+        "ddos": 10233,
+        "injection": 7079,
+        "ransomware": 2902,
+        "xss": 2042
+      },
+      "dup_full_row_share": 0.23003495288514605,
+      "dup_features_label_share": 0.9994855861932697,
+      "conflicting_label_row_share": 1.0,
+      "distinct_feature_vectors": 151,
+      "normal_rows_before_first_attack": 432320,
+      "normal_hours_before_first_attack": 595.2058333333333,
+      "auc_timestamp_only": [
+        0.9984539818268043,
+        0.00011063559674999939
+      ],
+      "auc_time_of_day_only": [
+        0.8203335987024266,
+        0.0006377730677504346
+      ],
+      "auc_values_only": [
+        0.49760777684920027,
+        0.0006791519944181232
+      ],
+      "auc_values_plus_timestamp": [
+        0.9984216287471809,
+        0.00011314311075556239
+      ]
+    },
+    {
+      "device": "Garage_Door",
+      "features": [
+        "door_state",
+        "sphone_signal"
+      ],
+      "n_features": 2,
+      "rows": 570111,
+      "blank_rows_dropped": 21335,
+      "blank_rows_labels": {
+        "0": 21335
+      },
+      "time_span": [
+        "2019-03-31 12:36:52",
+        "2019-04-29 14:02:43"
+      ],
+      "attack_share": 0.13331263560955672,
+      "attack_types": {
+        "backdoor": 35568,
+        "password": 19287,
+        "ddos": 10230,
+        "injection": 6331,
+        "ransomware": 2902,
+        "xss": 1156,
+        "scanning": 529
+      },
+      "dup_full_row_share": 0.6535446606011812,
+      "dup_features_label_share": 0.9999877216892851,
+      "conflicting_label_row_share": 0.32963054563058775,
+      "distinct_feature_vectors": 4,
+      "normal_rows_before_first_attack": 428749,
+      "normal_hours_before_first_attack": 559.7277777777778,
+      "auc_timestamp_only": [
+        0.9983141841379392,
+        0.00020342590239304784
+      ],
+      "auc_time_of_day_only": [
+        0.83324488003132,
+        0.0006602891649878108
+      ],
+      "auc_values_only": [
+        0.8864865048219085,
+        0.000404077239277054
+      ],
+      "auc_values_plus_timestamp": [
+        0.998314949356868,
+        0.00020528814810207247
+      ]
+    },
+    {
+      "device": "GPS_Tracker",
+      "features": [
+        "latitude",
+        "longitude"
+      ],
+      "n_features": 2,
+      "rows": 595686,
+      "blank_rows_dropped": 0,
+      "blank_rows_labels": {},
+      "time_span": [
+        "2019-03-31 12:36:52",
+        "2019-04-29 14:47:39"
+      ],
+      "attack_share": 0.1373827822040471,
+      "attack_types": {
+        "backdoor": 35571,
+        "password": 25176,
+        "ddos": 10226,
+        "injection": 6904,
+        "ransomware": 2833,
+        "xss": 577,
+        "scanning": 550
+      },
+      "dup_full_row_share": 0.08140866161031148,
+      "dup_features_label_share": 0.08461840634159608,
+      "conflicting_label_row_share": 0.004023932071594767,
+      "distinct_feature_vectors": 545279,
+      "normal_rows_before_first_attack": 445551,
+      "normal_hours_before_first_attack": 559.7269444444445,
+      "auc_timestamp_only": [
+        0.9984140068213087,
+        0.00023782513925071967
+      ],
+      "auc_time_of_day_only": [
+        0.8083724310721694,
+        0.00048425953711764855
+      ],
+      "auc_values_only": [
+        0.8501241031754084,
+        0.000324914614606933
+      ],
+      "auc_values_plus_timestamp": [
+        0.9993692854729509,
+        1.9934200913757554e-05
+      ]
+    },
+    {
+      "device": "Modbus",
+      "features": [
+        "FC1_Read_Input_Register",
+        "FC2_Read_Discrete_Value",
+        "FC3_Read_Holding_Register",
+        "FC4_Read_Coil"
+      ],
+      "n_features": 4,
+      "rows": 287194,
+      "blank_rows_dropped": 0,
+      "blank_rows_labels": {},
+      "time_span": [
+        "2019-03-31 12:36:52",
+        "2019-04-29 23:59:58"
+      ],
+      "attack_share": 0.22402626795824426,
+      "attack_types": {
+        "backdoor": 40011,
+        "password": 18115,
+        "injection": 5186,
+        "scanning": 529,
+        "xss": 498
+      },
+      "dup_full_row_share": 0.02143847016302569,
+      "dup_features_label_share": 0.6071087836096855,
+      "conflicting_label_row_share": 0.01369109382507991,
+      "distinct_feature_vectors": 111772,
+      "normal_rows_before_first_attack": 119078,
+      "normal_hours_before_first_attack": 559.7277777777778,
+      "auc_timestamp_only": [
+        0.9986054641477601,
+        3.7492676731109585e-05
+      ],
+      "auc_time_of_day_only": [
+        0.7548441659687435,
+        0.00043978072204644593
+      ],
+      "auc_values_only": [
+        0.654931673284874,
+        0.0014564637029780586
+      ],
+      "auc_values_plus_timestamp": [
+        0.998908821200872,
+        3.112211215617515e-05
+      ]
+    },
+    {
+      "device": "Motion_Light",
+      "features": [
+        "motion_status",
+        "light_status"
+      ],
+      "n_features": 2,
+      "rows": 452262,
+      "blank_rows_dropped": 0,
+      "blank_rows_labels": {},
+      "time_span": [
+        "2019-03-31 12:36:52",
+        "2019-04-29 14:47:39"
+      ],
+      "attack_share": 0.1413649610181709,
+      "attack_types": {
+        "backdoor": 28209,
+        "password": 17521,
+        "ddos": 8121,
+        "injection": 5595,
+        "ransomware": 2264,
+        "scanning": 1775,
+        "xss": 449
+      },
+      "dup_full_row_share": 0.5083579871844196,
+      "dup_features_label_share": 0.999991155569117,
+      "conflicting_label_row_share": 1.0,
+      "distinct_feature_vectors": 2,
+      "normal_rows_before_first_attack": 340742,
+      "normal_hours_before_first_attack": 595.2058333333333,
+      "auc_timestamp_only": [
+        0.9984555058738475,
+        8.493122622935281e-05
+      ],
+      "auc_time_of_day_only": [
+        0.8131221308330249,
+        0.0010297791475395747
+      ],
+      "auc_values_only": [
+        0.49926438509247056,
+        0.002048128203046453
+      ],
+      "auc_values_plus_timestamp": [
+        0.9984547957813931,
+        8.464460452794634e-05
+      ]
+    },
+    {
+      "device": "Thermostat",
+      "features": [
+        "current_temperature",
+        "thermostat_status"
+      ],
+      "n_features": 2,
+      "rows": 437607,
+      "blank_rows_dropped": 4621,
+      "blank_rows_labels": {
+        "0": 4621
+      },
+      "time_span": [
+        "2019-03-31 12:36:52",
+        "2019-04-29 14:47:39"
+      ],
+      "attack_share": 0.1285971202471624,
+      "attack_types": {
+        "backdoor": 35568,
+        "injection": 9498,
+        "password": 8435,
+        "ransomware": 2264,
+        "xss": 449,
+        "scanning": 61
+      },
+      "dup_full_row_share": 0.10961661947820761,
+      "dup_features_label_share": 0.14243830651703468,
+      "conflicting_label_row_share": 0.05646390482784782,
+      "distinct_feature_vectors": 375251,
+      "normal_rows_before_first_attack": 337673,
+      "normal_hours_before_first_attack": 559.7269444444445,
+      "auc_timestamp_only": [
+        0.9993200340006299,
+        7.742011562709849e-05
+      ],
+      "auc_time_of_day_only": [
+        0.8396443230677001,
+        0.0014855508062956919
+      ],
+      "auc_values_only": [
+        0.5050226218405378,
+        0.0035833625623419266
+      ],
+      "auc_values_plus_timestamp": [
+        0.9992988671381138,
+        7.698532258492726e-05
+      ]
+    },
+    {
+      "device": "Weather",
+      "features": [
+        "temperature",
+        "pressure",
+        "humidity"
+      ],
+      "n_features": 3,
+      "rows": 650242,
+      "blank_rows_dropped": 0,
+      "blank_rows_labels": {},
+      "time_span": [
+        "2019-03-31 12:36:52",
+        "2019-04-29 14:47:38"
+      ],
+      "attack_share": 0.13921586117168686,
+      "attack_types": {
+        "backdoor": 35641,
+        "password": 25715,
+        "ddos": 15182,
+        "injection": 9726,
+        "ransomware": 2865,
+        "xss": 866,
+        "scanning": 529
+      },
+      "dup_full_row_share": 0.07569335724238054,
+      "dup_features_label_share": 0.11931096422562677,
+      "conflicting_label_row_share": 0.000387548020583106,
+      "distinct_feature_vectors": 572537,
+      "normal_rows_before_first_attack": 462643,
+      "normal_hours_before_first_attack": 559.7277777777778,
+      "auc_timestamp_only": [
+        0.998256821770661,
+        0.00017542483345959342
+      ],
+      "auc_time_of_day_only": [
+        0.8033091861804328,
+        0.0009227094369124845
+      ],
+      "auc_values_only": [
+        0.8465456270795332,
+        0.0013906870638841274
+      ],
+      "auc_values_plus_timestamp": [
+        0.999278010735361,
+        4.11693361318951e-05
+      ]
+    }
+  ],
+  "timestamp_overlap": {
+    "union_timestamps": 400544,
+    "common_to_all_devices": 29717,
+    "share_of_union_in_>=4_devices": 0.4114454342094751
+  }
+}
